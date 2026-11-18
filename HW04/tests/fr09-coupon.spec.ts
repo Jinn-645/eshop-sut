@@ -94,38 +94,16 @@ test.describe('FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI)', () =>
       }
 
       // ============================================================
-      // ACT: Nhập mã coupon, nhấn Áp dụng và Đặt hàng (nếu chỉ định)
+      // ACT: PHA 1 - Nhập mã coupon và nhấn Áp dụng
       // ============================================================
       const outcome: CouponApplyOutcome = await checkoutPage.applyCouponAndCapture(
         tc.input.couponCode,
       );
 
-      let checkoutOutcome: CheckoutConfirmOutcome | null = null;
-      if (tc.input.completeCheckout && outcome.isApplied) {
-        checkoutOutcome = await checkoutPage.confirmCheckoutAndCapture();
-      }
-
-      // Đính kèm bằng chứng thực thi chi tiết
-      await testInfo.attach('fr09-execution-evidence.json', {
-        body: JSON.stringify(
-          {
-            tcId: tc.tcId,
-            category: tc.category,
-            input: tc.input,
-            outcome,
-            checkoutOutcome,
-          },
-          null,
-          2,
-        ),
-        contentType: 'application/json',
-      });
-
       // ============================================================
-      // ASSERT: Kiểm chứng 3 lớp (UI State, API Status, Database Persistence)
+      // ASSERT: PHA 1 - Kiểm chứng giao diện Form & Tính toán giảm giá
+      // (Thực hiện TRƯỚC khi đặt hàng để tránh lỗi unmount form)
       // ============================================================
-
-      // 1. Kiểm chứng UI & Tính toán giảm giá (Pattern 1: Web-first UI)
       if (tc.expectedUiResult.shouldApply) {
         expect(
           outcome.isApplied,
@@ -149,17 +127,9 @@ test.describe('FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI)', () =>
           `[${tc.tcId}] Tổng thanh toán hiển thị trên UI phải là ${tc.expectedUiResult.finalAmount}`,
         ).toBe(tc.expectedUiResult.finalAmount);
 
-        // Pattern 2: Component DOM visibility
-        await expect(checkoutPage.couponSuccessText).toBeVisible();
-        await expect(checkoutPage.couponErrorText).toBeHidden();
-
-        if (tc.input.completeCheckout) {
-          expect(
-            checkoutOutcome?.isSuccessVisible,
-            `[${tc.tcId}] Màn hình thông báo thanh toán thành công phải hiển thị`,
-          ).toBe(true);
-          await expect(checkoutPage.checkoutSuccessHeading).toBeVisible();
-        }
+        // Pattern 2: Component DOM visibility với timeout ngắn 2_000ms
+        await expect(checkoutPage.couponSuccessText).toBeVisible({ timeout: 2_000 });
+        await expect(checkoutPage.couponErrorText).toBeHidden({ timeout: 2_000 });
       } else {
         expect(
           outcome.isApplied,
@@ -178,27 +148,42 @@ test.describe('FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI)', () =>
           ).toContain(tc.expectedUiResult.expectedErrorSubstring);
         }
 
-        // Pattern 2: Component DOM visibility
-        await expect(checkoutPage.couponErrorText).toBeVisible();
-        await expect(checkoutPage.couponSuccessText).toBeHidden();
+        // Pattern 2: Component DOM visibility với timeout ngắn 2_000ms
+        await expect(checkoutPage.couponErrorText).toBeVisible({ timeout: 2_000 });
+        await expect(checkoutPage.couponSuccessText).toBeHidden({ timeout: 2_000 });
       }
 
-      // 2. Kiểm chứng mã phản hồi API (Pattern 3: API Status)
+      // Pattern 3: API Status
       expect(
         outcome.apiStatus,
         `[${tc.tcId}] POST /api/apply-coupon phải trả về HTTP status ${tc.expectedApiStatus}`,
       ).toBe(tc.expectedApiStatus);
 
-      // 3. Kiểm chứng độ bền vững trong Database (Pattern 4: Database/API Persistence)
-      if (scopedUser && tc.expectedPersistence.orderCreated) {
-        const orders = await dataManager.getUserOrders(scopedUser.token);
-        expect(orders.length, `[${tc.tcId}] Phải tạo đơn hàng trong Database`).toBeGreaterThan(0);
+      // ============================================================
+      // ACT & ASSERT: PHA 2 - Đặt hàng & Kiểm chứng Database Persistence
+      // (Chỉ thực thi khi test case yêu cầu completeCheckout và áp mã thành công)
+      // ============================================================
+      let checkoutOutcome: CheckoutConfirmOutcome | null = null;
+      if (tc.input.completeCheckout && outcome.isApplied) {
+        checkoutOutcome = await checkoutPage.confirmCheckoutAndCapture();
+
         expect(
-          orders[0].total_amount,
-          `[${tc.tcId}] Tổng tiền đơn hàng lưu trong Database phải là ${tc.expectedPersistence.persistedOrderTotal}`,
-        ).toBe(tc.expectedPersistence.persistedOrderTotal);
+          checkoutOutcome?.isSuccessVisible,
+          `[${tc.tcId}] Màn hình thông báo thanh toán thành công phải hiển thị`,
+        ).toBe(true);
+        await expect(checkoutPage.checkoutSuccessHeading).toBeVisible({ timeout: 2_000 });
+
+        if (scopedUser && tc.expectedPersistence.orderCreated) {
+          const orders = await dataManager.getUserOrders(scopedUser.token);
+          expect(orders.length, `[${tc.tcId}] Phải tạo đơn hàng trong Database`).toBeGreaterThan(0);
+          expect(
+            orders[0].total_amount,
+            `[${tc.tcId}] Tổng tiền đơn hàng lưu trong Database phải là ${tc.expectedPersistence.persistedOrderTotal}`,
+          ).toBe(tc.expectedPersistence.persistedOrderTotal);
+        }
       }
 
+      // Pattern 4: Database Coupon Usage Persistence
       if (scopedUser && tc.precondition.couponCodeInDb) {
         const actualUsageCount = dataManager.getCouponUsageCountFromDb(
           scopedUser.id,
@@ -209,6 +194,22 @@ test.describe('FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI)', () =>
           `[${tc.tcId}] Số lượt sử dụng mã ${tc.precondition.couponCodeInDb} của user trong SQLite phải là ${tc.expectedPersistence.expectedUsageCountAfter}`,
         ).toBe(tc.expectedPersistence.expectedUsageCountAfter);
       }
+
+      // Đính kèm bằng chứng thực thi chi tiết vào Playwright Report
+      await testInfo.attach('fr09-execution-evidence.json', {
+        body: JSON.stringify(
+          {
+            tcId: tc.tcId,
+            category: tc.category,
+            input: tc.input,
+            outcome,
+            checkoutOutcome,
+          },
+          null,
+          2,
+        ),
+        contentType: 'application/json',
+      });
     });
   }
 });
