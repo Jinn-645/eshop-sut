@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+playwright/.auth/
+.auth/
+*.tsbuildinfo
+work/
+# Giữ reports và bằng chứng được chọn để đáp ứng yêu cầu bài nộp.

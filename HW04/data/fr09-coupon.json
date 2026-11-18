@@ -1,0 +1,477 @@
+[
+  {
+    "tcId": "HW04-FR09-TC01",
+    "hw02Ref": "P09-TC-01",
+    "title": "Áp dụng mã giảm giá cố định BIGBUY hợp lệ trên đơn hàng 600.000 ₫ và hoàn tất thanh toán",
+    "category": "positive",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "BIGBUY",
+      "initialUsageCount": 0,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 600K",
+        "price": 600000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com (lượt dùng BIGBUY = 0), thêm sản phẩm 600.000 ₫ từ trang chủ vào giỏ hàng và chuyển sang /checkout."
+    },
+    "input": {
+      "couponCode": "BIGBUY",
+      "orderTotal": 600000,
+      "completeCheckout": true
+    },
+    "expectedUiResult": {
+      "shouldApply": true,
+      "discountAmount": 50000,
+      "finalAmount": 550000,
+      "checkoutSuccessHeading": "Thanh toán thành công!",
+      "summary": "Áp dụng thành công mã BIGBUY: Tiết kiệm 50.000 ₫, Thành tiền & Tổng thanh toán 550.000 ₫; xác nhận thanh toán thành công."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "orderCreated": true,
+      "persistedOrderTotal": 550000,
+      "expectedUsageCountAfter": 1
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC02",
+    "hw02Ref": "P09-TC-02",
+    "title": "Áp dụng mã giảm phần trăm SAVE10 (10%) trên đơn hàng tròn 500.000 ₫",
+    "category": "positive",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "SAVE10",
+      "initialUsageCount": 0,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 500K",
+        "price": 500000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com (lượt dùng SAVE10 = 0), thêm sản phẩm 500.000 ₫ (> ngưỡng 300.000 ₫) vào giỏ và tới /checkout."
+    },
+    "input": {
+      "couponCode": "SAVE10",
+      "orderTotal": 500000,
+      "completeCheckout": false
+    },
+    "expectedUiResult": {
+      "shouldApply": true,
+      "discountAmount": 50000,
+      "finalAmount": 450000,
+      "summary": "Theo công thức đặc tả FR-09 (500.000 × 10 / 100), hiển thị Tiết kiệm 50.000 ₫ và Thành tiền 450.000 ₫."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "orderCreated": false,
+      "persistedOrderTotal": null,
+      "expectedUsageCountAfter": 0
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC03",
+    "hw02Ref": "P09-TC-03",
+    "title": "Áp dụng mã VIP100 lần đầu (uses = 0 < 2) trên đơn hàng 400.000 ₫ và đặt hàng",
+    "category": "positive",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "VIP100",
+      "initialUsageCount": 0,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 400K",
+        "price": 400000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com (lượt dùng VIP100 = 0), thêm sản phẩm 400.000 ₫ vào giỏ và sang /checkout."
+    },
+    "input": {
+      "couponCode": "VIP100",
+      "orderTotal": 400000,
+      "completeCheckout": true
+    },
+    "expectedUiResult": {
+      "shouldApply": true,
+      "discountAmount": 100000,
+      "finalAmount": 300000,
+      "checkoutSuccessHeading": "Thanh toán thành công!",
+      "summary": "Áp dụng VIP100 giảm 100.000 ₫, Tổng thanh toán còn 300.000 ₫ và hoàn tất đặt hàng."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "orderCreated": true,
+      "persistedOrderTotal": 300000,
+      "expectedUsageCountAfter": 1
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC04",
+    "hw02Ref": "P09-TC-20",
+    "title": "Áp dụng mã VIP100 tại biên lượt dùng hợp lệ cuối cùng (uses = L - 1 = 1 < 2)",
+    "category": "edge",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "VIP100",
+      "initialUsageCount": 1,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 400K",
+        "price": 400000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com đã sử dụng VIP100 đúng 1 lần (max_uses_per_user = 2), giỏ hàng 400.000 ₫."
+    },
+    "input": {
+      "couponCode": "VIP100",
+      "orderTotal": 400000,
+      "completeCheckout": true
+    },
+    "expectedUiResult": {
+      "shouldApply": true,
+      "discountAmount": 100000,
+      "finalAmount": 300000,
+      "checkoutSuccessHeading": "Thanh toán thành công!",
+      "summary": "Vẫn áp dụng thành công ở lượt thứ 2 (1 < 2): giảm 100.000 ₫, Tổng thanh toán 300.000 ₫."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "orderCreated": true,
+      "persistedOrderTotal": 300000,
+      "expectedUsageCountAfter": 2
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC05",
+    "hw02Ref": "SRS FR-09 (C3 ON-Boundary) / đối chiếu P09-TC-11",
+    "title": "Áp dụng mã BIGBUY tại đúng biên ngưỡng đơn hàng tối thiểu (total = 500.000 ₫)",
+    "category": "edge",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "BIGBUY",
+      "initialUsageCount": 0,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 500K",
+        "price": 500000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com (lượt dùng BIGBUY = 0), giỏ hàng có tổng đúng bằng min_order_amount = 500.000 ₫."
+    },
+    "input": {
+      "couponCode": "BIGBUY",
+      "orderTotal": 500000,
+      "completeCheckout": false
+    },
+    "expectedUiResult": {
+      "shouldApply": true,
+      "discountAmount": 50000,
+      "finalAmount": 450000,
+      "summary": "Theo đặc tả FR-09 C3 (total >= min_order_amount), đơn hàng đúng 500.000 ₫ phải được áp mã BIGBUY: giảm 50.000 ₫, còn 450.000 ₫."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "orderCreated": false,
+      "persistedOrderTotal": null,
+      "expectedUsageCountAfter": 0
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC06",
+    "hw02Ref": "SRS FR-09 (C3 ON-Boundary) / đối chiếu P09-TC-15",
+    "title": "Áp dụng mã VIP100 tại đúng biên ngưỡng đơn hàng tối thiểu (total = 300.000 ₫)",
+    "category": "edge",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "VIP100",
+      "initialUsageCount": 0,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 300K",
+        "price": 300000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com (lượt dùng VIP100 = 0), giỏ hàng có tổng đúng bằng min_order_amount = 300.000 ₫."
+    },
+    "input": {
+      "couponCode": "VIP100",
+      "orderTotal": 300000,
+      "completeCheckout": false
+    },
+    "expectedUiResult": {
+      "shouldApply": true,
+      "discountAmount": 100000,
+      "finalAmount": 200000,
+      "summary": "Theo đặc tả FR-09 C3 (total >= min_order_amount), đơn hàng đúng 300.000 ₫ phải được áp mã VIP100: giảm 100.000 ₫, còn 200.000 ₫."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "orderCreated": false,
+      "persistedOrderTotal": null,
+      "expectedUsageCountAfter": 0
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC07",
+    "hw02Ref": "P09-TC-04",
+    "title": "Từ chối áp dụng khi nhập mã giảm giá không tồn tại (NO_SUCH_P09)",
+    "category": "negative",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": null,
+      "initialUsageCount": 0,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 600K",
+        "price": 600000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com, giỏ hàng 600.000 ₫, mã NO_SUCH_P09 không tồn tại trong CSDL."
+    },
+    "input": {
+      "couponCode": "NO_SUCH_P09",
+      "orderTotal": 600000,
+      "completeCheckout": false
+    },
+    "expectedUiResult": {
+      "shouldApply": false,
+      "finalAmount": 600000,
+      "expectedErrorSubstring": "không tồn tại",
+      "summary": "Hiển thị thông báo lỗi mã không tồn tại, không giảm tiền, Tổng thanh toán giữ nguyên 600.000 ₫."
+    },
+    "expectedApiStatus": 404,
+    "expectedPersistence": {
+      "orderCreated": false,
+      "persistedOrderTotal": null,
+      "expectedUsageCountAfter": 0
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC08",
+    "hw02Ref": "P09-TC-05",
+    "title": "Từ chối áp dụng khi mã giảm giá tồn tại nhưng bị vô hiệu hóa (is_active = 0)",
+    "category": "negative",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "INACTIVE09",
+      "customCouponFixture": {
+        "code": "INACTIVE09",
+        "type": "fixed",
+        "discount_value": 50000,
+        "min_order_amount": 500000,
+        "expired_at": "2099-12-31",
+        "is_active": 0,
+        "max_uses_per_user": 1
+      },
+      "initialUsageCount": 0,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 600K",
+        "price": 600000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com, giỏ hàng 600.000 ₫; có bản ghi coupon INACTIVE09 với is_active = 0 trong CSDL."
+    },
+    "input": {
+      "couponCode": "INACTIVE09",
+      "orderTotal": 600000,
+      "completeCheckout": false
+    },
+    "expectedUiResult": {
+      "shouldApply": false,
+      "finalAmount": 600000,
+      "expectedErrorSubstring": "vô hiệu hóa",
+      "summary": "Từ chối áp dụng mã có is_active = 0, hiển thị lỗi trên UI và giữ Tổng thanh toán 600.000 ₫."
+    },
+    "expectedApiStatus": 404,
+    "expectedPersistence": {
+      "orderCreated": false,
+      "persistedOrderTotal": null,
+      "expectedUsageCountAfter": 0
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC09",
+    "hw02Ref": "P09-TC-06",
+    "title": "Từ chối áp dụng khi mã giảm giá đã quá hạn sử dụng (EXPIRED)",
+    "category": "negative",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "EXPIRED",
+      "initialUsageCount": 0,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 600K",
+        "price": 600000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com, giỏ hàng 600.000 ₫; mã seed EXPIRED có expired_at = 2020-01-01."
+    },
+    "input": {
+      "couponCode": "EXPIRED",
+      "orderTotal": 600000,
+      "completeCheckout": false
+    },
+    "expectedUiResult": {
+      "shouldApply": false,
+      "finalAmount": 600000,
+      "expectedErrorSubstring": "hết hạn",
+      "summary": "Từ chối mã EXPIRED, hiển thị thông báo hết hạn trên UI và giữ nguyên Tổng thanh toán 600.000 ₫."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "orderCreated": false,
+      "persistedOrderTotal": null,
+      "expectedUsageCountAfter": 0
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC10",
+    "hw02Ref": "SRS FR-09 (C3 / P09-EP-07)",
+    "title": "Từ chối mã BIGBUY khi tổng đơn hàng thấp hơn ngưỡng tối thiểu (400.000 ₫ < 500.000 ₫)",
+    "category": "negative",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "BIGBUY",
+      "initialUsageCount": 0,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 400K",
+        "price": 400000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com (lượt dùng BIGBUY = 0), giỏ hàng 400.000 ₫ (< min_order_amount 500.000 ₫)."
+    },
+    "input": {
+      "couponCode": "BIGBUY",
+      "orderTotal": 400000,
+      "completeCheckout": false
+    },
+    "expectedUiResult": {
+      "shouldApply": false,
+      "finalAmount": 400000,
+      "expectedErrorSubstring": "tối thiểu",
+      "summary": "Hiển thị lỗi chưa đủ giá trị đơn hàng tối thiểu, giữ nguyên Tổng thanh toán 400.000 ₫."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "orderCreated": false,
+      "persistedOrderTotal": null,
+      "expectedUsageCountAfter": 0
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC11",
+    "hw02Ref": "P09-TC-18",
+    "title": "Từ chối mã BIGBUY tại biên chạm trần lượt sử dụng tối đa (uses = L = 1)",
+    "category": "edge",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "BIGBUY",
+      "initialUsageCount": 1,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 600K",
+        "price": 600000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com đã sử dụng BIGBUY 1 lần (max_uses_per_user = 1), giỏ hàng 600.000 ₫."
+    },
+    "input": {
+      "couponCode": "BIGBUY",
+      "orderTotal": 600000,
+      "completeCheckout": false
+    },
+    "expectedUiResult": {
+      "shouldApply": false,
+      "finalAmount": 600000,
+      "expectedErrorSubstring": "giới hạn",
+      "summary": "Từ chối áp dụng mã khi uses = 1 = max_uses_per_user, báo đã đạt giới hạn và giữ nguyên 600.000 ₫."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "orderCreated": false,
+      "persistedOrderTotal": null,
+      "expectedUsageCountAfter": 1
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC12",
+    "hw02Ref": "P09-TC-21",
+    "title": "Từ chối mã VIP100 tại biên chạm trần lượt sử dụng tối đa (uses = L = 2)",
+    "category": "edge",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "couponCodeInDb": "VIP100",
+      "initialUsageCount": 2,
+      "cartProduct": {
+        "name": "HW04 Fixture Item 400K",
+        "price": 400000,
+        "quantity": 1,
+        "category_id": 3
+      },
+      "summary": "Đăng nhập test@eshop.com đã sử dụng VIP100 đủ 2 lần (max_uses_per_user = 2), giỏ hàng 400.000 ₫."
+    },
+    "input": {
+      "couponCode": "VIP100",
+      "orderTotal": 400000,
+      "completeCheckout": false
+    },
+    "expectedUiResult": {
+      "shouldApply": false,
+      "finalAmount": 400000,
+      "expectedErrorSubstring": "giới hạn",
+      "summary": "Từ chối áp dụng mã VIP100 khi uses = 2 = max_uses_per_user, hiển thị thông báo đạt giới hạn."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "orderCreated": false,
+      "persistedOrderTotal": null,
+      "expectedUsageCountAfter": 2
+    }
+  },
+  {
+    "tcId": "HW04-FR09-TC13",
+    "hw02Ref": "P09-TC-07 / SRS FR-08 & FR-09 (C4)",
+    "title": "Từ chối áp dụng mã giảm giá trên trang Checkout khi người dùng chưa đăng nhập",
+    "category": "negative",
+    "precondition": {
+      "authenticated": false,
+      "userEmail": null,
+      "couponCodeInDb": "BIGBUY",
+      "initialUsageCount": 0,
+      "cartProduct": null,
+      "directCheckoutTotal": 600000,
+      "summary": "Khách chưa đăng nhập (không có JWT token) điều hướng trực tiếp tới /checkout và thử áp dụng mã BIGBUY."
+    },
+    "input": {
+      "couponCode": "BIGBUY",
+      "orderTotal": 600000,
+      "completeCheckout": false
+    },
+    "expectedUiResult": {
+      "shouldApply": false,
+      "finalAmount": 600000,
+      "summary": "Theo đặc tả FR-08 & FR-09 C4 (bắt buộc đăng nhập với JWT hợp lệ), hệ thống phải chặn truy cập trang Checkout hoặc từ chối áp dụng mã giảm giá."
+    },
+    "expectedApiStatus": 401,
+    "expectedPersistence": {
+      "orderCreated": false,
+      "persistedOrderTotal": null,
+      "expectedUsageCountAfter": 0
+    }
+  }
+]

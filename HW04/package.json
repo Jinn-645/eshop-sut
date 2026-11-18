@@ -1,0 +1,26 @@
+{
+  "name": "23120393-hw04-ai-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "23120393 — HW04 Web UI Automation Testing (Playwright Multi-Browser for EShop FR-04, FR-09, FR-15)",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:fr04": "playwright test tests/fr04-profile.spec.ts",
+    "test:fr09": "playwright test tests/fr09-coupon.spec.ts",
+    "test:fr15": "playwright test tests/fr15-products.spec.ts",
+    "test:list": "playwright test --list",
+    "report:show": "playwright show-report reports/html-report",
+    "typecheck": "tsc --noEmit",
+    "prepare:data": "node scripts/prepare-test-data.ts",
+    "sut:seed": "node ../backend/database.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2"
+  }
+}

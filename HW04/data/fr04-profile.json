@@ -1,0 +1,555 @@
+[
+  {
+    "tcId": "HW04-FR04-TC01",
+    "hw02Ref": "P04-TC-01",
+    "title": "Cập nhật hồ sơ hợp lệ với SĐT 10 chữ số bắt đầu bằng 0",
+    "category": "positive",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; khôi phục hồ sơ baseline trước khi mở /profile."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Test User",
+      "phone": "0912345667",
+      "shippingAddress": "12 Duong So 1"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "expectedDialogText": "Cập nhật thành công!",
+      "reloadValues": {
+        "email": "test@eshop.com",
+        "name": "Test User",
+        "phone": "0912345667",
+        "shippingAddress": "12 Duong So 1"
+      },
+      "summary": "Chấp nhận SĐT 10 chữ số bắt đầu bằng 0, hiển thị thông báo cập nhật thành công và giữ nguyên dữ liệu mới sau khi tải lại trang."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "unchangedFromBaseline": false,
+      "profile": {
+        "name": "Test User",
+        "phone": "0912345667",
+        "shipping_address": "12 Duong So 1",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC02",
+    "hw02Ref": "P04-TC-02",
+    "title": "Cập nhật hồ sơ hợp lệ tại biên trên SĐT 11 chữ số bắt đầu bằng 0",
+    "category": "edge",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Test User",
+      "phone": "01234567890",
+      "shippingAddress": "12 Duong So 1"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "expectedDialogText": "Cập nhật thành công!",
+      "reloadValues": {
+        "email": "test@eshop.com",
+        "name": "Test User",
+        "phone": "01234567890",
+        "shippingAddress": "12 Duong So 1"
+      },
+      "summary": "Chấp nhận SĐT biên trên 11 chữ số bắt đầu bằng 0, thông báo thành công và hiển thị lại đúng sau khi reload."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "unchangedFromBaseline": false,
+      "profile": {
+        "name": "Test User",
+        "phone": "01234567890",
+        "shipping_address": "12 Duong So 1",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC03",
+    "hw02Ref": "SRS FR-04 (R-02, R-09) / P04-TC-10 (UI Adaptation)",
+    "title": "Cập nhật đồng thời Họ tên tiếng Việt, Địa chỉ giao hàng mới và SĐT 10 số hợp lệ",
+    "category": "positive",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Nguyễn Văn An",
+      "phone": "0909123456",
+      "shippingAddress": "456 Lê Lợi, Phường Bến Thành, Quận 1, TP.HCM"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "expectedDialogText": "Cập nhật thành công!",
+      "reloadValues": {
+        "email": "test@eshop.com",
+        "name": "Nguyễn Văn An",
+        "phone": "0909123456",
+        "shippingAddress": "456 Lê Lợi, Phường Bến Thành, Quận 1, TP.HCM"
+      },
+      "summary": "Cập nhật thành công cả 3 trường Họ Tên, SĐT, Địa chỉ tiếng Việt có dấu và lưu bền vững sau khi tải lại trang."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "unchangedFromBaseline": false,
+      "profile": {
+        "name": "Nguyễn Văn An",
+        "phone": "0909123456",
+        "shipping_address": "456 Lê Lợi, Phường Bến Thành, Quận 1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC04",
+    "hw02Ref": "P04-TC-09",
+    "title": "Kiểm tra trường Email hiển thị đúng tài khoản và bị khóa chỉnh sửa trên giao diện",
+    "category": "positive",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com và điều hướng tới /profile."
+    },
+    "input": {
+      "action": "verify_email_readonly",
+      "name": "Test User",
+      "phone": "0987654321",
+      "shippingAddress": "100 Nguyen Hue, Q1, TP.HCM"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "emailDisabled": true,
+      "expectedEmailValue": "test@eshop.com",
+      "summary": "Ô Email hiển thị 'test@eshop.com', có thuộc tính disabled và không cho phép người dùng chỉnh sửa qua UI."
+    },
+    "expectedApiStatus": null,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC05",
+    "hw02Ref": "P04-TC-12 (UI Adaptation) / SRS FR-04 (R-01)",
+    "title": "Chặn hiển thị biểu mẫu cập nhật hồ sơ khi truy cập /profile chưa đăng nhập",
+    "category": "negative",
+    "precondition": {
+      "authenticated": false,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Phiên trình duyệt sạch (không có JWT token trong localStorage)."
+    },
+    "input": {
+      "action": "visit_unauthenticated",
+      "name": "",
+      "phone": "",
+      "shippingAddress": ""
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "unauthenticatedPrompt": "Vui lòng đăng nhập",
+      "formVisible": false,
+      "summary": "Hiển thị thông báo 'Vui lòng đăng nhập' và ẩn toàn bộ form cập nhật hồ sơ."
+    },
+    "expectedApiStatus": null,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC06",
+    "hw02Ref": "P04-TC-03",
+    "title": "Từ chối cập nhật hồ sơ khi SĐT quá ngắn (8 chữ số)",
+    "category": "negative",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Modified Name",
+      "phone": "01234567",
+      "shippingAddress": "99 Hai Ba Trung"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "forbiddenDialogText": "Cập nhật thành công!",
+      "summary": "Từ chối SĐT dài 8 chữ số, cảnh báo lỗi trên UI và không cập nhật hồ sơ."
+    },
+    "expectedApiStatus": null,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC07",
+    "hw02Ref": "P04-TC-04",
+    "title": "Từ chối cập nhật tại biên dưới không hợp lệ — SĐT 9 chữ số bắt đầu bằng 0",
+    "category": "edge",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Modified Name",
+      "phone": "012345678",
+      "shippingAddress": "99 Hai Ba Trung"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "forbiddenDialogText": "Cập nhật thành công!",
+      "summary": "Từ chối SĐT biên dưới 9 chữ số (min - 1), hiển thị lỗi và giữ nguyên dữ liệu baseline khi reload."
+    },
+    "expectedApiStatus": null,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC08",
+    "hw02Ref": "P04-TC-05",
+    "title": "Từ chối cập nhật tại biên trên không hợp lệ — SĐT 12 chữ số bắt đầu bằng 0",
+    "category": "edge",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Modified Name",
+      "phone": "012345678901",
+      "shippingAddress": "99 Hai Ba Trung"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "forbiddenDialogText": "Cập nhật thành công!",
+      "summary": "Từ chối SĐT biên trên 12 chữ số (max + 1), hiển thị lỗi và không gửi cập nhật thành công."
+    },
+    "expectedApiStatus": null,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC09",
+    "hw02Ref": "P04-TC-06",
+    "title": "Từ chối cập nhật khi SĐT vượt xa độ dài tối đa (13 chữ số)",
+    "category": "negative",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Modified Name",
+      "phone": "0123456789012",
+      "shippingAddress": "99 Hai Ba Trung"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "forbiddenDialogText": "Cập nhật thành công!",
+      "summary": "Từ chối SĐT dài 13 chữ số, báo lỗi validation trên giao diện."
+    },
+    "expectedApiStatus": null,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC10",
+    "hw02Ref": "P04-TC-07 / P04-TC-11",
+    "title": "Từ chối cập nhật khi SĐT đủ 10 chữ số nhưng sai tiền tố (không bắt đầu bằng 0)",
+    "category": "negative",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Modified Name",
+      "phone": "1912345667",
+      "shippingAddress": "99 Hai Ba Trung"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "forbiddenDialogText": "Cập nhật thành công!",
+      "summary": "Theo đặc tả FR-04 (SĐT phải bắt đầu bằng 0), UI/Backend phải từ chối '1912345667' và không hiển thị 'Cập nhật thành công!'."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC11",
+    "hw02Ref": "SRS FR-04 (R-03, R-04 Boundary)",
+    "title": "Từ chối cập nhật tại biên 9 chữ số đồng thời sai tiền tố (bắt đầu bằng 9)",
+    "category": "edge",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Modified Name",
+      "phone": "912345678",
+      "shippingAddress": "99 Hai Ba Trung"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "forbiddenDialogText": "Cập nhật thành công!",
+      "summary": "Theo đặc tả FR-04 (bắt đầu bằng 0 và dài 10–11 chữ số), chuỗi 9 chữ số '912345678' phải bị từ chối, không được cập nhật thành công."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC12",
+    "hw02Ref": "P04-TC-08",
+    "title": "Từ chối cập nhật khi SĐT 10 ký tự có chứa chữ cái",
+    "category": "negative",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Modified Name",
+      "phone": "091234566a",
+      "shippingAddress": "99 Hai Ba Trung"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "forbiddenDialogText": "Cập nhật thành công!",
+      "summary": "Từ chối SĐT chứa chữ cái 'a', báo lỗi validation và không lưu thay đổi."
+    },
+    "expectedApiStatus": null,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC13",
+    "hw02Ref": "SRS FR-04 (R-05 Special Character)",
+    "title": "Từ chối cập nhật khi SĐT 10 ký tự có chứa ký tự đặc biệt",
+    "category": "negative",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "test@eshop.com",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "Modified Name",
+      "phone": "191234567!",
+      "shippingAddress": "99 Hai Ba Trung"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "forbiddenDialogText": "Cập nhật thành công!",
+      "summary": "Từ chối SĐT chứa ký tự đặc biệt '!', hiển thị cảnh báo lỗi và giữ nguyên dữ liệu DB."
+    },
+    "expectedApiStatus": null,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "test@eshop.com",
+        "role": "user"
+      }
+    }
+  }
+]

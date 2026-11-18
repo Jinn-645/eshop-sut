@@ -1,0 +1,542 @@
+[
+  {
+    "tcId": "HW04-FR15-TC01",
+    "hw02Ref": "P15-TC-04 / P15-TC-01",
+    "title": "Thêm sản phẩm mới hợp lệ (nominal) qua Web Admin và kiểm chứng bền vững sau reload",
+    "category": "positive",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": true,
+      "summary": "Đăng nhập Web Admin (admin@eshop.com), mở tab Sản phẩm với danh mục Điện thoại (id=1), Laptop (id=2), Phụ kiện (id=3)."
+    },
+    "input": {
+      "operation": "create",
+      "name": "P15 Product N",
+      "price": "100000",
+      "description": "P15 fixture N",
+      "imageUrl": "https://placehold.co/300x300/png?text=P15N",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "visibleInTable": true,
+      "expectedDisplayedName": "P15 Product N",
+      "expectedDisplayedPrice": "100000 ₫",
+      "summary": "Sản phẩm 'P15 Product N' xuất hiện trong bảng với giá '100000 ₫' ngay sau khi lưu và giữ nguyên sau khi tải lại trang."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "product": {
+        "name": "P15 Product N",
+        "price": 100000,
+        "description": "P15 fixture N",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15N",
+        "category_id": 1
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC02",
+    "hw02Ref": "P15-TC-24 (UI Adaptation)",
+    "title": "Thêm sản phẩm mới hợp lệ với danh mục thứ hai có sẵn (Laptop - category_id = 2)",
+    "category": "positive",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": true,
+      "summary": "Đăng nhập Web Admin, mở tab Sản phẩm; danh mục Laptop (id=2) có sẵn trong dropdown."
+    },
+    "input": {
+      "operation": "create",
+      "name": "P15 Laptop Studio",
+      "price": "25000000",
+      "description": "Laptop đồ họa hiệu năng cao",
+      "imageUrl": "https://placehold.co/300x300/png?text=P15Laptop",
+      "categoryId": "2",
+      "categoryName": "Laptop"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "visibleInTable": true,
+      "expectedDisplayedName": "P15 Laptop Studio",
+      "expectedDisplayedPrice": "25000000 ₫",
+      "summary": "Tạo thành công sản phẩm thuộc danh mục Laptop, hiển thị đúng tên và giá trên bảng trước và sau khi reload."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "product": {
+        "name": "P15 Laptop Studio",
+        "price": 25000000,
+        "description": "Laptop đồ họa hiệu năng cao",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15Laptop",
+        "category_id": 2
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC03",
+    "hw02Ref": "P15-TC-02 (UI Read)",
+    "title": "Xem danh sách sản phẩm trên Web Admin hiển thị đúng dữ liệu hai sản phẩm mẫu A và B",
+    "category": "positive",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": true,
+      "fixtureA": {
+        "name": "P15 Product A",
+        "price": 100000,
+        "description": "P15 fixture A",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15A",
+        "category_id": 1
+      },
+      "fixtureB": {
+        "name": "P15 Product B",
+        "price": 200000,
+        "description": "P15 fixture B",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15B",
+        "category_id": 2
+      },
+      "summary": "Đã chuẩn bị hai sản phẩm mẫu P15 Product A (100000 ₫) và P15 Product B (200000 ₫); đăng nhập Web Admin mở tab Sản phẩm."
+    },
+    "input": {
+      "operation": "read_list"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "visibleInTable": true,
+      "expectedRows": [
+        { "name": "P15 Product A", "priceText": "100000 ₫" },
+        { "name": "P15 Product B", "priceText": "200000 ₫" }
+      ],
+      "summary": "Bảng sản phẩm hiển thị đầy đủ cả hai dòng P15 Product A và P15 Product B kèm ảnh, giá và nút Sửa/Xóa."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "unchangedFixturesAB": true
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC04",
+    "hw02Ref": "P15-TC-05",
+    "title": "Sửa tên sản phẩm A trên Web Admin — đảm bảo cô lập không làm thay đổi sản phẩm B",
+    "category": "positive",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": true,
+      "fixtureA": {
+        "name": "P15 Product A",
+        "price": 100000,
+        "description": "P15 fixture A",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15A",
+        "category_id": 1
+      },
+      "fixtureB": {
+        "name": "P15 Product B",
+        "price": 200000,
+        "description": "P15 fixture B",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15B",
+        "category_id": 2
+      },
+      "summary": "Hai sản phẩm A và B tồn tại độc lập; đăng nhập Web Admin, bấm Sửa tại dòng P15 Product A."
+    },
+    "input": {
+      "operation": "update",
+      "targetProduct": "A",
+      "name": "P15 Product A edited",
+      "price": "100000",
+      "description": "P15 fixture A",
+      "imageUrl": "https://placehold.co/300x300/png?text=P15A",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "visibleInTable": true,
+      "expectedDisplayedName": "P15 Product A edited",
+      "untouchedProductBName": "P15 Product B",
+      "untouchedProductBPrice": "200000 ₫",
+      "summary": "Cả ngay sau khi bấm Lưu (trước reload) lẫn sau khi reload: A đổi thành 'P15 Product A edited', còn B phải giữ nguyên tên 'P15 Product B'."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "updatedA": {
+        "name": "P15 Product A edited",
+        "price": 100000,
+        "description": "P15 fixture A",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15A",
+        "category_id": 1
+      },
+      "unchangedB": {
+        "name": "P15 Product B",
+        "price": 200000,
+        "description": "P15 fixture B",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15B",
+        "category_id": 2
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC05",
+    "hw02Ref": "SRS FR-15 (Delete CRUD) / đối chiếu P15-TC-07 (sản phẩm độc lập)",
+    "title": "Xóa sản phẩm độc lập A trên Web Admin và kiểm chứng biến mất bền vững sau reload",
+    "category": "positive",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": true,
+      "fixtureA": {
+        "name": "P15 Product A",
+        "price": 100000,
+        "description": "P15 fixture A",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15A",
+        "category_id": 1
+      },
+      "fixtureB": {
+        "name": "P15 Product B",
+        "price": 200000,
+        "description": "P15 fixture B",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15B",
+        "category_id": 2
+      },
+      "summary": "Sản phẩm A mới tạo độc lập (không gắn đơn hàng); sản phẩm B làm đối chứng."
+    },
+    "input": {
+      "operation": "delete",
+      "targetProduct": "A"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "visibleInTable": false,
+      "deletedProductName": "P15 Product A",
+      "untouchedProductBName": "P15 Product B",
+      "summary": "Sau khi bấm Xóa dòng P15 Product A, dòng A biến mất khỏi bảng ngay lập tức và sau khi reload; dòng B giữ nguyên."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "deletedA": true,
+      "unchangedB": {
+        "name": "P15 Product B",
+        "price": 200000
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC06",
+    "hw02Ref": "P15-TC-10 (UI Adaptation)",
+    "title": "Thêm sản phẩm hợp lệ tại biên dưới độ dài tên — đúng 1 ký tự ASCII",
+    "category": "edge",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": false,
+      "summary": "Đăng nhập Web Admin, mở tab Sản phẩm."
+    },
+    "input": {
+      "operation": "create",
+      "name": "A",
+      "expectedNameLength": 1,
+      "price": "100000",
+      "description": "Biên dưới độ dài tên = 1",
+      "imageUrl": "https://placehold.co/300x300/png?text=Len1",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "visibleInTable": true,
+      "expectedDisplayedName": "A",
+      "expectedDisplayedPrice": "100000 ₫",
+      "summary": "Chấp nhận tên dài 1 ký tự 'A', hiển thị đúng trên bảng và sau khi tải lại trang."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "expectedNameLength": 1,
+      "product": {
+        "name": "A",
+        "price": 100000,
+        "category_id": 1
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC07",
+    "hw02Ref": "P15-TC-14 (UI Adaptation)",
+    "title": "Thêm sản phẩm hợp lệ tại biên trên độ dài tên — đúng 255 ký tự ASCII",
+    "category": "edge",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": false,
+      "summary": "Đăng nhập Web Admin, mở tab Sản phẩm."
+    },
+    "input": {
+      "operation": "create",
+      "name": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "expectedNameLength": 255,
+      "price": "100000",
+      "description": "Biên trên hợp lệ độ dài tên = 255",
+      "imageUrl": "https://placehold.co/300x300/png?text=Len255",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "visibleInTable": true,
+      "expectedDisplayedPrice": "100000 ₫",
+      "summary": "Chấp nhận tên dài đúng 255 ký tự ASCII, lưu và hiển thị đầy đủ 255 ký tự không bị cắt bớt."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "expectedNameLength": 255,
+      "product": {
+        "price": 100000,
+        "category_id": 1
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC08",
+    "hw02Ref": "P15-TC-15 (UI Adaptation)",
+    "title": "Từ chối thêm sản phẩm khi tên vượt biên tối đa — 256 ký tự ASCII",
+    "category": "edge",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": false,
+      "summary": "Đăng nhập Web Admin, mở tab Sản phẩm."
+    },
+    "input": {
+      "operation": "create",
+      "name": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "expectedNameLength": 256,
+      "price": "100000",
+      "description": "Vượt biên trên độ dài tên = 256",
+      "imageUrl": "https://placehold.co/300x300/png?text=Len256",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "visibleInTable": false,
+      "summary": "Theo đặc tả FR-15 (tối đa 255 ký tự), hệ thống phải chặn hoặc từ chối tên dài 256 ký tự, không được tạo bản ghi 256 ký tự."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "forbiddenNameLength": 256
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC09",
+    "hw02Ref": "P15-TC-20 (UI Adaptation)",
+    "title": "Thêm sản phẩm hợp lệ tại biên giá nguyên dương nhỏ nhất (price = 1)",
+    "category": "edge",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": false,
+      "summary": "Đăng nhập Web Admin, mở tab Sản phẩm."
+    },
+    "input": {
+      "operation": "create",
+      "name": "P15 Positive Min Price",
+      "price": "1",
+      "description": "Giá nguyên dương bằng 1",
+      "imageUrl": "https://placehold.co/300x300/png?text=Price1",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": true,
+      "visibleInTable": true,
+      "expectedDisplayedName": "P15 Positive Min Price",
+      "expectedDisplayedPrice": "1 ₫",
+      "summary": "Chấp nhận sản phẩm có giá = 1 (> 0), hiển thị '1 ₫' trên danh sách và sau khi reload."
+    },
+    "expectedApiStatus": 200,
+    "expectedPersistence": {
+      "shouldPersist": true,
+      "product": {
+        "name": "P15 Positive Min Price",
+        "price": 1,
+        "category_id": 1
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC10",
+    "hw02Ref": "P15-TC-31 / P15-TC-19",
+    "title": "Từ chối thêm sản phẩm tại biên giá không dương (price = 0)",
+    "category": "edge",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": false,
+      "summary": "Đăng nhập Web Admin, mở tab Sản phẩm."
+    },
+    "input": {
+      "operation": "create",
+      "name": "P15 Invalid Zero Price",
+      "price": "0",
+      "description": "Giá bằng 0 không hợp lệ",
+      "imageUrl": "https://placehold.co/300x300/png?text=Price0",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "visibleInTable": false,
+      "summary": "Theo đặc tả FR-15 (giá phải > 0), hệ thống phải chặn hoặc báo lỗi, không thêm 'P15 Invalid Zero Price' vào bảng."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "forbiddenProductName": "P15 Invalid Zero Price"
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC11",
+    "hw02Ref": "P15-TC-18 (UI Adaptation)",
+    "title": "Từ chối thêm sản phẩm khi nhập giá âm (price = -1)",
+    "category": "negative",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": false,
+      "summary": "Đăng nhập Web Admin, mở tab Sản phẩm."
+    },
+    "input": {
+      "operation": "create",
+      "name": "P15 Invalid Negative Price",
+      "price": "-1",
+      "description": "Giá âm không hợp lệ",
+      "imageUrl": "https://placehold.co/300x300/png?text=PriceNeg",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "visibleInTable": false,
+      "summary": "Theo đặc tả FR-15 (giá phải > 0), hệ thống phải từ chối giá âm -1 và không hiển thị sản phẩm mới trong bảng."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "forbiddenProductName": "P15 Invalid Negative Price"
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC12",
+    "hw02Ref": "P15-TC-30 / P15-TC-09",
+    "title": "Từ chối thêm sản phẩm khi bỏ trống trường bắt buộc Tên sản phẩm",
+    "category": "negative",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": false,
+      "summary": "Đăng nhập Web Admin, mở tab Sản phẩm."
+    },
+    "input": {
+      "operation": "create",
+      "name": "",
+      "price": "100000",
+      "description": "Thiếu tên sản phẩm",
+      "imageUrl": "https://placehold.co/300x300/png?text=EmptyName",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "visibleInTable": false,
+      "expectHtml5NameInvalid": true,
+      "summary": "Trình duyệt/UI chặn submit khi Tên sản phẩm để trống (required), không gọi API tạo mới và danh sách không đổi."
+    },
+    "expectedApiStatus": null,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "productCountUnchanged": true
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC13",
+    "hw02Ref": "P15-TC-21 (UI Adaptation)",
+    "title": "Từ chối thêm sản phẩm khi bỏ trống trường bắt buộc Giá tiền",
+    "category": "negative",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": false,
+      "summary": "Đăng nhập Web Admin, mở tab Sản phẩm."
+    },
+    "input": {
+      "operation": "create",
+      "name": "P15 Missing Price Product",
+      "price": "",
+      "description": "Thiếu giá sản phẩm",
+      "imageUrl": "https://placehold.co/300x300/png?text=MissingPrice",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "visibleInTable": false,
+      "summary": "Theo đặc tả FR-15 (Giá là trường bắt buộc và > 0), hệ thống phải chặn hoặc từ chối khi ô Giá tiền để trống."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "forbiddenProductName": "P15 Missing Price Product"
+    }
+  },
+  {
+    "tcId": "HW04-FR15-TC14",
+    "hw02Ref": "P15-TC-27 (UI Adaptation)",
+    "title": "Từ chối cập nhật sản phẩm A khi sửa Giá tiền thành 0",
+    "category": "negative",
+    "precondition": {
+      "adminAuthenticated": true,
+      "seedFixturesAB": true,
+      "fixtureA": {
+        "name": "P15 Product A",
+        "price": 100000,
+        "description": "P15 fixture A",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15A",
+        "category_id": 1
+      },
+      "fixtureB": {
+        "name": "P15 Product B",
+        "price": 200000,
+        "description": "P15 fixture B",
+        "imageUrl": "https://placehold.co/300x300/png?text=P15B",
+        "category_id": 2
+      },
+      "summary": "Hai sản phẩm mẫu A (100000 ₫) và B (200000 ₫) có sẵn; Admin bấm Sửa dòng A và đổi Giá tiền thành 0."
+    },
+    "input": {
+      "operation": "update",
+      "targetProduct": "A",
+      "name": "P15 Product A",
+      "price": "0",
+      "description": "P15 fixture A",
+      "imageUrl": "https://placehold.co/300x300/png?text=P15A",
+      "categoryId": "1",
+      "categoryName": "Điện thoại"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "visibleInTable": true,
+      "expectedDisplayedName": "P15 Product A",
+      "expectedDisplayedPrice": "100000 ₫",
+      "summary": "Theo đặc tả FR-15 (giá > 0), hệ thống phải từ chối cập nhật giá A thành 0; giá A vẫn giữ nguyên 100000 ₫."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedA": {
+        "name": "P15 Product A",
+        "price": 100000
+      },
+      "unchangedB": {
+        "name": "P15 Product B",
+        "price": 200000
+      }
+    }
+  }
+]
