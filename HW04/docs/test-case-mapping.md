@@ -11,10 +11,10 @@
 
 | Feature | File dữ liệu JSON | File Test Script | Positive | Negative | Boundary / Edge | Tổng số TC |
 | --- | --- | --- | :---: | :---: | :---: | :---: |
-| **FR-04** — Quản lý hồ sơ cá nhân (Web User) | `data/fr04-profile.json` | `tests/fr04-profile.spec.ts` | 3 | 6 | 4 | **13** |
+| **FR-04** — Quản lý hồ sơ cá nhân (Web User) | `data/fr04-profile.json` | `tests/fr04-profile.spec.ts` | 3 | 7 | 5 | **15** |
 | **FR-09** — Mã giảm giá Checkout (Web User) | `data/fr09-coupon.json` | `tests/fr09-coupon.spec.ts` | 3 | 5 | 5 | **13** |
 | **FR-15** — Quản lý sản phẩm CRUD (Web Admin) | `data/fr15-products.json` | `tests/fr15-products.spec.ts` | 5 | 4 | 5 | **14** |
-| **Tổng cộng** | **3 files JSON** | **3 files `.spec.ts`** | **11** | **15** | **14** | **40** |
+| **Tổng cộng** | **3 files JSON** | **3 files `.spec.ts`** | **11** | **16** | **15** | **42** |
 
 ---
 
@@ -37,6 +37,8 @@
 | `HW04-FR04-TC11` | SRS FR-04 (R-03, R-04) | `edge` | Bổ sung từ SRS | `phone="912345678"` (9 chữ số + bắt đầu bằng `9`) | Phải từ chối do thiếu độ dài (< 10) và sai tiền tố (`!= 0`) *(Phát hiện bug UI regex `^[1-9][0-9]{8,9}$` cho lọt chuỗi 9 số bắt đầu bằng `1–9`)* | `tests/fr04-profile.spec.ts` / `data/fr04-profile.json` |
 | `HW04-FR04-TC12` | `P04-TC-08` | `negative` | Tái sử dụng UI | `phone="091234566a"` (10 ký tự có chứa chữ cái) | Từ chối trên UI, không gọi API lưu, DB giữ nguyên baseline | `tests/fr04-profile.spec.ts` / `data/fr04-profile.json` |
 | `HW04-FR04-TC13` | SRS FR-04 (R-05) | `negative` | Bổ sung từ SRS | `phone="191234567!"` (10 ký tự chứa ký tự đặc biệt `!`) | Từ chối chuỗi chứa ký tự không phải chữ số, DB giữ nguyên baseline | `tests/fr04-profile.spec.ts` / `data/fr04-profile.json` |
+| `HW04-FR04-TC14` | `P04-TC-16` / SRS FR-04 (R-02) | `edge` | Bổ sung sau Human Review (UI HTML5 Required) | `name=""` (bỏ trống Họ Tên), `phone="0912345667"` | Trình duyệt chặn submit qua HTML5 `required` (`validity.valueMissing = true`, `validationMessage` khác rỗng), không gọi `PUT`, DB giữ nguyên baseline | `tests/fr04-profile.spec.ts` / `data/fr04-profile.json` |
+| `HW04-FR04-TC15` | `P04-TC-17` / SRS FR-04 (R-02) | `negative` | Bổ sung sau Human Review (Whitespace Name) | `name="   "` (chỉ chứa khoảng trắng), `phone="1912345678"` | Không được phép lưu Họ Tên rỗng chỉ gồm khoảng trắng vào hồ sơ *(Phát hiện bug thiếu `.trim()` ở cả UI `Profile.jsx` và Backend `PUT /api/users/me`)* | `tests/fr04-profile.spec.ts` / `data/fr04-profile.json` |
 
 ---
 
@@ -121,6 +123,6 @@ Dưới đây là phân tích kỹ thuật cụ thể dựa trên mã nguồn th
 
 | Feature | Mã TC HW02 | Mô tả ca kiểm thử gốc | Lý do giữ ngoài bộ Assertion Tự động |
 | --- | --- | --- | --- |
-| **FR-04** | `P04-TC-16`, `P04-TC-17`, `P04-TC-20`, `P04-TC-21`, `P04-TC-22` | `name=""`, `name="   "`, `shipping_address=""`, `phone=" 0912345667 "`, `name="A"*1000` | SRS FR-04 chưa quy định chính sách trim khoảng trắng, độ dài tối đa của `name`, hay `shipping_address` có bắt buộc khác rỗng hay không (`Q-01`, `Q-02`, `Q-03` ở HW02). |
+| **FR-04** | `P04-TC-20`, `P04-TC-21`, `P04-TC-22` | `shipping_address=""`, `phone=" 0912345667 "`, `name="A"*1000` | SRS FR-04 chưa quy định chính sách trim khoảng trắng cho SĐT, độ dài tối đa của `name`, hay `shipping_address` có bắt buộc khác rỗng hay không (`Q-01`, `Q-02`, `Q-03` ở HW02). Riêng `name=""` và `name="   "` đã được bổ sung kiểm thử trên UI tại `HW04-FR04-TC14` và `HW04-FR04-TC15` sau bước Human Review. |
 | **FR-09** | `P09-TC-09`, `10`, `12`, `13`, `14`, `16` & `P09-TC-17`, `P09-TC-28` | Các điểm lân cận giả định bước tiền tệ `δ = 1 ₫` (`499998`, `499999`, `500001`, `299998`, `299999`, `300001`), làm tròn số lẻ `300001 × 10% = 30000.1` (`TC-17`), và chuỗi mã rỗng `""` (`TC-28`) | Ở HW02 các ca lân cận `±1 ₫` và làm tròn phần thập phân đang chờ làm rõ đơn vị tiền tệ nhỏ nhất & quy tắc làm tròn (`P09-Q-01`). Thay vì dùng giả định `δ = 1 ₫`, HW04 đã kiểm thử chính xác **điểm biên bằng ngưỡng `T = min_order_amount`** (`500,000 ₫` ở `TC05` và `300,000 ₫` ở `TC06`) và điểm dưới ngưỡng số tròn (`400,000 ₫` ở `TC10`) hoàn toàn xác định theo SRS. |
 | **FR-15** | `P15-TC-07` (trên sản phẩm có liên kết), `P15-TC-08`, `P15-TC-32`, `P15-TC-33`, `P15-TC-34` | Xóa sản phẩm đang tham chiếu đơn hàng (`Q-04`), giá thực sát 0 `±ε` (`Q-01`), tên toàn khoảng trắng `"   "` (`Q-02`), `GET` ID không tồn tại (`Q-05`) | Thiếu hợp đồng đặc tả trong SRS về khóa ngoại đơn hàng khi xóa, kiểu số thực/nguyên của giá, xử lý chuỗi toàn dấu cách và mã phản hồi khi không tìm thấy ID. Riêng chức năng Xóa CRUD cơ bản đã được kiểm chứng an toàn trên bản ghi sản phẩm mới độc lập ở `HW04-FR15-TC05`. |

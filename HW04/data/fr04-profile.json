@@ -6,15 +6,15 @@
     "category": "positive",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; khôi phục hồ sơ baseline trước khi mở /profile."
+      "summary": "Đăng nhập tài khoản test cô lập theo worker; khôi phục hồ sơ baseline trước khi mở /profile."
     },
     "input": {
       "action": "submit_profile",
@@ -26,7 +26,7 @@
       "shouldAccept": true,
       "expectedDialogText": "Cập nhật thành công!",
       "reloadValues": {
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "name": "Test User",
         "phone": "0912345667",
         "shippingAddress": "12 Duong So 1"
@@ -41,7 +41,7 @@
         "name": "Test User",
         "phone": "0912345667",
         "shipping_address": "12 Duong So 1",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -53,15 +53,15 @@
     "category": "edge",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
     },
     "input": {
       "action": "submit_profile",
@@ -73,7 +73,7 @@
       "shouldAccept": true,
       "expectedDialogText": "Cập nhật thành công!",
       "reloadValues": {
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "name": "Test User",
         "phone": "01234567890",
         "shippingAddress": "12 Duong So 1"
@@ -88,7 +88,7 @@
         "name": "Test User",
         "phone": "01234567890",
         "shipping_address": "12 Duong So 1",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -100,15 +100,15 @@
     "category": "positive",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
     },
     "input": {
       "action": "submit_profile",
@@ -120,7 +120,7 @@
       "shouldAccept": true,
       "expectedDialogText": "Cập nhật thành công!",
       "reloadValues": {
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "name": "Nguyễn Văn An",
         "phone": "0909123456",
         "shippingAddress": "456 Lê Lợi, Phường Bến Thành, Quận 1, TP.HCM"
@@ -135,7 +135,7 @@
         "name": "Nguyễn Văn An",
         "phone": "0909123456",
         "shipping_address": "456 Lê Lợi, Phường Bến Thành, Quận 1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -147,15 +147,15 @@
     "category": "positive",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com và điều hướng tới /profile."
+      "summary": "Đăng nhập tài khoản test cô lập và điều hướng tới /profile."
     },
     "input": {
       "action": "verify_email_readonly",
@@ -166,8 +166,8 @@
     "expectedUiResult": {
       "shouldAccept": true,
       "emailDisabled": true,
-      "expectedEmailValue": "test@eshop.com",
-      "summary": "Ô Email hiển thị 'test@eshop.com', có thuộc tính disabled và không cho phép người dùng chỉnh sửa qua UI."
+      "expectedEmailValue": "{{SCOPED_USER_EMAIL}}",
+      "summary": "Ô Email hiển thị đúng email phiên đăng nhập hiện tại, có thuộc tính disabled và không cho phép chỉnh sửa qua UI."
     },
     "expectedApiStatus": null,
     "expectedPersistence": {
@@ -177,7 +177,7 @@
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -189,12 +189,12 @@
     "category": "negative",
     "precondition": {
       "authenticated": false,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
       "summary": "Phiên trình duyệt sạch (không có JWT token trong localStorage)."
@@ -219,7 +219,7 @@
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -231,15 +231,15 @@
     "category": "negative",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
     },
     "input": {
       "action": "submit_profile",
@@ -249,8 +249,8 @@
     },
     "expectedUiResult": {
       "shouldAccept": false,
-      "forbiddenDialogText": "Cập nhật thành công!",
-      "summary": "Từ chối SĐT dài 8 chữ số, cảnh báo lỗi trên UI và không cập nhật hồ sơ."
+      "expectedDialogPattern": "Số điện thoại không hợp lệ",
+      "summary": "Từ chối SĐT dài 8 chữ số bằng thông báo lỗi validation SĐT, không cập nhật hồ sơ."
     },
     "expectedApiStatus": null,
     "expectedPersistence": {
@@ -260,7 +260,7 @@
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -272,15 +272,15 @@
     "category": "edge",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
     },
     "input": {
       "action": "submit_profile",
@@ -290,8 +290,8 @@
     },
     "expectedUiResult": {
       "shouldAccept": false,
-      "forbiddenDialogText": "Cập nhật thành công!",
-      "summary": "Từ chối SĐT biên dưới 9 chữ số (min - 1), hiển thị lỗi và giữ nguyên dữ liệu baseline khi reload."
+      "expectedDialogPattern": "Số điện thoại không hợp lệ",
+      "summary": "Từ chối SĐT biên dưới 9 chữ số (min - 1), hiển thị lỗi SĐT không hợp lệ và giữ nguyên baseline khi reload."
     },
     "expectedApiStatus": null,
     "expectedPersistence": {
@@ -301,7 +301,7 @@
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -313,15 +313,15 @@
     "category": "edge",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
     },
     "input": {
       "action": "submit_profile",
@@ -331,8 +331,8 @@
     },
     "expectedUiResult": {
       "shouldAccept": false,
-      "forbiddenDialogText": "Cập nhật thành công!",
-      "summary": "Từ chối SĐT biên trên 12 chữ số (max + 1), hiển thị lỗi và không gửi cập nhật thành công."
+      "expectedDialogPattern": "Số điện thoại không hợp lệ",
+      "summary": "Từ chối SĐT biên trên 12 chữ số (max + 1), hiển thị lỗi SĐT không hợp lệ và không gửi cập nhật."
     },
     "expectedApiStatus": null,
     "expectedPersistence": {
@@ -342,7 +342,7 @@
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -354,15 +354,15 @@
     "category": "negative",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
     },
     "input": {
       "action": "submit_profile",
@@ -372,8 +372,8 @@
     },
     "expectedUiResult": {
       "shouldAccept": false,
-      "forbiddenDialogText": "Cập nhật thành công!",
-      "summary": "Từ chối SĐT dài 13 chữ số, báo lỗi validation trên giao diện."
+      "expectedDialogPattern": "Số điện thoại không hợp lệ",
+      "summary": "Từ chối SĐT dài 13 chữ số, báo lỗi SĐT không hợp lệ trên giao diện."
     },
     "expectedApiStatus": null,
     "expectedPersistence": {
@@ -383,7 +383,7 @@
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -395,15 +395,15 @@
     "category": "negative",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
     },
     "input": {
       "action": "submit_profile",
@@ -413,8 +413,8 @@
     },
     "expectedUiResult": {
       "shouldAccept": false,
-      "forbiddenDialogText": "Cập nhật thành công!",
-      "summary": "Theo đặc tả FR-04 (SĐT phải bắt đầu bằng 0), UI/Backend phải từ chối '1912345667' và không hiển thị 'Cập nhật thành công!'."
+      "expectedDialogPattern": "không hợp lệ",
+      "summary": "Theo đặc tả FR-04 (SĐT phải bắt đầu bằng 0), UI/Backend phải từ chối '1912345667' bằng thông báo không hợp lệ."
     },
     "expectedApiStatus": 400,
     "expectedPersistence": {
@@ -424,7 +424,7 @@
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -436,15 +436,15 @@
     "category": "edge",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
     },
     "input": {
       "action": "submit_profile",
@@ -454,8 +454,8 @@
     },
     "expectedUiResult": {
       "shouldAccept": false,
-      "forbiddenDialogText": "Cập nhật thành công!",
-      "summary": "Theo đặc tả FR-04 (bắt đầu bằng 0 và dài 10–11 chữ số), chuỗi 9 chữ số '912345678' phải bị từ chối, không được cập nhật thành công."
+      "expectedDialogPattern": "không hợp lệ",
+      "summary": "Theo đặc tả FR-04 (bắt đầu bằng 0 và dài 10–11 chữ số), chuỗi 9 chữ số '912345678' phải bị từ chối với thông báo không hợp lệ."
     },
     "expectedApiStatus": 400,
     "expectedPersistence": {
@@ -465,7 +465,7 @@
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -477,15 +477,15 @@
     "category": "negative",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
     },
     "input": {
       "action": "submit_profile",
@@ -495,8 +495,8 @@
     },
     "expectedUiResult": {
       "shouldAccept": false,
-      "forbiddenDialogText": "Cập nhật thành công!",
-      "summary": "Từ chối SĐT chứa chữ cái 'a', báo lỗi validation và không lưu thay đổi."
+      "expectedDialogPattern": "Số điện thoại không hợp lệ",
+      "summary": "Từ chối SĐT chứa chữ cái 'a', báo lỗi SĐT không hợp lệ và không lưu thay đổi."
     },
     "expectedApiStatus": null,
     "expectedPersistence": {
@@ -506,7 +506,7 @@
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }
@@ -518,15 +518,15 @@
     "category": "negative",
     "precondition": {
       "authenticated": true,
-      "userEmail": "test@eshop.com",
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
       "baselineProfile": {
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       },
-      "summary": "Đăng nhập tài khoản test@eshop.com; hồ sơ ở trạng thái baseline."
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
     },
     "input": {
       "action": "submit_profile",
@@ -536,8 +536,8 @@
     },
     "expectedUiResult": {
       "shouldAccept": false,
-      "forbiddenDialogText": "Cập nhật thành công!",
-      "summary": "Từ chối SĐT chứa ký tự đặc biệt '!', hiển thị cảnh báo lỗi và giữ nguyên dữ liệu DB."
+      "expectedDialogPattern": "Số điện thoại không hợp lệ",
+      "summary": "Từ chối SĐT chứa ký tự đặc biệt '!', hiển thị cảnh báo SĐT không hợp lệ và giữ nguyên dữ liệu DB."
     },
     "expectedApiStatus": null,
     "expectedPersistence": {
@@ -547,7 +547,89 @@
         "name": "Test User",
         "phone": "0987654321",
         "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
-        "email": "test@eshop.com",
+        "email": "{{SCOPED_USER_EMAIL}}",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC14",
+    "hw02Ref": "P04-TC-16 (UI HTML5 Required) / SRS FR-04 (R-02)",
+    "title": "Chặn cập nhật hồ sơ khi bỏ trống trường bắt buộc Họ Tên",
+    "category": "edge",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "{{SCOPED_USER_EMAIL}}",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test cô lập; hồ sơ ở trạng thái baseline."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "",
+      "phone": "0912345667",
+      "shippingAddress": "12 Duong So 1"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "expectNameValueMissing": true,
+      "summary": "Trình duyệt chặn submit qua HTML5 constraint validation trên ô Họ Tên (validity.valueMissing = true, validationMessage khác rỗng), không bật dialog và không gọi PUT."
+    },
+    "expectedApiStatus": null,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "{{SCOPED_USER_EMAIL}}",
+        "role": "user"
+      }
+    }
+  },
+  {
+    "tcId": "HW04-FR04-TC15",
+    "hw02Ref": "P04-TC-17 (UI Whitespace Name) / SRS FR-04 (R-02)",
+    "title": "Từ chối cập nhật hồ sơ khi trường Họ Tên chỉ chứa khoảng trắng",
+    "category": "negative",
+    "precondition": {
+      "authenticated": true,
+      "userEmail": "{{SCOPED_USER_EMAIL}}",
+      "baselineProfile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "{{SCOPED_USER_EMAIL}}",
+        "role": "user"
+      },
+      "summary": "Đăng nhập tài khoản test cô lập; dùng SĐT vượt qua regex hiện tại để cô lập kiểm tra hành vi lưu Họ Tên chỉ gồm khoảng trắng."
+    },
+    "input": {
+      "action": "submit_profile",
+      "name": "   ",
+      "phone": "1912345678",
+      "shippingAddress": "99 Hai Ba Trung"
+    },
+    "expectedUiResult": {
+      "shouldAccept": false,
+      "expectedDialogPattern": "không hợp lệ|họ tên|vui lòng nhập",
+      "summary": "Hệ thống không được phép lưu Họ Tên rỗng chỉ gồm khoảng trắng ('   ') vào hồ sơ người dùng; phải từ chối và giữ nguyên tên baseline."
+    },
+    "expectedApiStatus": 400,
+    "expectedPersistence": {
+      "shouldPersist": false,
+      "unchangedFromBaseline": true,
+      "profile": {
+        "name": "Test User",
+        "phone": "0987654321",
+        "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+        "email": "{{SCOPED_USER_EMAIL}}",
         "role": "user"
       }
     }

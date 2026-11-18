@@ -1,13 +1,13 @@
 import { test, expect } from '../fixtures/test-fixtures';
 import profileTestCases from '../data/fr04-profile.json';
 
-interface BaselineProfileData {
+type BaselineProfileData = {
   name: string;
   phone: string;
   shipping_address: string;
   email: string;
   role: string;
-}
+};
 
 interface ProfileTestCase {
   tcId: string;
@@ -29,7 +29,8 @@ interface ProfileTestCase {
   expectedUiResult: {
     shouldAccept: boolean;
     expectedDialogText?: string;
-    forbiddenDialogText?: string;
+    expectedDialogPattern?: string;
+    expectNameValueMissing?: boolean;
     emailDisabled?: boolean;
     expectedEmailValue?: string;
     unauthenticatedPrompt?: string;
@@ -47,6 +48,23 @@ interface ProfileTestCase {
     shouldPersist: boolean;
     unchangedFromBaseline: boolean;
     profile: BaselineProfileData;
+  };
+}
+
+const EMAIL_TOKEN = '{{SCOPED_USER_EMAIL}}';
+
+function resolveEmailToken(rawValue: string | undefined, scopedEmail: string): string {
+  if (!rawValue) return '';
+  return rawValue.replaceAll(EMAIL_TOKEN, scopedEmail);
+}
+
+function resolveProfileObject(
+  profile: BaselineProfileData,
+  scopedEmail: string,
+): BaselineProfileData {
+  return {
+    ...profile,
+    email: resolveEmailToken(profile.email, scopedEmail),
   };
 }
 
@@ -81,30 +99,36 @@ test.describe('FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI)', () =>
         return;
       }
 
-      const baseline = tc.precondition.baselineProfile;
+      const rawBaseline = tc.precondition.baselineProfile;
       const scopedUser = await createScopedUser({
-        name: baseline.name,
-        phone: baseline.phone,
-        shipping_address: baseline.shipping_address,
+        name: rawBaseline.name,
+        phone: rawBaseline.phone,
+        shipping_address: rawBaseline.shipping_address,
       });
+      const expectedBaseline = resolveProfileObject(rawBaseline, scopedUser.email);
+      const expectedPersistedProfile = resolveProfileObject(
+        tc.expectedPersistence.profile,
+        scopedUser.email,
+      );
 
       await loginPage.loginAsUser(scopedUser.email, scopedUser.password);
       await profilePage.gotoAuthenticated();
 
       // Kiểm tra trường chỉ đọc Email (P04-TC-09)
       if (tc.input.action === 'verify_email_readonly') {
-        // ACT: Đọc trạng thái các trường trên trang Hồ sơ
+        const expectedEmail = resolveEmailToken(
+          tc.expectedUiResult.expectedEmailValue,
+          scopedUser.email,
+        );
         const currentValues = await profilePage.readFormValues();
 
-        // ASSERT: Ô Email bị khóa (disabled), không cho sửa và khớp tài khoản đang đăng nhập
         await expect(profilePage.emailInput).toBeDisabled();
         await expect(profilePage.emailInput).not.toBeEditable();
-        await expect(profilePage.emailInput).toHaveValue(scopedUser.email);
+        await expect(profilePage.emailInput).toHaveValue(expectedEmail);
         expect(currentValues.isEmailDisabled).toBe(Boolean(tc.expectedUiResult.emailDisabled));
 
         const persisted = await dataManager.getUserProfileByApi(scopedUser.token);
-        expect(persisted.email).toBe(scopedUser.email);
-        expect(persisted.role).toBe(tc.expectedPersistence.profile.role);
+        expect(persisted).toMatchObject(expectedPersistedProfile);
         return;
       }
 
@@ -119,7 +143,7 @@ test.describe('FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI)', () =>
       const outcome = await profilePage.submitAndCaptureOutcome();
 
       // ============================================================
-      // ASSERT: Kiểm chứng phản hồi UI, HTTP status & dữ liệu bền vững
+      // ASSERT: Kiểm chứng phản hồi UI, HTML5 validity, API & DB
       // ============================================================
       if (tc.expectedUiResult.shouldAccept) {
         expect(outcome.dialogMessage).toBe(tc.expectedUiResult.expectedDialogText);
@@ -127,7 +151,11 @@ test.describe('FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI)', () =>
 
         await profilePage.reloadAuthenticated();
         if (tc.expectedUiResult.reloadValues) {
-          await expect(profilePage.emailInput).toHaveValue(scopedUser.email);
+          const expectedReloadEmail = resolveEmailToken(
+            tc.expectedUiResult.reloadValues.email,
+            scopedUser.email,
+          );
+          await expect(profilePage.emailInput).toHaveValue(expectedReloadEmail);
           await expect(profilePage.nameInput).toHaveValue(tc.expectedUiResult.reloadValues.name);
           await expect(profilePage.phoneInput).toHaveValue(tc.expectedUiResult.reloadValues.phone);
           await expect(profilePage.shippingAddressInput).toHaveValue(
@@ -136,40 +164,47 @@ test.describe('FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI)', () =>
         }
 
         const persisted = await dataManager.getUserProfileByApi(scopedUser.token);
-        expect(persisted).toMatchObject({
-          name: tc.expectedPersistence.profile.name,
-          phone: tc.expectedPersistence.profile.phone,
-          shipping_address: tc.expectedPersistence.profile.shipping_address,
-          email: scopedUser.email,
-          role: tc.expectedPersistence.profile.role,
-        });
+        expect(persisted).toMatchObject(expectedPersistedProfile);
+      } else if (tc.expectedUiResult.expectNameValueMissing) {
+        await expect(profilePage.nameInput).toHaveJSProperty('validity.valueMissing', true);
+        expect(outcome.nameValidationMessage.trim().length).toBeGreaterThan(0);
+        expect(outcome.dialogMessage).toBeNull();
+        expect(outcome.apiStatus).toBeNull();
+
+        await profilePage.reloadAuthenticated();
+        await expect(profilePage.nameInput).toHaveValue(expectedBaseline.name);
+        await expect(profilePage.phoneInput).toHaveValue(expectedBaseline.phone);
+        await expect(profilePage.shippingAddressInput).toHaveValue(
+          expectedBaseline.shipping_address,
+        );
+
+        const persisted = await dataManager.getUserProfileByApi(scopedUser.token);
+        expect(persisted).toMatchObject(expectedPersistedProfile);
       } else {
-        if (tc.expectedUiResult.forbiddenDialogText) {
-          expect(outcome.dialogMessage).not.toBe(tc.expectedUiResult.forbiddenDialogText);
+        expect(outcome.dialogMessage, 'Phải hiển thị thông báo từ chối rõ ràng').not.toBeNull();
+        if (tc.expectedUiResult.expectedDialogPattern) {
+          expect(outcome.dialogMessage ?? '').toMatch(
+            new RegExp(tc.expectedUiResult.expectedDialogPattern, 'i'),
+          );
         }
 
         if (tc.expectedApiStatus === null) {
           expect(outcome.apiStatus).toBeNull();
         } else {
-          // Trường hợp UI không chặn thì Backend phải từ chối bằng mã lỗi 4xx (không được trả 200)
           expect(
             outcome.apiStatus === null || outcome.apiStatus === tc.expectedApiStatus,
           ).toBeTruthy();
         }
 
         await profilePage.reloadAuthenticated();
-        await expect(profilePage.nameInput).toHaveValue(baseline.name);
-        await expect(profilePage.phoneInput).toHaveValue(baseline.phone);
-        await expect(profilePage.shippingAddressInput).toHaveValue(baseline.shipping_address);
+        await expect(profilePage.nameInput).toHaveValue(expectedBaseline.name);
+        await expect(profilePage.phoneInput).toHaveValue(expectedBaseline.phone);
+        await expect(profilePage.shippingAddressInput).toHaveValue(
+          expectedBaseline.shipping_address,
+        );
 
         const persisted = await dataManager.getUserProfileByApi(scopedUser.token);
-        expect(persisted).toMatchObject({
-          name: baseline.name,
-          phone: baseline.phone,
-          shipping_address: baseline.shipping_address,
-          email: scopedUser.email,
-          role: baseline.role,
-        });
+        expect(persisted).toMatchObject(expectedPersistedProfile);
       }
     });
   }
