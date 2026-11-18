@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EShop feature cases",
+  "type": "array",
+  "minItems": 12,
+  "allOf": [
+    { "contains": { "properties": { "category": { "const": "positive" } } } },
+    { "contains": { "properties": { "category": { "const": "negative" } } } },
+    { "contains": { "properties": { "category": { "const": "edge" } } } }
+  ],
+  "items": {
+    "type": "object",
+    "required": ["tcId", "title", "category", "precondition", "input", "expectedUiResult", "expectedApiStatus", "expectedPersistence"],
+    "anyOf": [{ "required": ["hw02Ref"] }, { "required": ["requirementRef"] }],
+    "properties": {
+      "tcId": { "type": "string", "pattern": "^HW04-FR[0-9]+-TC[0-9]+$" },
+      "title": { "$ref": "#/$defs/text" },
+      "hw02Ref": { "$ref": "#/$defs/text" },
+      "requirementRef": { "$ref": "#/$defs/text" },
+      "category": { "enum": ["positive", "negative", "edge"] },
+      "precondition": { "$ref": "#/$defs/record" },
+      "input": { "type": "object" },
+      "expectedUiResult": { "$ref": "#/$defs/record" },
+      "expectedApiStatus": { "type": ["integer", "null"], "minimum": 100, "maximum": 599 },
+      "expectedPersistence": { "$ref": "#/$defs/record" }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "record": { "type": "object", "minProperties": 1 }
+  }
+}

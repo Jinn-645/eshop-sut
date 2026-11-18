@@ -48,6 +48,7 @@ export default defineConfig({
   },
   reporter: [
     ['list'],
+    ...(process.env.MATRIX_JSON ? [['json', { outputFile: process.env.MATRIX_JSON }] as [string, { outputFile: string }]] : []),
     [
       'html',
       {
@@ -70,8 +71,8 @@ export default defineConfig({
     actionTimeout: 15_000,
     navigationTimeout: 30_000,
     screenshot: 'only-on-failure',
-    trace: 'retain-on-failure',
-    video: 'retain-on-failure',
+    trace: process.env.MATRIX_JSON ? 'off' : 'retain-on-failure',
+    video: process.env.MATRIX_JSON ? 'off' : 'retain-on-failure',
   },
   projects: [
     {

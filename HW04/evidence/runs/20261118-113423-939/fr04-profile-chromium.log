@@ -1,0 +1,989 @@
+◇ injected env (7) from .env
+◇ injected env (0) from .env
+
+Running 15 tests using 1 worker
+
+(node:28696) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  x   1 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC01 [positive] - Cập nhật hồ sơ hợp lệ với SĐT 10 chữ số bắt đầu bằng 0 (P04-TC-01) (4.7s)
+(node:21644) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  x   2 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC02 [edge] - Cập nhật hồ sơ hợp lệ tại biên trên SĐT 11 chữ số bắt đầu bằng 0 (P04-TC-02) (3.7s)
+(node:37836) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  x   3 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC03 [positive] - Cập nhật đồng thời Họ tên tiếng Việt, Địa chỉ giao hàng mới và SĐT 10 số hợp lệ (SRS FR-04 (R-02, R-09) / P04-TC-10 (UI Adaptation)) (6.7s)
+(node:22552) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  ok  4 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC04 [positive] - Kiểm tra trường Email hiển thị đúng tài khoản và bị khóa chỉnh sửa trên giao diện (P04-TC-09) (514ms)
+  ok  5 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC05 [negative] - Chặn hiển thị biểu mẫu cập nhật hồ sơ khi truy cập /profile chưa đăng nhập (P04-TC-12 (UI Adaptation) / SRS FR-04 (R-01)) (270ms)
+  ok  6 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC06 [negative] - Từ chối cập nhật hồ sơ khi SĐT quá ngắn (8 chữ số) (P04-TC-03) (555ms)
+  ok  7 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC07 [edge] - Từ chối cập nhật tại biên dưới không hợp lệ — SĐT 9 chữ số bắt đầu bằng 0 (P04-TC-04) (575ms)
+  ok  8 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC08 [edge] - Từ chối cập nhật tại biên trên không hợp lệ — SĐT 12 chữ số bắt đầu bằng 0 (P04-TC-05) (563ms)
+  ok  9 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC09 [negative] - Từ chối cập nhật khi SĐT vượt xa độ dài tối đa (13 chữ số) (P04-TC-06) (536ms)
+  x  10 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC10 [negative] - Từ chối cập nhật khi SĐT đủ 10 chữ số nhưng sai tiền tố (không bắt đầu bằng 0) (P04-TC-07 / P04-TC-11) (6.6s)
+(node:36984) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  x  11 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC11 [edge] - Từ chối cập nhật tại biên 9 chữ số đồng thời sai tiền tố (bắt đầu bằng 9) (SRS FR-04 (R-03, R-04 Boundary)) (6.7s)
+(node:32672) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  ok 12 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC12 [negative] - Từ chối cập nhật khi SĐT 10 ký tự có chứa chữ cái (P04-TC-08) (628ms)
+  ok 13 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC13 [negative] - Từ chối cập nhật khi SĐT 10 ký tự có chứa ký tự đặc biệt (SRS FR-04 (R-05 Special Character)) (568ms)
+  ok 14 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC14 [edge] - Chặn cập nhật hồ sơ khi bỏ trống trường bắt buộc Họ Tên (P04-TC-16 (UI HTML5 Required) / SRS FR-04 (R-02)) (559ms)
+  x  15 [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC15 [negative] - Từ chối cập nhật hồ sơ khi trường Họ Tên chỉ chứa khoảng trắng (P04-TC-17 (UI Whitespace Name) / SRS FR-04 (R-02)) (6.6s)
+
+
+  1) [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC01 [positive] - Cập nhật hồ sơ hợp lệ với SĐT 10 chữ số bắt đầu bằng 0 (P04-TC-01) › Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence) 
+
+    Error: [HW04-FR04-TC01] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Cập nhật thành công!"
+    Received: "Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số."
+
+      181 |               `[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`,
+      182 |             )
+    > 183 |             .toBe(tc.expectedUiResult.expectedDialogText);
+          |              ^
+      184 |           expect
+      185 |             .soft(
+      186 |               outcome.apiStatus,
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:183:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC01] PUT /api/users/me phải trả về HTTP 200
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: null
+
+      187 |               `[${tc.tcId}] PUT /api/users/me phải trả về HTTP ${tc.expectedApiStatus}`,
+      188 |             )
+    > 189 |             .toBe(tc.expectedApiStatus);
+          |              ^
+      190 |         } else if (tc.expectedUiResult.expectNameValueMissing) {
+      191 |           // Pattern 2: HTML5 Constraint Validation DOM property (tương thích đa trình duyệt)
+      192 |           await expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:189:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC01] Giá trị SĐT trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('VD: 0912345678')
+    Expected: "0912345667"
+    Received: "0987654321"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC01] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms
+      - waiting for getByPlaceholder('VD: 0912345678')
+        15 × locator resolved to <input type="text" value="0987654321" placeholder="VD: 0912345678" class="w-full border p-2 rounded"/>
+           - unexpected value "0987654321"
+
+
+      298 |         await expect
+      299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)
+    > 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });
+          |            ^
+      301 |         await expect
+      302 |           .soft(
+      303 |             profilePage.shippingAddressInput,
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:300:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC01] Giá trị Địa chỉ giao hàng trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('Nhập địa chỉ của bạn')
+    Expected: "12 Duong So 1"
+    Received: "100 Nguyen Hue, Q1, TP.HCM"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC01] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms
+      - waiting for getByPlaceholder('Nhập địa chỉ của bạn')
+        16 × locator resolved to <textarea placeholder="Nhập địa chỉ của bạn" class="w-full border p-2 rounded h-24">100 Nguyen Hue, Q1, TP.HCM</textarea>
+           - unexpected value "100 Nguyen Hue, Q1, TP.HCM"
+
+
+      304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,
+      305 |           )
+    > 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });
+          |            ^
+      307 |
+      308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)
+      309 |         expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:306:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC01] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng
+
+    expect(received).toMatchObject(expected)
+
+    - Expected  - 2
+    + Received  + 2
+
+      Object {
+        "email": "hw04.chromiumw0.17949764664697270@eshop.local",
+        "name": "Test User",
+    -   "phone": "0912345667",
+    +   "phone": "0987654321",
+        "role": "user",
+    -   "shipping_address": "12 Duong So 1",
+    +   "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+      }
+
+      312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,
+      313 |           )
+    > 314 |           .toMatchObject(expectedPersistedProfile);
+          |            ^
+      315 |       });
+      316 |     });
+      317 |   }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:314:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-dba4c-ố-bắt-đầu-bằng-0-P04-TC-01--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-dba4c-ố-bắt-đầu-bằng-0-P04-TC-01--chromium\error-context.md
+
+  2) [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC02 [edge] - Cập nhật hồ sơ hợp lệ tại biên trên SĐT 11 chữ số bắt đầu bằng 0 (P04-TC-02) › Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence) 
+
+    Error: [HW04-FR04-TC02] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Cập nhật thành công!"
+    Received: "Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số."
+
+      181 |               `[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`,
+      182 |             )
+    > 183 |             .toBe(tc.expectedUiResult.expectedDialogText);
+          |              ^
+      184 |           expect
+      185 |             .soft(
+      186 |               outcome.apiStatus,
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:183:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC02] PUT /api/users/me phải trả về HTTP 200
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: null
+
+      187 |               `[${tc.tcId}] PUT /api/users/me phải trả về HTTP ${tc.expectedApiStatus}`,
+      188 |             )
+    > 189 |             .toBe(tc.expectedApiStatus);
+          |              ^
+      190 |         } else if (tc.expectedUiResult.expectNameValueMissing) {
+      191 |           // Pattern 2: HTML5 Constraint Validation DOM property (tương thích đa trình duyệt)
+      192 |           await expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:189:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC02] Giá trị SĐT trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('VD: 0912345678')
+    Expected: "01234567890"
+    Received: "0987654321"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC02] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms
+      - waiting for getByPlaceholder('VD: 0912345678')
+        15 × locator resolved to <input type="text" value="0987654321" placeholder="VD: 0912345678" class="w-full border p-2 rounded"/>
+           - unexpected value "0987654321"
+
+
+      298 |         await expect
+      299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)
+    > 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });
+          |            ^
+      301 |         await expect
+      302 |           .soft(
+      303 |             profilePage.shippingAddressInput,
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:300:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC02] Giá trị Địa chỉ giao hàng trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('Nhập địa chỉ của bạn')
+    Expected: "12 Duong So 1"
+    Received: "100 Nguyen Hue, Q1, TP.HCM"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC02] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms
+      - waiting for getByPlaceholder('Nhập địa chỉ của bạn')
+        15 × locator resolved to <textarea placeholder="Nhập địa chỉ của bạn" class="w-full border p-2 rounded h-24">100 Nguyen Hue, Q1, TP.HCM</textarea>
+           - unexpected value "100 Nguyen Hue, Q1, TP.HCM"
+
+
+      304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,
+      305 |           )
+    > 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });
+          |            ^
+      307 |
+      308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)
+      309 |         expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:306:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC02] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng
+
+    expect(received).toMatchObject(expected)
+
+    - Expected  - 2
+    + Received  + 2
+
+      Object {
+        "email": "hw04.chromiumw1.17949764716925156@eshop.local",
+        "name": "Test User",
+    -   "phone": "01234567890",
+    +   "phone": "0987654321",
+        "role": "user",
+    -   "shipping_address": "12 Duong So 1",
+    +   "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+      }
+
+      312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,
+      313 |           )
+    > 314 |           .toMatchObject(expectedPersistedProfile);
+          |            ^
+      315 |       });
+      316 |     });
+      317 |   }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:314:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-c84f9-ố-bắt-đầu-bằng-0-P04-TC-02--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-c84f9-ố-bắt-đầu-bằng-0-P04-TC-02--chromium\error-context.md
+
+  3) [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC03 [positive] - Cập nhật đồng thời Họ tên tiếng Việt, Địa chỉ giao hàng mới và SĐT 10 số hợp lệ (SRS FR-04 (R-02, R-09) / P04-TC-10 (UI Adaptation)) › Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence) 
+
+    Error: [HW04-FR04-TC03] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Cập nhật thành công!"
+    Received: "Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số."
+
+      181 |               `[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`,
+      182 |             )
+    > 183 |             .toBe(tc.expectedUiResult.expectedDialogText);
+          |              ^
+      184 |           expect
+      185 |             .soft(
+      186 |               outcome.apiStatus,
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:183:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC03] PUT /api/users/me phải trả về HTTP 200
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: null
+
+      187 |               `[${tc.tcId}] PUT /api/users/me phải trả về HTTP ${tc.expectedApiStatus}`,
+      188 |             )
+    > 189 |             .toBe(tc.expectedApiStatus);
+          |              ^
+      190 |         } else if (tc.expectedUiResult.expectNameValueMissing) {
+      191 |           // Pattern 2: HTML5 Constraint Validation DOM property (tương thích đa trình duyệt)
+      192 |           await expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:189:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC03] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi
+
+    expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('link', { name: /Chào,/ })
+    Expected substring: "Chào, Nguyễn Văn An"
+    Received string:    "Chào, Test User"
+    Timeout: 1500ms
+
+    Call log:
+      - [HW04-FR04-TC03] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi getByRole('link', { name: /Chào,/ }) with timeout 1500ms
+      - waiting for getByRole('link', { name: /Chào,/ })
+        15 × locator resolved to <a href="/profile" data-discover="true" class="hover:underline text-yellow-300">…</a>
+           - unexpected value "Chào, Test User"
+
+
+      286 |             `[${tc.tcId}] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi`,
+      287 |           )
+    > 288 |           .toContainText(`Chào, ${expectedPersistedProfile.name}`, { timeout: 1_500 });
+          |            ^
+      289 |         await expect
+      290 |           .soft(profilePage.emailInput, `[${tc.tcId}] Ô Email vẫn phải bị khóa sau khi reload`)
+      291 |           .toBeDisabled({ timeout: 1_500 });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:288:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC03] Giá trị Họ Tên trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')
+    Expected: "Nguyễn Văn An"
+    Received: "Test User"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC03] Giá trị Họ Tên trên UI sau khi F5 locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox') with timeout 1500ms
+      - waiting for locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')
+        15 × locator resolved to <input required="" type="text" value="Test User" class="w-full border p-2 rounded"/>
+           - unexpected value "Test User"
+
+
+      295 |         await expect
+      296 |           .soft(profilePage.nameInput, `[${tc.tcId}] Giá trị Họ Tên trên UI sau khi F5`)
+    > 297 |           .toHaveValue(expectedUiAfterReload.name, { timeout: 1_500 });
+          |            ^
+      298 |         await expect
+      299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)
+      300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:297:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC03] Giá trị SĐT trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('VD: 0912345678')
+    Expected: "0909123456"
+    Received: "0987654321"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC03] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms
+      - waiting for getByPlaceholder('VD: 0912345678')
+        15 × locator resolved to <input type="text" value="0987654321" placeholder="VD: 0912345678" class="w-full border p-2 rounded"/>
+           - unexpected value "0987654321"
+
+
+      298 |         await expect
+      299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)
+    > 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });
+          |            ^
+      301 |         await expect
+      302 |           .soft(
+      303 |             profilePage.shippingAddressInput,
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:300:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC03] Giá trị Địa chỉ giao hàng trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('Nhập địa chỉ của bạn')
+    Expected: "456 Lê Lợi, Phường Bến Thành, Quận 1, TP.HCM"
+    Received: "100 Nguyen Hue, Q1, TP.HCM"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC03] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms
+      - waiting for getByPlaceholder('Nhập địa chỉ của bạn')
+        15 × locator resolved to <textarea placeholder="Nhập địa chỉ của bạn" class="w-full border p-2 rounded h-24">100 Nguyen Hue, Q1, TP.HCM</textarea>
+           - unexpected value "100 Nguyen Hue, Q1, TP.HCM"
+
+
+      304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,
+      305 |           )
+    > 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });
+          |            ^
+      307 |
+      308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)
+      309 |         expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:306:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC03] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng
+
+    expect(received).toMatchObject(expected)
+
+    - Expected  - 3
+    + Received  + 3
+
+      Object {
+        "email": "hw04.chromiumw2.17949764759301362@eshop.local",
+    -   "name": "Nguyễn Văn An",
+    -   "phone": "0909123456",
+    +   "name": "Test User",
+    +   "phone": "0987654321",
+        "role": "user",
+    -   "shipping_address": "456 Lê Lợi, Phường Bến Thành, Quận 1, TP.HCM",
+    +   "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+      }
+
+      312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,
+      313 |           )
+    > 314 |           .toMatchObject(expectedPersistedProfile);
+          |            ^
+      315 |       });
+      316 |     });
+      317 |   }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:314:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-e10dd-09-P04-TC-10-UI-Adaptation--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-e10dd-09-P04-TC-10-UI-Adaptation--chromium\error-context.md
+
+  4) [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC10 [negative] - Từ chối cập nhật khi SĐT đủ 10 chữ số nhưng sai tiền tố (không bắt đầu bằng 0) (P04-TC-07 / P04-TC-11) › Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence) 
+
+    Error: [HW04-FR04-TC10] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /không hợp lệ/i
+    Received string:  "Cập nhật thành công!"
+
+      222 |                 `[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`,
+      223 |               )
+    > 224 |               .toMatch(new RegExp(tc.expectedUiResult.expectedDialogPattern, 'i'));
+          |                ^
+      225 |           }
+      226 |
+      227 |           if (tc.expectedApiStatus === null) {
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:224:16
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC10] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP 400, thực tế nhận: 200
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+      235 |                 `[${tc.tcId}] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`,
+      236 |               )
+    > 237 |               .toBeTruthy();
+          |                ^
+      238 |           }
+      239 |         }
+      240 |
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:237:16
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC10] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi
+
+    expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('link', { name: /Chào,/ })
+    Expected substring: "Chào, Test User"
+    Received string:    "Chào, Modified Name"
+    Timeout: 1500ms
+
+    Call log:
+      - [HW04-FR04-TC10] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi getByRole('link', { name: /Chào,/ }) with timeout 1500ms
+      - waiting for getByRole('link', { name: /Chào,/ })
+        15 × locator resolved to <a href="/profile" data-discover="true" class="hover:underline text-yellow-300">…</a>
+           - unexpected value "Chào, Modified Name"
+
+
+      286 |             `[${tc.tcId}] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi`,
+      287 |           )
+    > 288 |           .toContainText(`Chào, ${expectedPersistedProfile.name}`, { timeout: 1_500 });
+          |            ^
+      289 |         await expect
+      290 |           .soft(profilePage.emailInput, `[${tc.tcId}] Ô Email vẫn phải bị khóa sau khi reload`)
+      291 |           .toBeDisabled({ timeout: 1_500 });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:288:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC10] Giá trị Họ Tên trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')
+    Expected: "Test User"
+    Received: "Modified Name"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC10] Giá trị Họ Tên trên UI sau khi F5 locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox') with timeout 1500ms
+      - waiting for locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')
+        15 × locator resolved to <input required="" type="text" value="Modified Name" class="w-full border p-2 rounded"/>
+           - unexpected value "Modified Name"
+
+
+      295 |         await expect
+      296 |           .soft(profilePage.nameInput, `[${tc.tcId}] Giá trị Họ Tên trên UI sau khi F5`)
+    > 297 |           .toHaveValue(expectedUiAfterReload.name, { timeout: 1_500 });
+          |            ^
+      298 |         await expect
+      299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)
+      300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:297:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC10] Giá trị SĐT trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('VD: 0912345678')
+    Expected: "0987654321"
+    Received: "1912345667"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC10] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms
+      - waiting for getByPlaceholder('VD: 0912345678')
+        15 × locator resolved to <input type="text" value="1912345667" placeholder="VD: 0912345678" class="w-full border p-2 rounded"/>
+           - unexpected value "1912345667"
+
+
+      298 |         await expect
+      299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)
+    > 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });
+          |            ^
+      301 |         await expect
+      302 |           .soft(
+      303 |             profilePage.shippingAddressInput,
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:300:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC10] Giá trị Địa chỉ giao hàng trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('Nhập địa chỉ của bạn')
+    Expected: "100 Nguyen Hue, Q1, TP.HCM"
+    Received: "99 Hai Ba Trung"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC10] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms
+      - waiting for getByPlaceholder('Nhập địa chỉ của bạn')
+        15 × locator resolved to <textarea placeholder="Nhập địa chỉ của bạn" class="w-full border p-2 rounded h-24">99 Hai Ba Trung</textarea>
+           - unexpected value "99 Hai Ba Trung"
+
+
+      304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,
+      305 |           )
+    > 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });
+          |            ^
+      307 |
+      308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)
+      309 |         expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:306:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC10] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng
+
+    expect(received).toMatchObject(expected)
+
+    - Expected  - 3
+    + Received  + 3
+
+      Object {
+        "email": "hw04.chromiumw3.17949764862982769@eshop.local",
+    -   "name": "Test User",
+    -   "phone": "0987654321",
+    +   "name": "Modified Name",
+    +   "phone": "1912345667",
+        "role": "user",
+    -   "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+    +   "shipping_address": "99 Hai Ba Trung",
+      }
+
+      312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,
+      313 |           )
+    > 314 |           .toMatchObject(expectedPersistedProfile);
+          |            ^
+      315 |       });
+      316 |     });
+      317 |   }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:314:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-86702-bằng-0-P04-TC-07-P04-TC-11--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-86702-bằng-0-P04-TC-07-P04-TC-11--chromium\error-context.md
+
+  5) [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC11 [edge] - Từ chối cập nhật tại biên 9 chữ số đồng thời sai tiền tố (bắt đầu bằng 9) (SRS FR-04 (R-03, R-04 Boundary)) › Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence) 
+
+    Error: [HW04-FR04-TC11] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /không hợp lệ/i
+    Received string:  "Cập nhật thành công!"
+
+      222 |                 `[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`,
+      223 |               )
+    > 224 |               .toMatch(new RegExp(tc.expectedUiResult.expectedDialogPattern, 'i'));
+          |                ^
+      225 |           }
+      226 |
+      227 |           if (tc.expectedApiStatus === null) {
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:224:16
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC11] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP 400, thực tế nhận: 200
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+      235 |                 `[${tc.tcId}] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`,
+      236 |               )
+    > 237 |               .toBeTruthy();
+          |                ^
+      238 |           }
+      239 |         }
+      240 |
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:237:16
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC11] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi
+
+    expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('link', { name: /Chào,/ })
+    Expected substring: "Chào, Test User"
+    Received string:    "Chào, Modified Name"
+    Timeout: 1500ms
+
+    Call log:
+      - [HW04-FR04-TC11] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi getByRole('link', { name: /Chào,/ }) with timeout 1500ms
+      - waiting for getByRole('link', { name: /Chào,/ })
+        15 × locator resolved to <a href="/profile" data-discover="true" class="hover:underline text-yellow-300">…</a>
+           - unexpected value "Chào, Modified Name"
+
+
+      286 |             `[${tc.tcId}] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi`,
+      287 |           )
+    > 288 |           .toContainText(`Chào, ${expectedPersistedProfile.name}`, { timeout: 1_500 });
+          |            ^
+      289 |         await expect
+      290 |           .soft(profilePage.emailInput, `[${tc.tcId}] Ô Email vẫn phải bị khóa sau khi reload`)
+      291 |           .toBeDisabled({ timeout: 1_500 });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:288:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC11] Giá trị Họ Tên trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')
+    Expected: "Test User"
+    Received: "Modified Name"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC11] Giá trị Họ Tên trên UI sau khi F5 locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox') with timeout 1500ms
+      - waiting for locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')
+        15 × locator resolved to <input required="" type="text" value="Modified Name" class="w-full border p-2 rounded"/>
+           - unexpected value "Modified Name"
+
+
+      295 |         await expect
+      296 |           .soft(profilePage.nameInput, `[${tc.tcId}] Giá trị Họ Tên trên UI sau khi F5`)
+    > 297 |           .toHaveValue(expectedUiAfterReload.name, { timeout: 1_500 });
+          |            ^
+      298 |         await expect
+      299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)
+      300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:297:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC11] Giá trị SĐT trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('VD: 0912345678')
+    Expected: "0987654321"
+    Received: "912345678"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC11] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms
+      - waiting for getByPlaceholder('VD: 0912345678')
+        15 × locator resolved to <input type="text" value="912345678" placeholder="VD: 0912345678" class="w-full border p-2 rounded"/>
+           - unexpected value "912345678"
+
+
+      298 |         await expect
+      299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)
+    > 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });
+          |            ^
+      301 |         await expect
+      302 |           .soft(
+      303 |             profilePage.shippingAddressInput,
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:300:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC11] Giá trị Địa chỉ giao hàng trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('Nhập địa chỉ của bạn')
+    Expected: "100 Nguyen Hue, Q1, TP.HCM"
+    Received: "99 Hai Ba Trung"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC11] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms
+      - waiting for getByPlaceholder('Nhập địa chỉ của bạn')
+        15 × locator resolved to <textarea placeholder="Nhập địa chỉ của bạn" class="w-full border p-2 rounded h-24">99 Hai Ba Trung</textarea>
+           - unexpected value "99 Hai Ba Trung"
+
+
+      304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,
+      305 |           )
+    > 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });
+          |            ^
+      307 |
+      308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)
+      309 |         expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:306:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC11] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng
+
+    expect(received).toMatchObject(expected)
+
+    - Expected  - 3
+    + Received  + 3
+
+      Object {
+        "email": "hw04.chromiumw4.17949764935271685@eshop.local",
+    -   "name": "Test User",
+    -   "phone": "0987654321",
+    +   "name": "Modified Name",
+    +   "phone": "912345678",
+        "role": "user",
+    -   "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+    +   "shipping_address": "99 Hai Ba Trung",
+      }
+
+      312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,
+      313 |           )
+    > 314 |           .toMatchObject(expectedPersistedProfile);
+          |            ^
+      315 |       });
+      316 |     });
+      317 |   }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:314:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-a764e-S-FR-04-R-03-R-04-Boundary--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-a764e-S-FR-04-R-03-R-04-Boundary--chromium\error-context.md
+
+  6) [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC15 [negative] - Từ chối cập nhật hồ sơ khi trường Họ Tên chỉ chứa khoảng trắng (P04-TC-17 (UI Whitespace Name) / SRS FR-04 (R-02)) › Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence) 
+
+    Error: [HW04-FR04-TC15] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /không hợp lệ|họ tên|vui lòng nhập/i
+    Received string:  "Cập nhật thành công!"
+
+      222 |                 `[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`,
+      223 |               )
+    > 224 |               .toMatch(new RegExp(tc.expectedUiResult.expectedDialogPattern, 'i'));
+          |                ^
+      225 |           }
+      226 |
+      227 |           if (tc.expectedApiStatus === null) {
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:224:16
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC15] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP 400, thực tế nhận: 200
+
+    expect(received).toBeTruthy()
+
+    Received: false
+
+      235 |                 `[${tc.tcId}] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`,
+      236 |               )
+    > 237 |               .toBeTruthy();
+          |                ^
+      238 |           }
+      239 |         }
+      240 |
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:237:16
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC15] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi
+
+    expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('link', { name: /Chào,/ })
+    Expected substring: "Chào, Test User"
+    Received string:    "Chào,    "
+    Timeout: 1500ms
+
+    Call log:
+      - [HW04-FR04-TC15] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi getByRole('link', { name: /Chào,/ }) with timeout 1500ms
+      - waiting for getByRole('link', { name: /Chào,/ })
+        15 × locator resolved to <a href="/profile" data-discover="true" class="hover:underline text-yellow-300">…</a>
+           - unexpected value "Chào,    "
+
+
+      286 |             `[${tc.tcId}] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi`,
+      287 |           )
+    > 288 |           .toContainText(`Chào, ${expectedPersistedProfile.name}`, { timeout: 1_500 });
+          |            ^
+      289 |         await expect
+      290 |           .soft(profilePage.emailInput, `[${tc.tcId}] Ô Email vẫn phải bị khóa sau khi reload`)
+      291 |           .toBeDisabled({ timeout: 1_500 });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:288:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC15] Giá trị Họ Tên trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')
+    Expected: "Test User"
+    Received: "   "
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC15] Giá trị Họ Tên trên UI sau khi F5 locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox') with timeout 1500ms
+      - waiting for locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')
+        15 × locator resolved to <input required="" type="text" value="   " class="w-full border p-2 rounded"/>
+           - unexpected value "   "
+
+
+      295 |         await expect
+      296 |           .soft(profilePage.nameInput, `[${tc.tcId}] Giá trị Họ Tên trên UI sau khi F5`)
+    > 297 |           .toHaveValue(expectedUiAfterReload.name, { timeout: 1_500 });
+          |            ^
+      298 |         await expect
+      299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)
+      300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:297:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC15] Giá trị SĐT trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('VD: 0912345678')
+    Expected: "0987654321"
+    Received: "1912345678"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC15] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms
+      - waiting for getByPlaceholder('VD: 0912345678')
+        15 × locator resolved to <input type="text" value="1912345678" placeholder="VD: 0912345678" class="w-full border p-2 rounded"/>
+           - unexpected value "1912345678"
+
+
+      298 |         await expect
+      299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)
+    > 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });
+          |            ^
+      301 |         await expect
+      302 |           .soft(
+      303 |             profilePage.shippingAddressInput,
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:300:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC15] Giá trị Địa chỉ giao hàng trên UI sau khi F5
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByPlaceholder('Nhập địa chỉ của bạn')
+    Expected: "100 Nguyen Hue, Q1, TP.HCM"
+    Received: "99 Hai Ba Trung"
+    Timeout:  1500ms
+
+    Call log:
+      - [HW04-FR04-TC15] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms
+      - waiting for getByPlaceholder('Nhập địa chỉ của bạn')
+        15 × locator resolved to <textarea placeholder="Nhập địa chỉ của bạn" class="w-full border p-2 rounded h-24">99 Hai Ba Trung</textarea>
+           - unexpected value "99 Hai Ba Trung"
+
+
+      304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,
+      305 |           )
+    > 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });
+          |            ^
+      307 |
+      308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)
+      309 |         expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:306:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    Error: [HW04-FR04-TC15] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng
+
+    expect(received).toMatchObject(expected)
+
+    - Expected  - 3
+    + Received  + 3
+
+      Object {
+        "email": "hw04.chromiumw5.17949765025355357@eshop.local",
+    -   "name": "Test User",
+    -   "phone": "0987654321",
+    +   "name": "   ",
+    +   "phone": "1912345678",
+        "role": "user",
+    -   "shipping_address": "100 Nguyen Hue, Q1, TP.HCM",
+    +   "shipping_address": "99 Hai Ba Trung",
+      }
+
+      312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,
+      313 |           )
+    > 314 |           .toMatchObject(expectedPersistedProfile);
+          |            ^
+      315 |       });
+      316 |     });
+      317 |   }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:314:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr04-profile.spec.ts:175:7
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-64064-espace-Name-SRS-FR-04-R-02--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr04-profile-chromium\fr04-profile-FR-04-Quản-lý-64064-espace-Name-SRS-FR-04-R-02--chromium\error-context.md
+
+  6 failed
+    [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC01 [positive] - Cập nhật hồ sơ hợp lệ với SĐT 10 chữ số bắt đầu bằng 0 (P04-TC-01) 
+    [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC02 [edge] - Cập nhật hồ sơ hợp lệ tại biên trên SĐT 11 chữ số bắt đầu bằng 0 (P04-TC-02) 
+    [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC03 [positive] - Cập nhật đồng thời Họ tên tiếng Việt, Địa chỉ giao hàng mới và SĐT 10 số hợp lệ (SRS FR-04 (R-02, R-09) / P04-TC-10 (UI Adaptation)) 
+    [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC10 [negative] - Từ chối cập nhật khi SĐT đủ 10 chữ số nhưng sai tiền tố (không bắt đầu bằng 0) (P04-TC-07 / P04-TC-11) 
+    [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC11 [edge] - Từ chối cập nhật tại biên 9 chữ số đồng thời sai tiền tố (bắt đầu bằng 9) (SRS FR-04 (R-03, R-04 Boundary)) 
+    [chromium] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC15 [negative] - Từ chối cập nhật hồ sơ khi trường Họ Tên chỉ chứa khoảng trắng (P04-TC-17 (UI Whitespace Name) / SRS FR-04 (R-02)) 
+  9 passed (44.2s)

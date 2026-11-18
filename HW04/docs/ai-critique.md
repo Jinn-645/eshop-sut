@@ -1,0 +1,5 @@
+# AI Critique
+
+Trong bài này, điểm yếu rõ nhất của bản nháp AI là kiểm tra đúng thứ tự câu lệnh nhưng chưa đúng thời điểm quan sát ứng dụng. Ở FR-09, kịch bản kiểm tra thông báo áp mã sau khi đặt hàng. Lúc đó form đã bị gỡ khỏi giao diện, nên selector hết thời gian chờ dù nguyên nhân nằm ở kịch bản. Commit 0655921 chuyển kiểm tra form lên trước bước đặt hàng và dành phần sau cho kết quả đơn hàng. Ở FR-04, assertion dừng ngay khi gặp sai lệch đầu tiên nên lần chạy bỏ mất thông tin hồ sơ sau khi tải lại. Phần chỉnh sửa dùng assertion mềm cho các quan sát độc lập để giữ bằng chứng về dữ liệu đã lưu. Với FR-15, giá trị mặc định HTTP 200 trong bản nháp còn có thể khiến trường hợp thiếu phản hồi trông giống như thành công. Những thiếu sót này dễ lọt qua lần sinh đầu vì mã được viết theo luồng dự kiến, trong khi thời điểm giao diện đổi trạng thái và dữ liệu tồn tại sau thao tác chỉ rõ khi chạy thật. Điều tôi rút ra là mỗi assertion cần gắn với một yêu cầu và một trạng thái quan sát được. Test fail chỉ là điểm bắt đầu của việc điều tra. Kết luận về lỗi phải dựa trên dữ liệu đầu vào, hành vi nhìn thấy và bằng chứng sau thao tác.
+
+*Số từ theo khoảng trắng: 246.*

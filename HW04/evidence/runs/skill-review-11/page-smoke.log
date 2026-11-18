@@ -1,0 +1,7 @@
+(node:2508) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///D:/HCM%20%C3%9A/N%C4%83m%204/Testing/23120393_HW04_AI_Automation/HW04/agent-skill/references/catalog-search.page.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+chromium 200
+firefox 200
+webkit 200

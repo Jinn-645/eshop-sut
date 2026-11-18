@@ -1,0 +1,256 @@
+◇ injected env (8) from .env
+◇ injected env (0) from .env
+
+Running 4 tests using 1 worker
+
+(node:9892) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  ok 1 [webkit] › tests\fr04-profile.spec.ts:77:5 › FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI) › HW04-FR04-TC14 [edge] - Chặn cập nhật hồ sơ khi bỏ trống trường bắt buộc Họ Tên (P04-TC-16 (UI HTML5 Required) / SRS FR-04 (R-02)) (1.4s)
+  x  2 [webkit] › tests\fr09-coupon.spec.ts:61:5 › FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI) › HW04-FR09-TC04 [edge] - Áp dụng mã VIP100 tại biên lượt dùng hợp lệ cuối cùng (uses = L - 1 = 1 < 2) (P09-TC-20) (4.8s)
+(node:33924) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  x  3 [webkit] › tests\fr09-coupon.spec.ts:61:5 › FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI) › HW04-FR09-TC10 [negative] - Từ chối mã BIGBUY khi tổng đơn hàng thấp hơn ngưỡng tối thiểu (400.000 ₫ < 500.000 ₫) (SRS FR-09 (C3 / P09-EP-07)) (962ms)
+(node:2608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  x  4 [webkit] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC05 [positive] - Xóa sản phẩm độc lập A trên Web Admin và kiểm chứng biến mất bền vững sau reload (SRS FR-15 (Delete CRUD) / đối chiếu P15-TC-07 (sản phẩm độc lập)) (16.3s)
+
+
+  1) [webkit] › tests\fr09-coupon.spec.ts:61:5 › FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI) › HW04-FR09-TC04 [edge] - Áp dụng mã VIP100 tại biên lượt dùng hợp lệ cuối cùng (uses = L - 1 = 1 < 2) (P09-TC-20) 
+
+    Error: [HW04-FR09-TC04] Mã giảm giá "VIP100" phải được áp dụng thành công trên UI
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      118 |               `[${tc.tcId}] Mã giảm giá "${tc.input.couponCode}" phải được áp dụng thành công trên UI`,
+      119 |             )
+    > 120 |             .toBe(true);
+          |              ^
+      121 |
+      122 |           if (tc.expectedUiResult.discountAmount !== undefined) {
+      123 |             expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:120:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:113:7
+
+    Error: [HW04-FR09-TC04] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: 100000)
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 100000
+    Received: null
+
+      126 |                 `[${tc.tcId}] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: ${tc.expectedUiResult.discountAmount})`,
+      127 |               )
+    > 128 |               .toBe(tc.expectedUiResult.discountAmount);
+          |                ^
+      129 |           }
+      130 |
+      131 |           expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:128:16
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:113:7
+
+    Error: [HW04-FR09-TC04] Thành tiền sau giảm phải đúng theo đặc tả (kỳ vọng: 300000)
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 300000
+    Received: null
+
+      134 |               `[${tc.tcId}] Thành tiền sau giảm phải đúng theo đặc tả (kỳ vọng: ${tc.expectedUiResult.finalAmount})`,
+      135 |             )
+    > 136 |             .toBe(tc.expectedUiResult.finalAmount);
+          |              ^
+      137 |
+      138 |           expect
+      139 |             .soft(
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:136:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:113:7
+
+    Error: [HW04-FR09-TC04] Tổng thanh toán hiển thị trên UI phải là 300000
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 300000
+    Received: 0
+
+      141 |               `[${tc.tcId}] Tổng thanh toán hiển thị trên UI phải là ${tc.expectedUiResult.finalAmount}`,
+      142 |             )
+    > 143 |             .toBe(tc.expectedUiResult.finalAmount);
+          |              ^
+      144 |
+      145 |           // Pattern 2: Component DOM visibility với timeout ngắn 2_000ms
+      146 |           await expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:143:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:113:7
+
+    Error: [HW04-FR09-TC04] Thông báo áp dụng thành công phải hiển thị trên UI
+
+    expect(locator).toBeVisible() failed
+
+    Locator: locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/)
+    Expected: visible
+    Timeout: 2000ms
+    Error: element(s) not found
+
+    Call log:
+      - [HW04-FR09-TC04] Thông báo áp dụng thành công phải hiển thị trên UI locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/) with timeout 2000ms
+      - waiting for locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/)
+
+
+      149 |               `[${tc.tcId}] Thông báo áp dụng thành công phải hiển thị trên UI`,
+      150 |             )
+    > 151 |             .toBeVisible({ timeout: 2_000 });
+          |              ^
+      152 |           await expect
+      153 |             .soft(
+      154 |               checkoutPage.couponErrorText,
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:151:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:113:7
+
+    Error: [HW04-FR09-TC04] Thông báo lỗi không được hiển thị khi áp mã hợp lệ
+
+    expect(locator).toBeHidden() failed
+
+    Locator:  locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600')
+    Expected: hidden
+    Received: visible
+    Timeout:  2000ms
+
+    Call log:
+      - [HW04-FR09-TC04] Thông báo lỗi không được hiển thị khi áp mã hợp lệ locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600') with timeout 2000ms
+      - waiting for locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600')
+        20 × locator resolved to <p class="mt-2 text-red-600 text-sm">Đơn hàng chưa đủ giá trị tối thiểu 300,000 ₫ để á…</p>
+           - unexpected value "visible"
+
+
+      155 |               `[${tc.tcId}] Thông báo lỗi không được hiển thị khi áp mã hợp lệ`,
+      156 |             )
+    > 157 |             .toBeHidden({ timeout: 2_000 });
+          |              ^
+      158 |         } else {
+      159 |           expect
+      160 |             .soft(
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:157:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:113:7
+
+    Error: [HW04-FR09-TC04] POST /api/apply-coupon phải trả về HTTP status 200, thực tế nhận: 400
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 400
+
+      205 |             `[${tc.tcId}] POST /api/apply-coupon phải trả về HTTP status ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`,
+      206 |           )
+    > 207 |           .toBe(tc.expectedApiStatus);
+          |            ^
+      208 |
+      209 |         if (tc.expectedUiResult.shouldApply && outcome.apiBody) {
+      210 |           expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:207:12
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:201:7
+
+    Error: [HW04-FR09-TC04] Thuộc tính success trong phản hồi JSON phải là true
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      213 |               `[${tc.tcId}] Thuộc tính success trong phản hồi JSON phải là true`,
+      214 |             )
+    > 215 |             .toBe(true);
+          |              ^
+      216 |         }
+      217 |       });
+      218 |
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:215:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:201:7
+
+    Error: [HW04-FR09-TC04] Số lượt sử dụng mã VIP100 của user trong SQLite phải là 2
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 2
+    Received: 1
+
+      264 |               `[${tc.tcId}] Số lượt sử dụng mã ${tc.precondition.couponCodeInDb} của user trong SQLite phải là ${tc.expectedPersistence.expectedUsageCountAfter}`,
+      265 |             )
+    > 266 |             .toBe(tc.expectedPersistence.expectedUsageCountAfter);
+          |              ^
+      267 |         }
+      268 |       });
+      269 |
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:266:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:222:7
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\webkit-diagnostics\fr09-coupon-FR-09-Mã-giảm--e2069-g-uses-L---1-1-2-P09-TC-20--webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\webkit-diagnostics\fr09-coupon-FR-09-Mã-giảm--e2069-g-uses-L---1-1-2-P09-TC-20--webkit\error-context.md
+
+  2) [webkit] › tests\fr09-coupon.spec.ts:61:5 › FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI) › HW04-FR09-TC10 [negative] - Từ chối mã BIGBUY khi tổng đơn hàng thấp hơn ngưỡng tối thiểu (400.000 ₫ < 500.000 ₫) (SRS FR-09 (C3 / P09-EP-07)) › Assert: UI discount calculations & coupon section state 
+
+    Error: [HW04-FR09-TC10] Tổng thanh toán phải giữ nguyên không giảm (400000)
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400000
+    Received: 0
+
+      169 |               `[${tc.tcId}] Tổng thanh toán phải giữ nguyên không giảm (${tc.expectedUiResult.finalAmount})`,
+      170 |             )
+    > 171 |             .toBe(tc.expectedUiResult.finalAmount);
+          |              ^
+      172 |
+      173 |           if (tc.expectedUiResult.expectedErrorSubstring) {
+      174 |             expect
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:171:14
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr09-coupon.spec.ts:113:7
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\webkit-diagnostics\fr09-coupon-FR-09-Mã-giảm--94bfa-0-₫-SRS-FR-09-C3-P09-EP-07--webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\webkit-diagnostics\fr09-coupon-FR-09-Mã-giảm--94bfa-0-₫-SRS-FR-09-C3-P09-EP-07--webkit\error-context.md
+
+  3) [webkit] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC05 [positive] - Xóa sản phẩm độc lập A trên Web Admin và kiểm chứng biến mất bền vững sau reload (SRS FR-15 (Delete CRUD) / đối chiếu P15-TC-07 (sản phẩm độc lập)) › Assert: API response & Immediate UI table state 
+
+    TimeoutError: locator.innerText: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByRole('table').filter({ has: getByRole('columnheader', { name: 'Tên SP' }) }).locator('tbody tr').filter({ has: locator('td:nth-child(2)').filter({ hasText: /^P15 Product A$/ }) }).first().locator('td').nth(1)
+
+
+       at ..\pages\admin-products.page.ts:286
+
+      284 |     const first = row.first();
+      285 |     const [name, priceText, imageAlt] = await Promise.all([
+    > 286 |       first.locator('td').nth(1).innerText(),
+          |                                  ^
+      287 |       first.locator('td').nth(2).innerText(),
+      288 |       first.getByRole('img').getAttribute('alt'),
+      289 |     ]);
+        at AdminProductsPage.readRowByName (D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\pages\admin-products.page.ts:286:34)
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:352:32
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\webkit-diagnostics\fr15-products-FR-15-Quản-l-6406e-P15-TC-07-sản-phẩm-độc-lập--webkit\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\webkit-diagnostics\fr15-products-FR-15-Quản-l-6406e-P15-TC-07-sản-phẩm-độc-lập--webkit\error-context.md
+
+  3 failed
+    [webkit] › tests\fr09-coupon.spec.ts:61:5 › FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI) › HW04-FR09-TC04 [edge] - Áp dụng mã VIP100 tại biên lượt dùng hợp lệ cuối cùng (uses = L - 1 = 1 < 2) (P09-TC-20) 
+    [webkit] › tests\fr09-coupon.spec.ts:61:5 › FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI) › HW04-FR09-TC10 [negative] - Từ chối mã BIGBUY khi tổng đơn hàng thấp hơn ngưỡng tối thiểu (400.000 ₫ < 500.000 ₫) (SRS FR-09 (C3 / P09-EP-07)) 
+    [webkit] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC05 [positive] - Xóa sản phẩm độc lập A trên Web Admin và kiểm chứng biến mất bền vững sau reload (SRS FR-15 (Delete CRUD) / đối chiếu P15-TC-07 (sản phẩm độc lập)) 
+  1 passed (25.2s)

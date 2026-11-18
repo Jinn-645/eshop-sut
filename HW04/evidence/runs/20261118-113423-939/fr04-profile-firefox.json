@@ -1,0 +1,1505 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/fr04-profile.spec.ts",
+      "--project=firefox",
+      "--workers=1"
+    ],
+    "configFile": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\playwright.config.ts",
+    "rootDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/evidence/runs/20261118-113423-939/fr04-profile-firefox",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/evidence/runs/20261118-113423-939/fr04-profile-firefox",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/evidence/runs/20261118-113423-939/fr04-profile-firefox",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests",
+        "snapshotDir": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "trace": "off",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939/fr04-profile-firefox.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\reports/fr04-profile-firefox",
+          "open": "never",
+          "title": "Run by: 23120393 — 2026-11-18T11:35:09+07:00"
+        }
+      ],
+      [
+        "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\scripts\\html-banner-reporter.ts",
+        {
+          "outputFolder": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\reports/fr04-profile-firefox",
+          "studentId": "23120393",
+          "runTimestamp": "2026-11-18T11:35:09+07:00"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fr04-profile.spec.ts",
+      "file": "fr04-profile.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-04: Quản lý hồ sơ cá nhân (Data-Driven Web UI)",
+          "file": "fr04-profile.spec.ts",
+          "line": 75,
+          "column": 6,
+          "specs": [
+            {
+              "title": "HW04-FR04-TC01 [positive] - Cập nhật hồ sơ hợp lệ với SĐT 10 chữ số bắt đầu bằng 0 (P04-TC-01)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6764,
+                      "error": {
+                        "message": "Error: [HW04-FR04-TC01] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m",
+                        "stack": "Error: [HW04-FR04-TC01] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:183:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                        "location": {
+                          "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                          "column": 14,
+                          "line": 183
+                        },
+                        "snippet": " \u001b[90m 181 |\u001b[39m               \u001b[32m`[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 182 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 183 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogText)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 184 |\u001b[39m           expect\n \u001b[90m 185 |\u001b[39m             \u001b[33m.\u001b[39msoft(\n \u001b[90m 186 |\u001b[39m               outcome\u001b[33m.\u001b[39mapiStatus\u001b[33m,\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 14,
+                            "line": 183
+                          },
+                          "message": "Error: [HW04-FR04-TC01] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m\n\n  181 |               `[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`,\n  182 |             )\n> 183 |             .toBe(tc.expectedUiResult.expectedDialogText);\n      |              ^\n  184 |           expect\n  185 |             .soft(\n  186 |               outcome.apiStatus,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:183:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 14,
+                            "line": 189
+                          },
+                          "message": "Error: [HW04-FR04-TC01] PUT /api/users/me phải trả về HTTP 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n  187 |               `[${tc.tcId}] PUT /api/users/me phải trả về HTTP ${tc.expectedApiStatus}`,\n  188 |             )\n> 189 |             .toBe(tc.expectedApiStatus);\n      |              ^\n  190 |         } else if (tc.expectedUiResult.expectNameValueMissing) {\n  191 |           // Pattern 2: HTML5 Constraint Validation DOM property (tương thích đa trình duyệt)\n  192 |           await expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:189:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 300
+                          },
+                          "message": "Error: [HW04-FR04-TC01] Giá trị SĐT trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('VD: 0912345678')\nExpected: \u001b[32m\"09\u001b[7m12345667\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"09\u001b[7m87654321\u001b[27m\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC01] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('VD: 0912345678')\u001b[22m\n\u001b[2m    15 × locator resolved to <input type=\"text\" value=\"0987654321\" placeholder=\"VD: 0912345678\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"0987654321\"\u001b[22m\n\n\n  298 |         await expect\n  299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)\n> 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });\n      |            ^\n  301 |         await expect\n  302 |           .soft(\n  303 |             profilePage.shippingAddressInput,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:300:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 306
+                          },
+                          "message": "Error: [HW04-FR04-TC01] Giá trị Địa chỉ giao hàng trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('Nhập địa chỉ của bạn')\nExpected: \u001b[32m\"1\u001b[7m2 Duong So 1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"1\u001b[7m00 Nguyen Hue, Q1, TP.HCM\u001b[27m\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC01] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Nhập địa chỉ của bạn')\u001b[22m\n\u001b[2m    15 × locator resolved to <textarea placeholder=\"Nhập địa chỉ của bạn\" class=\"w-full border p-2 rounded h-24\">100 Nguyen Hue, Q1, TP.HCM</textarea>\u001b[22m\n\u001b[2m       - unexpected value \"100 Nguyen Hue, Q1, TP.HCM\"\u001b[22m\n\n\n  304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,\n  305 |           )\n> 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });\n      |            ^\n  307 |\n  308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)\n  309 |         expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:306:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 314
+                          },
+                          "message": "Error: [HW04-FR04-TC01] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatchObject\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Object {\u001b[22m\n\u001b[2m    \"email\": \"hw04.firefoxw0.17949765115591281@eshop.local\",\u001b[22m\n\u001b[2m    \"name\": \"Test User\",\u001b[22m\n\u001b[32m-   \"phone\": \"0912345667\",\u001b[39m\n\u001b[31m+   \"phone\": \"0987654321\",\u001b[39m\n\u001b[2m    \"role\": \"user\",\u001b[22m\n\u001b[32m-   \"shipping_address\": \"12 Duong So 1\",\u001b[39m\n\u001b[31m+   \"shipping_address\": \"100 Nguyen Hue, Q1, TP.HCM\",\u001b[39m\n\u001b[2m  }\u001b[22m\n\n  312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,\n  313 |           )\n> 314 |           .toMatchObject(expectedPersistedProfile);\n      |            ^\n  315 |       });\n  316 |     });\n  317 |   }\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:314:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2605
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 158
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 3211,
+                          "error": {
+                            "message": "Error: [HW04-FR04-TC01] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m",
+                            "stack": "Error: [HW04-FR04-TC01] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:183:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                              "column": 14,
+                              "line": 183
+                            },
+                            "snippet": " \u001b[90m 181 |\u001b[39m               \u001b[32m`[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 182 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 183 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogText)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 184 |\u001b[39m           expect\n \u001b[90m 185 |\u001b[39m             \u001b[33m.\u001b[39msoft(\n \u001b[90m 186 |\u001b[39m               outcome\u001b[33m.\u001b[39mapiStatus\u001b[33m,\u001b[39m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:35:10.221Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzAxIiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIlRlc3QgVXNlciIsCiAgICAicGhvbmUiOiAiMDkxMjM0NTY2NyIsCiAgICAic2hpcHBpbmdBZGRyZXNzIjogIjEyIER1b25nIFNvIDEiCiAgfSwKICAiaW1tZWRpYXRlT3V0Y29tZSI6IHsKICAgICJkaWFsb2dNZXNzYWdlIjogIlPhu5EgxJFp4buHbiB0aG/huqFpIGtow7RuZyBo4bujcCBs4buHLiBWdWkgbMOybmcgbmjhuq1wIMSRw7puZyA5LTEwIGNo4buvIHPhu5EuIiwKICAgICJuYW1lVmFsaWRhdGlvbk1lc3NhZ2UiOiAiIiwKICAgICJ2YWx1ZU1pc3NpbmdCZWZvcmVSZWxvYWQiOiBmYWxzZSwKICAgICJhcGlTdGF0dXMiOiBudWxsCiAgfSwKICAiYWZ0ZXJSZWxvYWRVaSI6IHsKICAgICJlbWFpbCI6ICJodzA0LmZpcmVmb3h3MC4xNzk0OTc2NTExNTU5MTI4MUBlc2hvcC5sb2NhbCIsCiAgICAibmFtZSI6ICJUZXN0IFVzZXIiLAogICAgInBob25lIjogIjA5ODc2NTQzMjEiLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICIxMDAgTmd1eWVuIEh1ZSwgUTEsIFRQLkhDTSIsCiAgICAiaXNFbWFpbERpc2FibGVkIjogdHJ1ZQogIH0sCiAgImFmdGVyUmVsb2FkQXBpIjogewogICAgImlkIjogMTcsCiAgICAibmFtZSI6ICJUZXN0IFVzZXIiLAogICAgImVtYWlsIjogImh3MDQuZmlyZWZveHcwLjE3OTQ5NzY1MTE1NTkxMjgxQGVzaG9wLmxvY2FsIiwKICAgICJwYXNzd29yZCI6ICJUZXN0MTIzNCEiLAogICAgInJvbGUiOiAidXNlciIsCiAgICAibG9naW5fYXR0ZW1wdHMiOiAwLAogICAgImxvY2tlZF91bnRpbCI6IG51bGwsCiAgICAicmVzZXRfdG9rZW4iOiBudWxsLAogICAgInNoaXBwaW5nX2FkZHJlc3MiOiAiMTAwIE5ndXllbiBIdWUsIFExLCBUUC5IQ00iLAogICAgInBob25lIjogIjA5ODc2NTQzMjEiCiAgfQp9"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-dba4c-ố-bắt-đầu-bằng-0-P04-TC-01--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-dba4c-ố-bắt-đầu-bằng-0-P04-TC-01--firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                        "column": 14,
+                        "line": 183
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-4f13c6c65a5c34cc17bc",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC02 [edge] - Cập nhật hồ sơ hợp lệ tại biên trên SĐT 11 chữ số bắt đầu bằng 0 (P04-TC-02)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6875,
+                      "error": {
+                        "message": "Error: [HW04-FR04-TC02] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m",
+                        "stack": "Error: [HW04-FR04-TC02] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:183:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                        "location": {
+                          "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                          "column": 14,
+                          "line": 183
+                        },
+                        "snippet": " \u001b[90m 181 |\u001b[39m               \u001b[32m`[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 182 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 183 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogText)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 184 |\u001b[39m           expect\n \u001b[90m 185 |\u001b[39m             \u001b[33m.\u001b[39msoft(\n \u001b[90m 186 |\u001b[39m               outcome\u001b[33m.\u001b[39mapiStatus\u001b[33m,\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 14,
+                            "line": 183
+                          },
+                          "message": "Error: [HW04-FR04-TC02] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m\n\n  181 |               `[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`,\n  182 |             )\n> 183 |             .toBe(tc.expectedUiResult.expectedDialogText);\n      |              ^\n  184 |           expect\n  185 |             .soft(\n  186 |               outcome.apiStatus,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:183:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 14,
+                            "line": 189
+                          },
+                          "message": "Error: [HW04-FR04-TC02] PUT /api/users/me phải trả về HTTP 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n  187 |               `[${tc.tcId}] PUT /api/users/me phải trả về HTTP ${tc.expectedApiStatus}`,\n  188 |             )\n> 189 |             .toBe(tc.expectedApiStatus);\n      |              ^\n  190 |         } else if (tc.expectedUiResult.expectNameValueMissing) {\n  191 |           // Pattern 2: HTML5 Constraint Validation DOM property (tương thích đa trình duyệt)\n  192 |           await expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:189:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 300
+                          },
+                          "message": "Error: [HW04-FR04-TC02] Giá trị SĐT trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('VD: 0912345678')\nExpected: \u001b[32m\"0\u001b[7m1234567890\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"0\u001b[7m987654321\u001b[27m\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC02] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('VD: 0912345678')\u001b[22m\n\u001b[2m    15 × locator resolved to <input type=\"text\" value=\"0987654321\" placeholder=\"VD: 0912345678\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"0987654321\"\u001b[22m\n\n\n  298 |         await expect\n  299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)\n> 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });\n      |            ^\n  301 |         await expect\n  302 |           .soft(\n  303 |             profilePage.shippingAddressInput,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:300:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 306
+                          },
+                          "message": "Error: [HW04-FR04-TC02] Giá trị Địa chỉ giao hàng trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('Nhập địa chỉ của bạn')\nExpected: \u001b[32m\"1\u001b[7m2 Duong So 1\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"1\u001b[7m00 Nguyen Hue, Q1, TP.HCM\u001b[27m\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC02] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Nhập địa chỉ của bạn')\u001b[22m\n\u001b[2m    15 × locator resolved to <textarea placeholder=\"Nhập địa chỉ của bạn\" class=\"w-full border p-2 rounded h-24\">100 Nguyen Hue, Q1, TP.HCM</textarea>\u001b[22m\n\u001b[2m       - unexpected value \"100 Nguyen Hue, Q1, TP.HCM\"\u001b[22m\n\n\n  304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,\n  305 |           )\n> 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });\n      |            ^\n  307 |\n  308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)\n  309 |         expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:306:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 314
+                          },
+                          "message": "Error: [HW04-FR04-TC02] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatchObject\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Object {\u001b[22m\n\u001b[2m    \"email\": \"hw04.firefoxw1.17949765196348061@eshop.local\",\u001b[22m\n\u001b[2m    \"name\": \"Test User\",\u001b[22m\n\u001b[32m-   \"phone\": \"01234567890\",\u001b[39m\n\u001b[31m+   \"phone\": \"0987654321\",\u001b[39m\n\u001b[2m    \"role\": \"user\",\u001b[22m\n\u001b[32m-   \"shipping_address\": \"12 Duong So 1\",\u001b[39m\n\u001b[31m+   \"shipping_address\": \"100 Nguyen Hue, Q1, TP.HCM\",\u001b[39m\n\u001b[2m  }\u001b[22m\n\n  312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,\n  313 |           )\n> 314 |           .toMatchObject(expectedPersistedProfile);\n      |            ^\n  315 |       });\n  316 |     });\n  317 |   }\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:314:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2596
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 161
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 3222,
+                          "error": {
+                            "message": "Error: [HW04-FR04-TC02] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m",
+                            "stack": "Error: [HW04-FR04-TC02] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:183:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                              "column": 14,
+                              "line": 183
+                            },
+                            "snippet": " \u001b[90m 181 |\u001b[39m               \u001b[32m`[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 182 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 183 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogText)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 184 |\u001b[39m           expect\n \u001b[90m 185 |\u001b[39m             \u001b[33m.\u001b[39msoft(\n \u001b[90m 186 |\u001b[39m               outcome\u001b[33m.\u001b[39mapiStatus\u001b[33m,\u001b[39m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:35:18.352Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzAyIiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIlRlc3QgVXNlciIsCiAgICAicGhvbmUiOiAiMDEyMzQ1Njc4OTAiLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICIxMiBEdW9uZyBTbyAxIgogIH0sCiAgImltbWVkaWF0ZU91dGNvbWUiOiB7CiAgICAiZGlhbG9nTWVzc2FnZSI6ICJT4buRIMSRaeG7h24gdGhv4bqhaSBraMO0bmcgaOG7o3AgbOG7hy4gVnVpIGzDsm5nIG5o4bqtcCDEkcO6bmcgOS0xMCBjaOG7ryBz4buRLiIsCiAgICAibmFtZVZhbGlkYXRpb25NZXNzYWdlIjogIiIsCiAgICAidmFsdWVNaXNzaW5nQmVmb3JlUmVsb2FkIjogZmFsc2UsCiAgICAiYXBpU3RhdHVzIjogbnVsbAogIH0sCiAgImFmdGVyUmVsb2FkVWkiOiB7CiAgICAiZW1haWwiOiAiaHcwNC5maXJlZm94dzEuMTc5NDk3NjUxOTYzNDgwNjFAZXNob3AubG9jYWwiLAogICAgIm5hbWUiOiAiVGVzdCBVc2VyIiwKICAgICJwaG9uZSI6ICIwOTg3NjU0MzIxIiwKICAgICJzaGlwcGluZ0FkZHJlc3MiOiAiMTAwIE5ndXllbiBIdWUsIFExLCBUUC5IQ00iLAogICAgImlzRW1haWxEaXNhYmxlZCI6IHRydWUKICB9LAogICJhZnRlclJlbG9hZEFwaSI6IHsKICAgICJpZCI6IDE4LAogICAgIm5hbWUiOiAiVGVzdCBVc2VyIiwKICAgICJlbWFpbCI6ICJodzA0LmZpcmVmb3h3MS4xNzk0OTc2NTE5NjM0ODA2MUBlc2hvcC5sb2NhbCIsCiAgICAicGFzc3dvcmQiOiAiVGVzdDEyMzQhIiwKICAgICJyb2xlIjogInVzZXIiLAogICAgImxvZ2luX2F0dGVtcHRzIjogMCwKICAgICJsb2NrZWRfdW50aWwiOiBudWxsLAogICAgInJlc2V0X3Rva2VuIjogbnVsbCwKICAgICJzaGlwcGluZ19hZGRyZXNzIjogIjEwMCBOZ3V5ZW4gSHVlLCBRMSwgVFAuSENNIiwKICAgICJwaG9uZSI6ICIwOTg3NjU0MzIxIgogIH0KfQ=="
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-c84f9-ố-bắt-đầu-bằng-0-P04-TC-02--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-c84f9-ố-bắt-đầu-bằng-0-P04-TC-02--firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                        "column": 14,
+                        "line": 183
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-ca909022a814290c4ad0",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC03 [positive] - Cập nhật đồng thời Họ tên tiếng Việt, Địa chỉ giao hàng mới và SĐT 10 số hợp lệ (SRS FR-04 (R-02, R-09) / P04-TC-10 (UI Adaptation))",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 9895,
+                      "error": {
+                        "message": "Error: [HW04-FR04-TC03] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m",
+                        "stack": "Error: [HW04-FR04-TC03] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:183:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                        "location": {
+                          "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                          "column": 14,
+                          "line": 183
+                        },
+                        "snippet": " \u001b[90m 181 |\u001b[39m               \u001b[32m`[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 182 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 183 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogText)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 184 |\u001b[39m           expect\n \u001b[90m 185 |\u001b[39m             \u001b[33m.\u001b[39msoft(\n \u001b[90m 186 |\u001b[39m               outcome\u001b[33m.\u001b[39mapiStatus\u001b[33m,\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 14,
+                            "line": 183
+                          },
+                          "message": "Error: [HW04-FR04-TC03] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m\n\n  181 |               `[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`,\n  182 |             )\n> 183 |             .toBe(tc.expectedUiResult.expectedDialogText);\n      |              ^\n  184 |           expect\n  185 |             .soft(\n  186 |               outcome.apiStatus,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:183:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 14,
+                            "line": 189
+                          },
+                          "message": "Error: [HW04-FR04-TC03] PUT /api/users/me phải trả về HTTP 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n  187 |               `[${tc.tcId}] PUT /api/users/me phải trả về HTTP ${tc.expectedApiStatus}`,\n  188 |             )\n> 189 |             .toBe(tc.expectedApiStatus);\n      |              ^\n  190 |         } else if (tc.expectedUiResult.expectNameValueMissing) {\n  191 |           // Pattern 2: HTML5 Constraint Validation DOM property (tương thích đa trình duyệt)\n  192 |           await expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:189:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 288
+                          },
+                          "message": "Error: [HW04-FR04-TC03] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /Chào,/ })\nExpected substring: \u001b[32m\"Chào, \u001b[7mNguyễn Văn An\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"Chào, \u001b[7mTest User\u001b[27m\"\u001b[39m\nTimeout: 1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC03] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi getByRole('link', { name: /Chào,/ }) with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /Chào,/ })\u001b[22m\n\u001b[2m    15 × locator resolved to <a href=\"/profile\" data-discover=\"true\" class=\"hover:underline text-yellow-300\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"Chào, Test User\"\u001b[22m\n\n\n  286 |             `[${tc.tcId}] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi`,\n  287 |           )\n> 288 |           .toContainText(`Chào, ${expectedPersistedProfile.name}`, { timeout: 1_500 });\n      |            ^\n  289 |         await expect\n  290 |           .soft(profilePage.emailInput, `[${tc.tcId}] Ô Email vẫn phải bị khóa sau khi reload`)\n  291 |           .toBeDisabled({ timeout: 1_500 });\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:288:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 297
+                          },
+                          "message": "Error: [HW04-FR04-TC03] Giá trị Họ Tên trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')\nExpected: \u001b[32m\"Nguyễn Văn An\"\u001b[39m\nReceived: \u001b[31m\"Test User\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC03] Giá trị Họ Tên trên UI sau khi F5 locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')\u001b[22m\n\u001b[2m    15 × locator resolved to <input required=\"\" type=\"text\" value=\"Test User\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"Test User\"\u001b[22m\n\n\n  295 |         await expect\n  296 |           .soft(profilePage.nameInput, `[${tc.tcId}] Giá trị Họ Tên trên UI sau khi F5`)\n> 297 |           .toHaveValue(expectedUiAfterReload.name, { timeout: 1_500 });\n      |            ^\n  298 |         await expect\n  299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)\n  300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:297:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 300
+                          },
+                          "message": "Error: [HW04-FR04-TC03] Giá trị SĐT trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('VD: 0912345678')\nExpected: \u001b[32m\"09\u001b[7m09123456\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"09\u001b[7m87654321\u001b[27m\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC03] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('VD: 0912345678')\u001b[22m\n\u001b[2m    15 × locator resolved to <input type=\"text\" value=\"0987654321\" placeholder=\"VD: 0912345678\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"0987654321\"\u001b[22m\n\n\n  298 |         await expect\n  299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)\n> 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });\n      |            ^\n  301 |         await expect\n  302 |           .soft(\n  303 |             profilePage.shippingAddressInput,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:300:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 306
+                          },
+                          "message": "Error: [HW04-FR04-TC03] Giá trị Địa chỉ giao hàng trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('Nhập địa chỉ của bạn')\nExpected: \u001b[32m\"\u001b[7m456 Lê Lợi, Phường Bến Thành, Quận \u001b[27m1, TP.HCM\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7m100 Nguyen Hue, Q\u001b[27m1, TP.HCM\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC03] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Nhập địa chỉ của bạn')\u001b[22m\n\u001b[2m    15 × locator resolved to <textarea placeholder=\"Nhập địa chỉ của bạn\" class=\"w-full border p-2 rounded h-24\">100 Nguyen Hue, Q1, TP.HCM</textarea>\u001b[22m\n\u001b[2m       - unexpected value \"100 Nguyen Hue, Q1, TP.HCM\"\u001b[22m\n\n\n  304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,\n  305 |           )\n> 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });\n      |            ^\n  307 |\n  308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)\n  309 |         expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:306:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 314
+                          },
+                          "message": "Error: [HW04-FR04-TC03] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatchObject\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Object {\u001b[22m\n\u001b[2m    \"email\": \"hw04.firefoxw2.17949765275493422@eshop.local\",\u001b[22m\n\u001b[32m-   \"name\": \"Nguyễn Văn An\",\u001b[39m\n\u001b[32m-   \"phone\": \"0909123456\",\u001b[39m\n\u001b[31m+   \"name\": \"Test User\",\u001b[39m\n\u001b[31m+   \"phone\": \"0987654321\",\u001b[39m\n\u001b[2m    \"role\": \"user\",\u001b[22m\n\u001b[32m-   \"shipping_address\": \"456 Lê Lợi, Phường Bến Thành, Quận 1, TP.HCM\",\u001b[39m\n\u001b[31m+   \"shipping_address\": \"100 Nguyen Hue, Q1, TP.HCM\",\u001b[39m\n\u001b[2m  }\u001b[22m\n\n  312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,\n  313 |           )\n> 314 |           .toMatchObject(expectedPersistedProfile);\n      |            ^\n  315 |       });\n  316 |     });\n  317 |   }\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:314:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2647
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 172
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 6305,
+                          "error": {
+                            "message": "Error: [HW04-FR04-TC03] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m",
+                            "stack": "Error: [HW04-FR04-TC03] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Cập nhật thành công!\"\u001b[39m\nReceived: \u001b[31m\"Số điện thoại không hợp lệ. Vui lòng nhập đúng 9-10 chữ số.\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:183:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                              "column": 14,
+                              "line": 183
+                            },
+                            "snippet": " \u001b[90m 181 |\u001b[39m               \u001b[32m`[${tc.tcId}] UI phải thông báo cập nhật thành công cho dữ liệu hợp lệ`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 182 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 183 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogText)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 184 |\u001b[39m           expect\n \u001b[90m 185 |\u001b[39m             \u001b[33m.\u001b[39msoft(\n \u001b[90m 186 |\u001b[39m               outcome\u001b[33m.\u001b[39mapiStatus\u001b[33m,\u001b[39m"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:35:26.385Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzAzIiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIk5ndXnhu4VuIFbEg24gQW4iLAogICAgInBob25lIjogIjA5MDkxMjM0NTYiLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICI0NTYgTMOqIEzhu6NpLCBQaMaw4budbmcgQuG6v24gVGjDoG5oLCBRdeG6rW4gMSwgVFAuSENNIgogIH0sCiAgImltbWVkaWF0ZU91dGNvbWUiOiB7CiAgICAiZGlhbG9nTWVzc2FnZSI6ICJT4buRIMSRaeG7h24gdGhv4bqhaSBraMO0bmcgaOG7o3AgbOG7hy4gVnVpIGzDsm5nIG5o4bqtcCDEkcO6bmcgOS0xMCBjaOG7ryBz4buRLiIsCiAgICAibmFtZVZhbGlkYXRpb25NZXNzYWdlIjogIiIsCiAgICAidmFsdWVNaXNzaW5nQmVmb3JlUmVsb2FkIjogZmFsc2UsCiAgICAiYXBpU3RhdHVzIjogbnVsbAogIH0sCiAgImFmdGVyUmVsb2FkVWkiOiB7CiAgICAiZW1haWwiOiAiaHcwNC5maXJlZm94dzIuMTc5NDk3NjUyNzU0OTM0MjJAZXNob3AubG9jYWwiLAogICAgIm5hbWUiOiAiVGVzdCBVc2VyIiwKICAgICJwaG9uZSI6ICIwOTg3NjU0MzIxIiwKICAgICJzaGlwcGluZ0FkZHJlc3MiOiAiMTAwIE5ndXllbiBIdWUsIFExLCBUUC5IQ00iLAogICAgImlzRW1haWxEaXNhYmxlZCI6IHRydWUKICB9LAogICJhZnRlclJlbG9hZEFwaSI6IHsKICAgICJpZCI6IDE5LAogICAgIm5hbWUiOiAiVGVzdCBVc2VyIiwKICAgICJlbWFpbCI6ICJodzA0LmZpcmVmb3h3Mi4xNzk0OTc2NTI3NTQ5MzQyMkBlc2hvcC5sb2NhbCIsCiAgICAicGFzc3dvcmQiOiAiVGVzdDEyMzQhIiwKICAgICJyb2xlIjogInVzZXIiLAogICAgImxvZ2luX2F0dGVtcHRzIjogMCwKICAgICJsb2NrZWRfdW50aWwiOiBudWxsLAogICAgInJlc2V0X3Rva2VuIjogbnVsbCwKICAgICJzaGlwcGluZ19hZGRyZXNzIjogIjEwMCBOZ3V5ZW4gSHVlLCBRMSwgVFAuSENNIiwKICAgICJwaG9uZSI6ICIwOTg3NjU0MzIxIgogIH0KfQ=="
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-e10dd-09-P04-TC-10-UI-Adaptation--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-e10dd-09-P04-TC-10-UI-Adaptation--firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                        "column": 14,
+                        "line": 183
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-9911d7146912a0937c06",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC04 [positive] - Kiểm tra trường Email hiển thị đúng tài khoản và bị khóa chỉnh sửa trên giao diện (P04-TC-09)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3614,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2743
+                        },
+                        {
+                          "title": "Act: Đọc trạng thái các trường trên trang /profile và API /api/users/me",
+                          "duration": 34
+                        },
+                        {
+                          "title": "Assert: Ô Email hiển thị đúng tài khoản, bị khóa disabled và giữ nguyên role",
+                          "duration": 28
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:35:37.449Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-7171122674d199704df8",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC05 [negative] - Chặn hiển thị biểu mẫu cập nhật hồ sơ khi truy cập /profile chưa đăng nhập (P04-TC-12 (UI Adaptation) / SRS FR-04 (R-01))",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2724,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Xóa phiên đăng nhập hiện tại",
+                          "duration": 2210
+                        },
+                        {
+                          "title": "Act: Điều hướng trực tiếp tới /profile khi chưa đăng nhập",
+                          "duration": 288
+                        },
+                        {
+                          "title": "Assert: Hiển thị yêu cầu đăng nhập và ẩn hoàn toàn biểu mẫu hồ sơ",
+                          "duration": 17
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:35:41.502Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-0d54a1c63d6653e71f3d",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC06 [negative] - Từ chối cập nhật hồ sơ khi SĐT quá ngắn (8 chữ số) (P04-TC-03)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3133,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2553
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 170
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 181
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:35:44.240Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzA2IiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIk1vZGlmaWVkIE5hbWUiLAogICAgInBob25lIjogIjAxMjM0NTY3IiwKICAgICJzaGlwcGluZ0FkZHJlc3MiOiAiOTkgSGFpIEJhIFRydW5nIgogIH0sCiAgImltbWVkaWF0ZU91dGNvbWUiOiB7CiAgICAiZGlhbG9nTWVzc2FnZSI6ICJT4buRIMSRaeG7h24gdGhv4bqhaSBraMO0bmcgaOG7o3AgbOG7hy4gVnVpIGzDsm5nIG5o4bqtcCDEkcO6bmcgOS0xMCBjaOG7ryBz4buRLiIsCiAgICAibmFtZVZhbGlkYXRpb25NZXNzYWdlIjogIiIsCiAgICAidmFsdWVNaXNzaW5nQmVmb3JlUmVsb2FkIjogZmFsc2UsCiAgICAiYXBpU3RhdHVzIjogbnVsbAogIH0sCiAgImFmdGVyUmVsb2FkVWkiOiB7CiAgICAiZW1haWwiOiAiaHcwNC5maXJlZm94dzMuMTc5NDk3NjU0NDQ1MDU4OTJAZXNob3AubG9jYWwiLAogICAgIm5hbWUiOiAiVGVzdCBVc2VyIiwKICAgICJwaG9uZSI6ICIwOTg3NjU0MzIxIiwKICAgICJzaGlwcGluZ0FkZHJlc3MiOiAiMTAwIE5ndXllbiBIdWUsIFExLCBUUC5IQ00iLAogICAgImlzRW1haWxEaXNhYmxlZCI6IHRydWUKICB9LAogICJhZnRlclJlbG9hZEFwaSI6IHsKICAgICJpZCI6IDIxLAogICAgIm5hbWUiOiAiVGVzdCBVc2VyIiwKICAgICJlbWFpbCI6ICJodzA0LmZpcmVmb3h3My4xNzk0OTc2NTQ0NDUwNTg5MkBlc2hvcC5sb2NhbCIsCiAgICAicGFzc3dvcmQiOiAiVGVzdDEyMzQhIiwKICAgICJyb2xlIjogInVzZXIiLAogICAgImxvZ2luX2F0dGVtcHRzIjogMCwKICAgICJsb2NrZWRfdW50aWwiOiBudWxsLAogICAgInJlc2V0X3Rva2VuIjogbnVsbCwKICAgICJzaGlwcGluZ19hZGRyZXNzIjogIjEwMCBOZ3V5ZW4gSHVlLCBRMSwgVFAuSENNIiwKICAgICJwaG9uZSI6ICIwOTg3NjU0MzIxIgogIH0KfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-f08cd94e8e3ef34787af",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC07 [edge] - Từ chối cập nhật tại biên dưới không hợp lệ — SĐT 9 chữ số bắt đầu bằng 0 (P04-TC-04)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3141,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2571
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 166
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 192
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:35:47.392Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzA3IiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIk1vZGlmaWVkIE5hbWUiLAogICAgInBob25lIjogIjAxMjM0NTY3OCIsCiAgICAic2hpcHBpbmdBZGRyZXNzIjogIjk5IEhhaSBCYSBUcnVuZyIKICB9LAogICJpbW1lZGlhdGVPdXRjb21lIjogewogICAgImRpYWxvZ01lc3NhZ2UiOiAiU+G7kSDEkWnhu4duIHRob+G6oWkga2jDtG5nIGjhu6NwIGzhu4cuIFZ1aSBsw7JuZyBuaOG6rXAgxJHDum5nIDktMTAgY2jhu68gc+G7kS4iLAogICAgIm5hbWVWYWxpZGF0aW9uTWVzc2FnZSI6ICIiLAogICAgInZhbHVlTWlzc2luZ0JlZm9yZVJlbG9hZCI6IGZhbHNlLAogICAgImFwaVN0YXR1cyI6IG51bGwKICB9LAogICJhZnRlclJlbG9hZFVpIjogewogICAgImVtYWlsIjogImh3MDQuZmlyZWZveHczLjE3OTQ5NzY1NDc1NzE1ODc0QGVzaG9wLmxvY2FsIiwKICAgICJuYW1lIjogIlRlc3QgVXNlciIsCiAgICAicGhvbmUiOiAiMDk4NzY1NDMyMSIsCiAgICAic2hpcHBpbmdBZGRyZXNzIjogIjEwMCBOZ3V5ZW4gSHVlLCBRMSwgVFAuSENNIiwKICAgICJpc0VtYWlsRGlzYWJsZWQiOiB0cnVlCiAgfSwKICAiYWZ0ZXJSZWxvYWRBcGkiOiB7CiAgICAiaWQiOiAyMiwKICAgICJuYW1lIjogIlRlc3QgVXNlciIsCiAgICAiZW1haWwiOiAiaHcwNC5maXJlZm94dzMuMTc5NDk3NjU0NzU3MTU4NzRAZXNob3AubG9jYWwiLAogICAgInBhc3N3b3JkIjogIlRlc3QxMjM0ISIsCiAgICAicm9sZSI6ICJ1c2VyIiwKICAgICJsb2dpbl9hdHRlbXB0cyI6IDAsCiAgICAibG9ja2VkX3VudGlsIjogbnVsbCwKICAgICJyZXNldF90b2tlbiI6IG51bGwsCiAgICAic2hpcHBpbmdfYWRkcmVzcyI6ICIxMDAgTmd1eWVuIEh1ZSwgUTEsIFRQLkhDTSIsCiAgICAicGhvbmUiOiAiMDk4NzY1NDMyMSIKICB9Cn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-6217f0a13fb44922240a",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC08 [edge] - Từ chối cập nhật tại biên trên không hợp lệ — SĐT 12 chữ số bắt đầu bằng 0 (P04-TC-05)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3344,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2699
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 175
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 235
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:35:50.543Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzA4IiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIk1vZGlmaWVkIE5hbWUiLAogICAgInBob25lIjogIjAxMjM0NTY3ODkwMSIsCiAgICAic2hpcHBpbmdBZGRyZXNzIjogIjk5IEhhaSBCYSBUcnVuZyIKICB9LAogICJpbW1lZGlhdGVPdXRjb21lIjogewogICAgImRpYWxvZ01lc3NhZ2UiOiAiU+G7kSDEkWnhu4duIHRob+G6oWkga2jDtG5nIGjhu6NwIGzhu4cuIFZ1aSBsw7JuZyBuaOG6rXAgxJHDum5nIDktMTAgY2jhu68gc+G7kS4iLAogICAgIm5hbWVWYWxpZGF0aW9uTWVzc2FnZSI6ICIiLAogICAgInZhbHVlTWlzc2luZ0JlZm9yZVJlbG9hZCI6IGZhbHNlLAogICAgImFwaVN0YXR1cyI6IG51bGwKICB9LAogICJhZnRlclJlbG9hZFVpIjogewogICAgImVtYWlsIjogImh3MDQuZmlyZWZveHczLjE3OTQ5NzY1NTA3MzcxNDI4QGVzaG9wLmxvY2FsIiwKICAgICJuYW1lIjogIlRlc3QgVXNlciIsCiAgICAicGhvbmUiOiAiMDk4NzY1NDMyMSIsCiAgICAic2hpcHBpbmdBZGRyZXNzIjogIjEwMCBOZ3V5ZW4gSHVlLCBRMSwgVFAuSENNIiwKICAgICJpc0VtYWlsRGlzYWJsZWQiOiB0cnVlCiAgfSwKICAiYWZ0ZXJSZWxvYWRBcGkiOiB7CiAgICAiaWQiOiAyMywKICAgICJuYW1lIjogIlRlc3QgVXNlciIsCiAgICAiZW1haWwiOiAiaHcwNC5maXJlZm94dzMuMTc5NDk3NjU1MDczNzE0MjhAZXNob3AubG9jYWwiLAogICAgInBhc3N3b3JkIjogIlRlc3QxMjM0ISIsCiAgICAicm9sZSI6ICJ1c2VyIiwKICAgICJsb2dpbl9hdHRlbXB0cyI6IDAsCiAgICAibG9ja2VkX3VudGlsIjogbnVsbCwKICAgICJyZXNldF90b2tlbiI6IG51bGwsCiAgICAic2hpcHBpbmdfYWRkcmVzcyI6ICIxMDAgTmd1eWVuIEh1ZSwgUTEsIFRQLkhDTSIsCiAgICAicGhvbmUiOiAiMDk4NzY1NDMyMSIKICB9Cn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-3395843e8013658e221d",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC09 [negative] - Từ chối cập nhật khi SĐT vượt xa độ dài tối đa (13 chữ số) (P04-TC-06)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3483,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2609
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 247
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 332
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:35:53.897Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzA5IiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIk1vZGlmaWVkIE5hbWUiLAogICAgInBob25lIjogIjAxMjM0NTY3ODkwMTIiLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICI5OSBIYWkgQmEgVHJ1bmciCiAgfSwKICAiaW1tZWRpYXRlT3V0Y29tZSI6IHsKICAgICJkaWFsb2dNZXNzYWdlIjogIlPhu5EgxJFp4buHbiB0aG/huqFpIGtow7RuZyBo4bujcCBs4buHLiBWdWkgbMOybmcgbmjhuq1wIMSRw7puZyA5LTEwIGNo4buvIHPhu5EuIiwKICAgICJuYW1lVmFsaWRhdGlvbk1lc3NhZ2UiOiAiIiwKICAgICJ2YWx1ZU1pc3NpbmdCZWZvcmVSZWxvYWQiOiBmYWxzZSwKICAgICJhcGlTdGF0dXMiOiBudWxsCiAgfSwKICAiYWZ0ZXJSZWxvYWRVaSI6IHsKICAgICJlbWFpbCI6ICJodzA0LmZpcmVmb3h3My4xNzk0OTc2NTU0MTMzNjM2NUBlc2hvcC5sb2NhbCIsCiAgICAibmFtZSI6ICJUZXN0IFVzZXIiLAogICAgInBob25lIjogIjA5ODc2NTQzMjEiLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICIxMDAgTmd1eWVuIEh1ZSwgUTEsIFRQLkhDTSIsCiAgICAiaXNFbWFpbERpc2FibGVkIjogdHJ1ZQogIH0sCiAgImFmdGVyUmVsb2FkQXBpIjogewogICAgImlkIjogMjQsCiAgICAibmFtZSI6ICJUZXN0IFVzZXIiLAogICAgImVtYWlsIjogImh3MDQuZmlyZWZveHczLjE3OTQ5NzY1NTQxMzM2MzY1QGVzaG9wLmxvY2FsIiwKICAgICJwYXNzd29yZCI6ICJUZXN0MTIzNCEiLAogICAgInJvbGUiOiAidXNlciIsCiAgICAibG9naW5fYXR0ZW1wdHMiOiAwLAogICAgImxvY2tlZF91bnRpbCI6IG51bGwsCiAgICAicmVzZXRfdG9rZW4iOiBudWxsLAogICAgInNoaXBwaW5nX2FkZHJlc3MiOiAiMTAwIE5ndXllbiBIdWUsIFExLCBUUC5IQ00iLAogICAgInBob25lIjogIjA5ODc2NTQzMjEiCiAgfQp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-326c56f64238ea2ce180",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC10 [negative] - Từ chối cập nhật khi SĐT đủ 10 chữ số nhưng sai tiền tố (không bắt đầu bằng 0) (P04-TC-07 / P04-TC-11)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 9217,
+                      "error": {
+                        "message": "Error: [HW04-FR04-TC10] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m",
+                        "stack": "Error: [HW04-FR04-TC10] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:224:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                        "location": {
+                          "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                          "column": 16,
+                          "line": 224
+                        },
+                        "snippet": " \u001b[90m 222 |\u001b[39m                 \u001b[32m`[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 223 |\u001b[39m               )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 224 |\u001b[39m               \u001b[33m.\u001b[39mtoMatch(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogPattern\u001b[33m,\u001b[39m \u001b[32m'i'\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 225 |\u001b[39m           }\n \u001b[90m 226 |\u001b[39m\n \u001b[90m 227 |\u001b[39m           \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedApiStatus \u001b[33m===\u001b[39m \u001b[36mnull\u001b[39m) {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 16,
+                            "line": 224
+                          },
+                          "message": "Error: [HW04-FR04-TC10] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m\n\n  222 |                 `[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`,\n  223 |               )\n> 224 |               .toMatch(new RegExp(tc.expectedUiResult.expectedDialogPattern, 'i'));\n      |                ^\n  225 |           }\n  226 |\n  227 |           if (tc.expectedApiStatus === null) {\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:224:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 16,
+                            "line": 237
+                          },
+                          "message": "Error: [HW04-FR04-TC10] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP 400, thực tế nhận: 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  235 |                 `[${tc.tcId}] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`,\n  236 |               )\n> 237 |               .toBeTruthy();\n      |                ^\n  238 |           }\n  239 |         }\n  240 |\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:237:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 288
+                          },
+                          "message": "Error: [HW04-FR04-TC10] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /Chào,/ })\nExpected substring: \u001b[32m\"Chào, \u001b[7mTest User\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"Chào, \u001b[7mModified Name\u001b[27m\"\u001b[39m\nTimeout: 1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC10] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi getByRole('link', { name: /Chào,/ }) with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /Chào,/ })\u001b[22m\n\u001b[2m    15 × locator resolved to <a href=\"/profile\" data-discover=\"true\" class=\"hover:underline text-yellow-300\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"Chào, Modified Name\"\u001b[22m\n\n\n  286 |             `[${tc.tcId}] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi`,\n  287 |           )\n> 288 |           .toContainText(`Chào, ${expectedPersistedProfile.name}`, { timeout: 1_500 });\n      |            ^\n  289 |         await expect\n  290 |           .soft(profilePage.emailInput, `[${tc.tcId}] Ô Email vẫn phải bị khóa sau khi reload`)\n  291 |           .toBeDisabled({ timeout: 1_500 });\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:288:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 297
+                          },
+                          "message": "Error: [HW04-FR04-TC10] Giá trị Họ Tên trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')\nExpected: \u001b[32m\"Test User\"\u001b[39m\nReceived: \u001b[31m\"Modified Name\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC10] Giá trị Họ Tên trên UI sau khi F5 locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')\u001b[22m\n\u001b[2m    15 × locator resolved to <input required=\"\" type=\"text\" value=\"Modified Name\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"Modified Name\"\u001b[22m\n\n\n  295 |         await expect\n  296 |           .soft(profilePage.nameInput, `[${tc.tcId}] Giá trị Họ Tên trên UI sau khi F5`)\n> 297 |           .toHaveValue(expectedUiAfterReload.name, { timeout: 1_500 });\n      |            ^\n  298 |         await expect\n  299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)\n  300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:297:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 300
+                          },
+                          "message": "Error: [HW04-FR04-TC10] Giá trị SĐT trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('VD: 0912345678')\nExpected: \u001b[32m\"0987654321\"\u001b[39m\nReceived: \u001b[31m\"1912345667\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC10] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('VD: 0912345678')\u001b[22m\n\u001b[2m    15 × locator resolved to <input type=\"text\" value=\"1912345667\" placeholder=\"VD: 0912345678\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"1912345667\"\u001b[22m\n\n\n  298 |         await expect\n  299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)\n> 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });\n      |            ^\n  301 |         await expect\n  302 |           .soft(\n  303 |             profilePage.shippingAddressInput,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:300:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 306
+                          },
+                          "message": "Error: [HW04-FR04-TC10] Giá trị Địa chỉ giao hàng trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('Nhập địa chỉ của bạn')\nExpected: \u001b[32m\"100 Nguyen Hue, Q1, TP.HCM\"\u001b[39m\nReceived: \u001b[31m\"99 Hai Ba Trung\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC10] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Nhập địa chỉ của bạn')\u001b[22m\n\u001b[2m    15 × locator resolved to <textarea placeholder=\"Nhập địa chỉ của bạn\" class=\"w-full border p-2 rounded h-24\">99 Hai Ba Trung</textarea>\u001b[22m\n\u001b[2m       - unexpected value \"99 Hai Ba Trung\"\u001b[22m\n\n\n  304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,\n  305 |           )\n> 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });\n      |            ^\n  307 |\n  308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)\n  309 |         expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:306:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 314
+                          },
+                          "message": "Error: [HW04-FR04-TC10] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatchObject\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Object {\u001b[22m\n\u001b[2m    \"email\": \"hw04.firefoxw3.17949765576453634@eshop.local\",\u001b[22m\n\u001b[32m-   \"name\": \"Test User\",\u001b[39m\n\u001b[32m-   \"phone\": \"0987654321\",\u001b[39m\n\u001b[31m+   \"name\": \"Modified Name\",\u001b[39m\n\u001b[31m+   \"phone\": \"1912345667\",\u001b[39m\n\u001b[2m    \"role\": \"user\",\u001b[22m\n\u001b[32m-   \"shipping_address\": \"100 Nguyen Hue, Q1, TP.HCM\",\u001b[39m\n\u001b[31m+   \"shipping_address\": \"99 Hai Ba Trung\",\u001b[39m\n\u001b[2m  }\u001b[22m\n\n  312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,\n  313 |           )\n> 314 |           .toMatchObject(expectedPersistedProfile);\n      |            ^\n  315 |       });\n  316 |     });\n  317 |   }\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:314:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2562
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 156
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 6205,
+                          "error": {
+                            "message": "Error: [HW04-FR04-TC10] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m",
+                            "stack": "Error: [HW04-FR04-TC10] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:224:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                              "column": 16,
+                              "line": 224
+                            },
+                            "snippet": " \u001b[90m 222 |\u001b[39m                 \u001b[32m`[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 223 |\u001b[39m               )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 224 |\u001b[39m               \u001b[33m.\u001b[39mtoMatch(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogPattern\u001b[33m,\u001b[39m \u001b[32m'i'\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 225 |\u001b[39m           }\n \u001b[90m 226 |\u001b[39m\n \u001b[90m 227 |\u001b[39m           \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedApiStatus \u001b[33m===\u001b[39m \u001b[36mnull\u001b[39m) {"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:35:57.392Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzEwIiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIk1vZGlmaWVkIE5hbWUiLAogICAgInBob25lIjogIjE5MTIzNDU2NjciLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICI5OSBIYWkgQmEgVHJ1bmciCiAgfSwKICAiaW1tZWRpYXRlT3V0Y29tZSI6IHsKICAgICJkaWFsb2dNZXNzYWdlIjogIkPhuq1wIG5o4bqtdCB0aMOgbmggY8O0bmchIiwKICAgICJuYW1lVmFsaWRhdGlvbk1lc3NhZ2UiOiAiIiwKICAgICJ2YWx1ZU1pc3NpbmdCZWZvcmVSZWxvYWQiOiBmYWxzZSwKICAgICJhcGlTdGF0dXMiOiAyMDAKICB9LAogICJhZnRlclJlbG9hZFVpIjogewogICAgImVtYWlsIjogImh3MDQuZmlyZWZveHczLjE3OTQ5NzY1NTc2NDUzNjM0QGVzaG9wLmxvY2FsIiwKICAgICJuYW1lIjogIk1vZGlmaWVkIE5hbWUiLAogICAgInBob25lIjogIjE5MTIzNDU2NjciLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICI5OSBIYWkgQmEgVHJ1bmciLAogICAgImlzRW1haWxEaXNhYmxlZCI6IHRydWUKICB9LAogICJhZnRlclJlbG9hZEFwaSI6IHsKICAgICJpZCI6IDI1LAogICAgIm5hbWUiOiAiTW9kaWZpZWQgTmFtZSIsCiAgICAiZW1haWwiOiAiaHcwNC5maXJlZm94dzMuMTc5NDk3NjU1NzY0NTM2MzRAZXNob3AubG9jYWwiLAogICAgInBhc3N3b3JkIjogIlRlc3QxMjM0ISIsCiAgICAicm9sZSI6ICJ1c2VyIiwKICAgICJsb2dpbl9hdHRlbXB0cyI6IDAsCiAgICAibG9ja2VkX3VudGlsIjogbnVsbCwKICAgICJyZXNldF90b2tlbiI6IG51bGwsCiAgICAic2hpcHBpbmdfYWRkcmVzcyI6ICI5OSBIYWkgQmEgVHJ1bmciLAogICAgInBob25lIjogIjE5MTIzNDU2NjciCiAgfQp9"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-86702-bằng-0-P04-TC-07-P04-TC-11--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-86702-bằng-0-P04-TC-07-P04-TC-11--firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                        "column": 16,
+                        "line": 224
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-9b706237f78fd903bb8b",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC11 [edge] - Từ chối cập nhật tại biên 9 chữ số đồng thời sai tiền tố (bắt đầu bằng 9) (SRS FR-04 (R-03, R-04 Boundary))",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 9833,
+                      "error": {
+                        "message": "Error: [HW04-FR04-TC11] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m",
+                        "stack": "Error: [HW04-FR04-TC11] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:224:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                        "location": {
+                          "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                          "column": 16,
+                          "line": 224
+                        },
+                        "snippet": " \u001b[90m 222 |\u001b[39m                 \u001b[32m`[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 223 |\u001b[39m               )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 224 |\u001b[39m               \u001b[33m.\u001b[39mtoMatch(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogPattern\u001b[33m,\u001b[39m \u001b[32m'i'\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 225 |\u001b[39m           }\n \u001b[90m 226 |\u001b[39m\n \u001b[90m 227 |\u001b[39m           \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedApiStatus \u001b[33m===\u001b[39m \u001b[36mnull\u001b[39m) {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 16,
+                            "line": 224
+                          },
+                          "message": "Error: [HW04-FR04-TC11] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m\n\n  222 |                 `[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`,\n  223 |               )\n> 224 |               .toMatch(new RegExp(tc.expectedUiResult.expectedDialogPattern, 'i'));\n      |                ^\n  225 |           }\n  226 |\n  227 |           if (tc.expectedApiStatus === null) {\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:224:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 16,
+                            "line": 237
+                          },
+                          "message": "Error: [HW04-FR04-TC11] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP 400, thực tế nhận: 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  235 |                 `[${tc.tcId}] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`,\n  236 |               )\n> 237 |               .toBeTruthy();\n      |                ^\n  238 |           }\n  239 |         }\n  240 |\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:237:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 288
+                          },
+                          "message": "Error: [HW04-FR04-TC11] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /Chào,/ })\nExpected substring: \u001b[32m\"Chào, \u001b[7mTest User\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"Chào, \u001b[7mModified Name\u001b[27m\"\u001b[39m\nTimeout: 1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC11] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi getByRole('link', { name: /Chào,/ }) with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /Chào,/ })\u001b[22m\n\u001b[2m    15 × locator resolved to <a href=\"/profile\" data-discover=\"true\" class=\"hover:underline text-yellow-300\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"Chào, Modified Name\"\u001b[22m\n\n\n  286 |             `[${tc.tcId}] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi`,\n  287 |           )\n> 288 |           .toContainText(`Chào, ${expectedPersistedProfile.name}`, { timeout: 1_500 });\n      |            ^\n  289 |         await expect\n  290 |           .soft(profilePage.emailInput, `[${tc.tcId}] Ô Email vẫn phải bị khóa sau khi reload`)\n  291 |           .toBeDisabled({ timeout: 1_500 });\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:288:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 297
+                          },
+                          "message": "Error: [HW04-FR04-TC11] Giá trị Họ Tên trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')\nExpected: \u001b[32m\"Test User\"\u001b[39m\nReceived: \u001b[31m\"Modified Name\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC11] Giá trị Họ Tên trên UI sau khi F5 locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')\u001b[22m\n\u001b[2m    15 × locator resolved to <input required=\"\" type=\"text\" value=\"Modified Name\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"Modified Name\"\u001b[22m\n\n\n  295 |         await expect\n  296 |           .soft(profilePage.nameInput, `[${tc.tcId}] Giá trị Họ Tên trên UI sau khi F5`)\n> 297 |           .toHaveValue(expectedUiAfterReload.name, { timeout: 1_500 });\n      |            ^\n  298 |         await expect\n  299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)\n  300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:297:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 300
+                          },
+                          "message": "Error: [HW04-FR04-TC11] Giá trị SĐT trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('VD: 0912345678')\nExpected: \u001b[32m\"0987654321\"\u001b[39m\nReceived: \u001b[31m\"912345678\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC11] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('VD: 0912345678')\u001b[22m\n\u001b[2m    16 × locator resolved to <input type=\"text\" value=\"912345678\" placeholder=\"VD: 0912345678\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"912345678\"\u001b[22m\n\n\n  298 |         await expect\n  299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)\n> 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });\n      |            ^\n  301 |         await expect\n  302 |           .soft(\n  303 |             profilePage.shippingAddressInput,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:300:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 306
+                          },
+                          "message": "Error: [HW04-FR04-TC11] Giá trị Địa chỉ giao hàng trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('Nhập địa chỉ của bạn')\nExpected: \u001b[32m\"100 Nguyen Hue, Q1, TP.HCM\"\u001b[39m\nReceived: \u001b[31m\"99 Hai Ba Trung\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC11] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Nhập địa chỉ của bạn')\u001b[22m\n\u001b[2m    15 × locator resolved to <textarea placeholder=\"Nhập địa chỉ của bạn\" class=\"w-full border p-2 rounded h-24\">99 Hai Ba Trung</textarea>\u001b[22m\n\u001b[2m       - unexpected value \"99 Hai Ba Trung\"\u001b[22m\n\n\n  304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,\n  305 |           )\n> 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });\n      |            ^\n  307 |\n  308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)\n  309 |         expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:306:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 314
+                          },
+                          "message": "Error: [HW04-FR04-TC11] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatchObject\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Object {\u001b[22m\n\u001b[2m    \"email\": \"hw04.firefoxw4.17949765684763522@eshop.local\",\u001b[22m\n\u001b[32m-   \"name\": \"Test User\",\u001b[39m\n\u001b[32m-   \"phone\": \"0987654321\",\u001b[39m\n\u001b[31m+   \"name\": \"Modified Name\",\u001b[39m\n\u001b[31m+   \"phone\": \"912345678\",\u001b[39m\n\u001b[2m    \"role\": \"user\",\u001b[22m\n\u001b[32m-   \"shipping_address\": \"100 Nguyen Hue, Q1, TP.HCM\",\u001b[39m\n\u001b[31m+   \"shipping_address\": \"99 Hai Ba Trung\",\u001b[39m\n\u001b[2m  }\u001b[22m\n\n  312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,\n  313 |           )\n> 314 |           .toMatchObject(expectedPersistedProfile);\n      |            ^\n  315 |       });\n  316 |     });\n  317 |   }\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:314:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2619
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 181
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 6257,
+                          "error": {
+                            "message": "Error: [HW04-FR04-TC11] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m",
+                            "stack": "Error: [HW04-FR04-TC11] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:224:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                              "column": 16,
+                              "line": 224
+                            },
+                            "snippet": " \u001b[90m 222 |\u001b[39m                 \u001b[32m`[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 223 |\u001b[39m               )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 224 |\u001b[39m               \u001b[33m.\u001b[39mtoMatch(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogPattern\u001b[33m,\u001b[39m \u001b[32m'i'\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 225 |\u001b[39m           }\n \u001b[90m 226 |\u001b[39m\n \u001b[90m 227 |\u001b[39m           \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedApiStatus \u001b[33m===\u001b[39m \u001b[36mnull\u001b[39m) {"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:36:07.321Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzExIiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIk1vZGlmaWVkIE5hbWUiLAogICAgInBob25lIjogIjkxMjM0NTY3OCIsCiAgICAic2hpcHBpbmdBZGRyZXNzIjogIjk5IEhhaSBCYSBUcnVuZyIKICB9LAogICJpbW1lZGlhdGVPdXRjb21lIjogewogICAgImRpYWxvZ01lc3NhZ2UiOiAiQ+G6rXAgbmjhuq10IHRow6BuaCBjw7RuZyEiLAogICAgIm5hbWVWYWxpZGF0aW9uTWVzc2FnZSI6ICIiLAogICAgInZhbHVlTWlzc2luZ0JlZm9yZVJlbG9hZCI6IGZhbHNlLAogICAgImFwaVN0YXR1cyI6IDIwMAogIH0sCiAgImFmdGVyUmVsb2FkVWkiOiB7CiAgICAiZW1haWwiOiAiaHcwNC5maXJlZm94dzQuMTc5NDk3NjU2ODQ3NjM1MjJAZXNob3AubG9jYWwiLAogICAgIm5hbWUiOiAiTW9kaWZpZWQgTmFtZSIsCiAgICAicGhvbmUiOiAiOTEyMzQ1Njc4IiwKICAgICJzaGlwcGluZ0FkZHJlc3MiOiAiOTkgSGFpIEJhIFRydW5nIiwKICAgICJpc0VtYWlsRGlzYWJsZWQiOiB0cnVlCiAgfSwKICAiYWZ0ZXJSZWxvYWRBcGkiOiB7CiAgICAiaWQiOiAyNiwKICAgICJuYW1lIjogIk1vZGlmaWVkIE5hbWUiLAogICAgImVtYWlsIjogImh3MDQuZmlyZWZveHc0LjE3OTQ5NzY1Njg0NzYzNTIyQGVzaG9wLmxvY2FsIiwKICAgICJwYXNzd29yZCI6ICJUZXN0MTIzNCEiLAogICAgInJvbGUiOiAidXNlciIsCiAgICAibG9naW5fYXR0ZW1wdHMiOiAwLAogICAgImxvY2tlZF91bnRpbCI6IG51bGwsCiAgICAicmVzZXRfdG9rZW4iOiBudWxsLAogICAgInNoaXBwaW5nX2FkZHJlc3MiOiAiOTkgSGFpIEJhIFRydW5nIiwKICAgICJwaG9uZSI6ICI5MTIzNDU2NzgiCiAgfQp9"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-a764e-S-FR-04-R-03-R-04-Boundary--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-a764e-S-FR-04-R-03-R-04-Boundary--firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                        "column": 16,
+                        "line": 224
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-b1cd6288a3856a16eea4",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC12 [negative] - Từ chối cập nhật khi SĐT 10 ký tự có chứa chữ cái (P04-TC-08)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3784,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2612
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 173
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 219
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:36:18.294Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzEyIiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIk1vZGlmaWVkIE5hbWUiLAogICAgInBob25lIjogIjA5MTIzNDU2NmEiLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICI5OSBIYWkgQmEgVHJ1bmciCiAgfSwKICAiaW1tZWRpYXRlT3V0Y29tZSI6IHsKICAgICJkaWFsb2dNZXNzYWdlIjogIlPhu5EgxJFp4buHbiB0aG/huqFpIGtow7RuZyBo4bujcCBs4buHLiBWdWkgbMOybmcgbmjhuq1wIMSRw7puZyA5LTEwIGNo4buvIHPhu5EuIiwKICAgICJuYW1lVmFsaWRhdGlvbk1lc3NhZ2UiOiAiIiwKICAgICJ2YWx1ZU1pc3NpbmdCZWZvcmVSZWxvYWQiOiBmYWxzZSwKICAgICJhcGlTdGF0dXMiOiBudWxsCiAgfSwKICAiYWZ0ZXJSZWxvYWRVaSI6IHsKICAgICJlbWFpbCI6ICJodzA0LmZpcmVmb3h3NS4xNzk0OTc2NTc5NDg1NjY2MEBlc2hvcC5sb2NhbCIsCiAgICAibmFtZSI6ICJUZXN0IFVzZXIiLAogICAgInBob25lIjogIjA5ODc2NTQzMjEiLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICIxMDAgTmd1eWVuIEh1ZSwgUTEsIFRQLkhDTSIsCiAgICAiaXNFbWFpbERpc2FibGVkIjogdHJ1ZQogIH0sCiAgImFmdGVyUmVsb2FkQXBpIjogewogICAgImlkIjogMjcsCiAgICAibmFtZSI6ICJUZXN0IFVzZXIiLAogICAgImVtYWlsIjogImh3MDQuZmlyZWZveHc1LjE3OTQ5NzY1Nzk0ODU2NjYwQGVzaG9wLmxvY2FsIiwKICAgICJwYXNzd29yZCI6ICJUZXN0MTIzNCEiLAogICAgInJvbGUiOiAidXNlciIsCiAgICAibG9naW5fYXR0ZW1wdHMiOiAwLAogICAgImxvY2tlZF91bnRpbCI6IG51bGwsCiAgICAicmVzZXRfdG9rZW4iOiBudWxsLAogICAgInNoaXBwaW5nX2FkZHJlc3MiOiAiMTAwIE5ndXllbiBIdWUsIFExLCBUUC5IQ00iLAogICAgInBob25lIjogIjA5ODc2NTQzMjEiCiAgfQp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-6d2e539547e3b49f71de",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC13 [negative] - Từ chối cập nhật khi SĐT 10 ký tự có chứa ký tự đặc biệt (SRS FR-04 (R-05 Special Character))",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3108,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2543
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 161
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 184
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:36:22.537Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzEzIiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIk1vZGlmaWVkIE5hbWUiLAogICAgInBob25lIjogIjE5MTIzNDU2NyEiLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICI5OSBIYWkgQmEgVHJ1bmciCiAgfSwKICAiaW1tZWRpYXRlT3V0Y29tZSI6IHsKICAgICJkaWFsb2dNZXNzYWdlIjogIlPhu5EgxJFp4buHbiB0aG/huqFpIGtow7RuZyBo4bujcCBs4buHLiBWdWkgbMOybmcgbmjhuq1wIMSRw7puZyA5LTEwIGNo4buvIHPhu5EuIiwKICAgICJuYW1lVmFsaWRhdGlvbk1lc3NhZ2UiOiAiIiwKICAgICJ2YWx1ZU1pc3NpbmdCZWZvcmVSZWxvYWQiOiBmYWxzZSwKICAgICJhcGlTdGF0dXMiOiBudWxsCiAgfSwKICAiYWZ0ZXJSZWxvYWRVaSI6IHsKICAgICJlbWFpbCI6ICJodzA0LmZpcmVmb3h3NS4xNzk0OTc2NTgyNzIyOTg5OEBlc2hvcC5sb2NhbCIsCiAgICAibmFtZSI6ICJUZXN0IFVzZXIiLAogICAgInBob25lIjogIjA5ODc2NTQzMjEiLAogICAgInNoaXBwaW5nQWRkcmVzcyI6ICIxMDAgTmd1eWVuIEh1ZSwgUTEsIFRQLkhDTSIsCiAgICAiaXNFbWFpbERpc2FibGVkIjogdHJ1ZQogIH0sCiAgImFmdGVyUmVsb2FkQXBpIjogewogICAgImlkIjogMjgsCiAgICAibmFtZSI6ICJUZXN0IFVzZXIiLAogICAgImVtYWlsIjogImh3MDQuZmlyZWZveHc1LjE3OTQ5NzY1ODI3MjI5ODk4QGVzaG9wLmxvY2FsIiwKICAgICJwYXNzd29yZCI6ICJUZXN0MTIzNCEiLAogICAgInJvbGUiOiAidXNlciIsCiAgICAibG9naW5fYXR0ZW1wdHMiOiAwLAogICAgImxvY2tlZF91bnRpbCI6IG51bGwsCiAgICAicmVzZXRfdG9rZW4iOiBudWxsLAogICAgInNoaXBwaW5nX2FkZHJlc3MiOiAiMTAwIE5ndXllbiBIdWUsIFExLCBUUC5IQ00iLAogICAgInBob25lIjogIjA5ODc2NTQzMjEiCiAgfQp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-083e3b3552287cb8685b",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC14 [edge] - Chặn cập nhật hồ sơ khi bỏ trống trường bắt buộc Họ Tên (P04-TC-16 (UI HTML5 Required) / SRS FR-04 (R-02))",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3177,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2558
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 130
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 258
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:36:25.655Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzE0IiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIiIsCiAgICAicGhvbmUiOiAiMDkxMjM0NTY2NyIsCiAgICAic2hpcHBpbmdBZGRyZXNzIjogIjEyIER1b25nIFNvIDEiCiAgfSwKICAiaW1tZWRpYXRlT3V0Y29tZSI6IHsKICAgICJkaWFsb2dNZXNzYWdlIjogbnVsbCwKICAgICJuYW1lVmFsaWRhdGlvbk1lc3NhZ2UiOiAiUGxlYXNlIGZpbGwgb3V0IHRoaXMgZmllbGQuIiwKICAgICJ2YWx1ZU1pc3NpbmdCZWZvcmVSZWxvYWQiOiB0cnVlLAogICAgImFwaVN0YXR1cyI6IG51bGwKICB9LAogICJhZnRlclJlbG9hZFVpIjogewogICAgImVtYWlsIjogImh3MDQuZmlyZWZveHc1LjE3OTQ5NzY1ODU4MjgzNDQzQGVzaG9wLmxvY2FsIiwKICAgICJuYW1lIjogIlRlc3QgVXNlciIsCiAgICAicGhvbmUiOiAiMDk4NzY1NDMyMSIsCiAgICAic2hpcHBpbmdBZGRyZXNzIjogIjEwMCBOZ3V5ZW4gSHVlLCBRMSwgVFAuSENNIiwKICAgICJpc0VtYWlsRGlzYWJsZWQiOiB0cnVlCiAgfSwKICAiYWZ0ZXJSZWxvYWRBcGkiOiB7CiAgICAiaWQiOiAyOSwKICAgICJuYW1lIjogIlRlc3QgVXNlciIsCiAgICAiZW1haWwiOiAiaHcwNC5maXJlZm94dzUuMTc5NDk3NjU4NTgyODM0NDNAZXNob3AubG9jYWwiLAogICAgInBhc3N3b3JkIjogIlRlc3QxMjM0ISIsCiAgICAicm9sZSI6ICJ1c2VyIiwKICAgICJsb2dpbl9hdHRlbXB0cyI6IDAsCiAgICAibG9ja2VkX3VudGlsIjogbnVsbCwKICAgICJyZXNldF90b2tlbiI6IG51bGwsCiAgICAic2hpcHBpbmdfYWRkcmVzcyI6ICIxMDAgTmd1eWVuIEh1ZSwgUTEsIFRQLkhDTSIsCiAgICAicGhvbmUiOiAiMDk4NzY1NDMyMSIKICB9Cn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-8b4d78f45861e7aa390b",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR04-TC15 [negative] - Từ chối cập nhật hồ sơ khi trường Họ Tên chỉ chứa khoảng trắng (P04-TC-17 (UI Whitespace Name) / SRS FR-04 (R-02))",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 9134,
+                      "error": {
+                        "message": "Error: [HW04-FR04-TC15] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ|họ tên|vui lòng nhập/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m",
+                        "stack": "Error: [HW04-FR04-TC15] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ|họ tên|vui lòng nhập/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:224:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                        "location": {
+                          "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                          "column": 16,
+                          "line": 224
+                        },
+                        "snippet": " \u001b[90m 222 |\u001b[39m                 \u001b[32m`[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 223 |\u001b[39m               )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 224 |\u001b[39m               \u001b[33m.\u001b[39mtoMatch(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogPattern\u001b[33m,\u001b[39m \u001b[32m'i'\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 225 |\u001b[39m           }\n \u001b[90m 226 |\u001b[39m\n \u001b[90m 227 |\u001b[39m           \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedApiStatus \u001b[33m===\u001b[39m \u001b[36mnull\u001b[39m) {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 16,
+                            "line": 224
+                          },
+                          "message": "Error: [HW04-FR04-TC15] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ|họ tên|vui lòng nhập/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m\n\n  222 |                 `[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`,\n  223 |               )\n> 224 |               .toMatch(new RegExp(tc.expectedUiResult.expectedDialogPattern, 'i'));\n      |                ^\n  225 |           }\n  226 |\n  227 |           if (tc.expectedApiStatus === null) {\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:224:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 16,
+                            "line": 237
+                          },
+                          "message": "Error: [HW04-FR04-TC15] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP 400, thực tế nhận: 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  235 |                 `[${tc.tcId}] Request phải bị chặn ở UI (null) hoặc bị Backend từ chối với HTTP ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`,\n  236 |               )\n> 237 |               .toBeTruthy();\n      |                ^\n  238 |           }\n  239 |         }\n  240 |\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:237:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 288
+                          },
+                          "message": "Error: [HW04-FR04-TC15] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /Chào,/ })\nExpected substring: \u001b[32m\"Chào, \u001b[7mTest User\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"Chào, \u001b[7m   \u001b[27m\"\u001b[39m\nTimeout: 1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC15] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi getByRole('link', { name: /Chào,/ }) with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /Chào,/ })\u001b[22m\n\u001b[2m    15 × locator resolved to <a href=\"/profile\" data-discover=\"true\" class=\"hover:underline text-yellow-300\">…</a>\u001b[22m\n\u001b[2m       - unexpected value \"Chào,    \"\u001b[22m\n\n\n  286 |             `[${tc.tcId}] Lời chào trên thanh Header sau khi F5 phải khớp tên mong đợi`,\n  287 |           )\n> 288 |           .toContainText(`Chào, ${expectedPersistedProfile.name}`, { timeout: 1_500 });\n      |            ^\n  289 |         await expect\n  290 |           .soft(profilePage.emailInput, `[${tc.tcId}] Ô Email vẫn phải bị khóa sau khi reload`)\n  291 |           .toBeDisabled({ timeout: 1_500 });\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:288:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 297
+                          },
+                          "message": "Error: [HW04-FR04-TC15] Giá trị Họ Tên trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')\nExpected: \u001b[32m\"Test User\"\u001b[39m\nReceived: \u001b[31m\"   \"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC15] Giá trị Họ Tên trên UI sau khi F5 locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for locator('form').filter({ has: getByRole('button', { name: 'Cập nhật' }) }).locator('div').filter({ has: locator('label').filter({ hasText: /^Họ Tên$/ }) }).getByRole('textbox')\u001b[22m\n\u001b[2m    15 × locator resolved to <input required=\"\" type=\"text\" value=\"   \" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"   \"\u001b[22m\n\n\n  295 |         await expect\n  296 |           .soft(profilePage.nameInput, `[${tc.tcId}] Giá trị Họ Tên trên UI sau khi F5`)\n> 297 |           .toHaveValue(expectedUiAfterReload.name, { timeout: 1_500 });\n      |            ^\n  298 |         await expect\n  299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)\n  300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:297:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 300
+                          },
+                          "message": "Error: [HW04-FR04-TC15] Giá trị SĐT trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('VD: 0912345678')\nExpected: \u001b[32m\"0987654321\"\u001b[39m\nReceived: \u001b[31m\"1912345678\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC15] Giá trị SĐT trên UI sau khi F5 getByPlaceholder('VD: 0912345678') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('VD: 0912345678')\u001b[22m\n\u001b[2m    15 × locator resolved to <input type=\"text\" value=\"1912345678\" placeholder=\"VD: 0912345678\" class=\"w-full border p-2 rounded\"/>\u001b[22m\n\u001b[2m       - unexpected value \"1912345678\"\u001b[22m\n\n\n  298 |         await expect\n  299 |           .soft(profilePage.phoneInput, `[${tc.tcId}] Giá trị SĐT trên UI sau khi F5`)\n> 300 |           .toHaveValue(expectedUiAfterReload.phone, { timeout: 1_500 });\n      |            ^\n  301 |         await expect\n  302 |           .soft(\n  303 |             profilePage.shippingAddressInput,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:300:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 306
+                          },
+                          "message": "Error: [HW04-FR04-TC15] Giá trị Địa chỉ giao hàng trên UI sau khi F5\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByPlaceholder('Nhập địa chỉ của bạn')\nExpected: \u001b[32m\"100 Nguyen Hue, Q1, TP.HCM\"\u001b[39m\nReceived: \u001b[31m\"99 Hai Ba Trung\"\u001b[39m\nTimeout:  1500ms\n\nCall log:\n\u001b[2m  - [HW04-FR04-TC15] Giá trị Địa chỉ giao hàng trên UI sau khi F5 getByPlaceholder('Nhập địa chỉ của bạn') with timeout 1500ms\u001b[22m\n\u001b[2m  - waiting for getByPlaceholder('Nhập địa chỉ của bạn')\u001b[22m\n\u001b[2m    15 × locator resolved to <textarea placeholder=\"Nhập địa chỉ của bạn\" class=\"w-full border p-2 rounded h-24\">99 Hai Ba Trung</textarea>\u001b[22m\n\u001b[2m       - unexpected value \"99 Hai Ba Trung\"\u001b[22m\n\n\n  304 |             `[${tc.tcId}] Giá trị Địa chỉ giao hàng trên UI sau khi F5`,\n  305 |           )\n> 306 |           .toHaveValue(expectedUiAfterReload.shippingAddress, { timeout: 1_500 });\n      |            ^\n  307 |\n  308 |         // 4. Kiểm tra dữ liệu bền vững trong Database qua GET /api/users/me (Pattern 4)\n  309 |         expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:306:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                            "column": 12,
+                            "line": 314
+                          },
+                          "message": "Error: [HW04-FR04-TC15] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatchObject\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[2m  Object {\u001b[22m\n\u001b[2m    \"email\": \"hw04.firefoxw5.17949765890609712@eshop.local\",\u001b[22m\n\u001b[32m-   \"name\": \"Test User\",\u001b[39m\n\u001b[32m-   \"phone\": \"0987654321\",\u001b[39m\n\u001b[31m+   \"name\": \"   \",\u001b[39m\n\u001b[31m+   \"phone\": \"1912345678\",\u001b[39m\n\u001b[2m    \"role\": \"user\",\u001b[22m\n\u001b[32m-   \"shipping_address\": \"100 Nguyen Hue, Q1, TP.HCM\",\u001b[39m\n\u001b[31m+   \"shipping_address\": \"99 Hai Ba Trung\",\u001b[39m\n\u001b[2m  }\u001b[22m\n\n  312 |             `[${tc.tcId}] Dữ liệu lưu trong Database (GET /api/users/me) phải khớp trạng thái kỳ vọng`,\n  313 |           )\n> 314 |           .toMatchObject(expectedPersistedProfile);\n      |            ^\n  315 |       });\n  316 |     });\n  317 |   }\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:314:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Tạo tài khoản cô lập theo browser/worker và mở trang /profile",
+                          "duration": 2519
+                        },
+                        {
+                          "title": "Act: Điền dữ liệu biểu mẫu và nhấn nút Cập nhật",
+                          "duration": 152
+                        },
+                        {
+                          "title": "Assert: Kiểm tra đa tầng (UI Dialog/Validity, HTTP Status, Reload UI & API Persistence)",
+                          "duration": 6210,
+                          "error": {
+                            "message": "Error: [HW04-FR04-TC15] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ|họ tên|vui lòng nhập/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m",
+                            "stack": "Error: [HW04-FR04-TC15] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/không hợp lệ|họ tên|vui lòng nhập/i\u001b[39m\nReceived string:  \u001b[31m\"Cập nhật thành công!\"\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:224:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts:175:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                              "column": 16,
+                              "line": 224
+                            },
+                            "snippet": " \u001b[90m 222 |\u001b[39m                 \u001b[32m`[${tc.tcId}] Nội dung thông báo phải phản ánh lỗi dữ liệu không hợp lệ (không được báo thành công)`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 223 |\u001b[39m               )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 224 |\u001b[39m               \u001b[33m.\u001b[39mtoMatch(\u001b[36mnew\u001b[39m \u001b[33mRegExp\u001b[39m(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mexpectedDialogPattern\u001b[33m,\u001b[39m \u001b[32m'i'\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 225 |\u001b[39m           }\n \u001b[90m 226 |\u001b[39m\n \u001b[90m 227 |\u001b[39m           \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedApiStatus \u001b[33m===\u001b[39m \u001b[36mnull\u001b[39m) {"
+                          }
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:36:28.842Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr04-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwNC1UQzE1IiwKICAiYnJvd3NlciI6ICJmaXJlZm94IiwKICAiaW5wdXQiOiB7CiAgICAiYWN0aW9uIjogInN1Ym1pdF9wcm9maWxlIiwKICAgICJuYW1lIjogIiAgICIsCiAgICAicGhvbmUiOiAiMTkxMjM0NTY3OCIsCiAgICAic2hpcHBpbmdBZGRyZXNzIjogIjk5IEhhaSBCYSBUcnVuZyIKICB9LAogICJpbW1lZGlhdGVPdXRjb21lIjogewogICAgImRpYWxvZ01lc3NhZ2UiOiAiQ+G6rXAgbmjhuq10IHRow6BuaCBjw7RuZyEiLAogICAgIm5hbWVWYWxpZGF0aW9uTWVzc2FnZSI6ICIiLAogICAgInZhbHVlTWlzc2luZ0JlZm9yZVJlbG9hZCI6IGZhbHNlLAogICAgImFwaVN0YXR1cyI6IDIwMAogIH0sCiAgImFmdGVyUmVsb2FkVWkiOiB7CiAgICAiZW1haWwiOiAiaHcwNC5maXJlZm94dzUuMTc5NDk3NjU4OTA2MDk3MTJAZXNob3AubG9jYWwiLAogICAgIm5hbWUiOiAiICAgIiwKICAgICJwaG9uZSI6ICIxOTEyMzQ1Njc4IiwKICAgICJzaGlwcGluZ0FkZHJlc3MiOiAiOTkgSGFpIEJhIFRydW5nIiwKICAgICJpc0VtYWlsRGlzYWJsZWQiOiB0cnVlCiAgfSwKICAiYWZ0ZXJSZWxvYWRBcGkiOiB7CiAgICAiaWQiOiAzMCwKICAgICJuYW1lIjogIiAgICIsCiAgICAiZW1haWwiOiAiaHcwNC5maXJlZm94dzUuMTc5NDk3NjU4OTA2MDk3MTJAZXNob3AubG9jYWwiLAogICAgInBhc3N3b3JkIjogIlRlc3QxMjM0ISIsCiAgICAicm9sZSI6ICJ1c2VyIiwKICAgICJsb2dpbl9hdHRlbXB0cyI6IDAsCiAgICAibG9ja2VkX3VudGlsIjogbnVsbCwKICAgICJyZXNldF90b2tlbiI6IG51bGwsCiAgICAic2hpcHBpbmdfYWRkcmVzcyI6ICI5OSBIYWkgQmEgVHJ1bmciLAogICAgInBob25lIjogIjE5MTIzNDU2NzgiCiAgfQp9"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-64064-espace-Name-SRS-FR-04-R-02--firefox\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr04-profile-firefox\\fr04-profile-FR-04-Quản-lý-64064-espace-Name-SRS-FR-04-R-02--firefox\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr04-profile.spec.ts",
+                        "column": 16,
+                        "line": 224
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bf0906947d51652330ca-ac4e37388eacd39f6148",
+              "file": "fr04-profile.spec.ts",
+              "line": 77,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-18T04:35:09.780Z",
+    "duration": 88541.788,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  }
+}

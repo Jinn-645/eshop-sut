@@ -1,0 +1,24 @@
+ea1366c refactor(fr15): apply soft assertions, prefix isolation, and multi-browser matrix checks
+
+HW04/tests/fr15-products.spec.ts
+b0cfed8 test(fr15): create initial data-driven admin product CRUD test suite
+
+HW04/tests/fr15-products.spec.ts
+5aa5217 refactor(fr09): apply soft assertions and multi-pattern checks across 3 browsers
+
+HW04/tests/fr09-coupon.spec.ts
+0655921 fix(fr09): separate coupon form assertion from checkout submission to resolve unmount timeout
+
+HW04/tests/fr09-coupon.spec.ts
+07c1e9e test(fr09): add initial data-driven discount coupon automation script
+
+HW04/tests/fr09-coupon.spec.ts
+9cc9b84 refactor(fr04): use soft assertions with post-reload evidence across 3 browsers
+
+HW04/tests/fr04-profile.spec.ts
+259708b fix(fr04): add missing name validation cases and tighten negative dialog assertions
+
+HW04/tests/fr04-profile.spec.ts
+d50af2e test(fr04): generate initial data-driven profile test script
+
+HW04/tests/fr04-profile.spec.ts

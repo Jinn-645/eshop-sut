@@ -1,0 +1,1359 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/fr09-coupon.spec.ts",
+      "--project=chromium",
+      "--workers=1"
+    ],
+    "configFile": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\playwright.config.ts",
+    "rootDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/evidence/runs/20261118-113423-939/fr09-coupon-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/evidence/runs/20261118-113423-939/fr09-coupon-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/evidence/runs/20261118-113423-939/fr09-coupon-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/HCM Ú/Năm 4/Testing/23120393_HW04_AI_Automation/HW04/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr09-coupon-chromium",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests",
+        "snapshotDir": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000,
+          "screenshot": "only-on-failure",
+          "trace": "off",
+          "video": "off",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939/fr09-coupon-chromium.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\reports/fr09-coupon-chromium",
+          "open": "never",
+          "title": "Run by: 23120393 — 2026-11-18T11:37:34+07:00"
+        }
+      ],
+      [
+        "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\scripts\\html-banner-reporter.ts",
+        {
+          "outputFolder": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\reports/fr09-coupon-chromium",
+          "studentId": "23120393",
+          "runTimestamp": "2026-11-18T11:37:34+07:00"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fr09-coupon.spec.ts",
+      "file": "fr09-coupon.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "FR-09: Mã giảm giá & Thanh toán (Data-Driven Web UI)",
+          "file": "fr09-coupon.spec.ts",
+          "line": 57,
+          "column": 6,
+          "specs": [
+            {
+              "title": "HW04-FR09-TC01 [positive] - Áp dụng mã giảm giá cố định BIGBUY hợp lệ trên đơn hàng 600.000 ₫ và hoàn tất thanh toán (P09-TC-01)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 670,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 368
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 102
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 12
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 1
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 72
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:35.309Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzAxIiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogInBvc2l0aXZlIiwKICAiaW5wdXQiOiB7CiAgICAiY291cG9uQ29kZSI6ICJCSUdCVVkiLAogICAgIm9yZGVyVG90YWwiOiA2MDAwMDAsCiAgICAiY29tcGxldGVDaGVja291dCI6IHRydWUKICB9LAogICJvdXRjb21lIjogewogICAgImFwaVN0YXR1cyI6IDIwMCwKICAgICJhcGlCb2R5IjogewogICAgICAic3VjY2VzcyI6IHRydWUsCiAgICAgICJjb3Vwb25faWQiOiAyLAogICAgICAiZGlzY291bnRfYW1vdW50IjogNTAwMDAsCiAgICAgICJmaW5hbF9hbW91bnQiOiA1NTAwMDAsCiAgICAgICJtZXNzYWdlIjogIsOBcCBk4bulbmcgdGjDoG5oIGPDtG5nISBHaeG6o20gNTAsMDAwIOKCqyIKICAgIH0sCiAgICAiaXNBcHBsaWVkIjogdHJ1ZSwKICAgICJzdWNjZXNzTWVzc2FnZSI6ICLinIUgw4FwIGThu6VuZyB0aMOgbmggY8O0bmchIEdp4bqjbSA1MCwwMDAg4oKrIiwKICAgICJlcnJvck1lc3NhZ2UiOiBudWxsLAogICAgImRpc2NvdW50QW1vdW50IjogNTAwMDAsCiAgICAiY291cG9uRmluYWxBbW91bnQiOiA1NTAwMDAsCiAgICAiZ3JhbmRUb3RhbCI6IDU1MDAwMAogIH0sCiAgImNoZWNrb3V0T3V0Y29tZSI6IHsKICAgICJjaGVja291dEFwaVN0YXR1cyI6IDIwMCwKICAgICJjb3Vwb25Vc2FnZUFwaVN0YXR1cyI6IDIwMCwKICAgICJkaWFsb2dNZXNzYWdlIjogbnVsbCwKICAgICJpc1N1Y2Nlc3NWaXNpYmxlIjogdHJ1ZQogIH0sCiAgInBlcnNpc3RlZFVzYWdlQ291bnQiOiAxCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-b11665b77bcde7216879",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC02 [positive] - Áp dụng mã giảm phần trăm SAVE10 (10%) trên đơn hàng tròn 500.000 ₫ (P09-TC-02)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 505,
+                      "error": {
+                        "message": "Error: [HW04-FR09-TC02] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: 50000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m50000\u001b[39m\nReceived: \u001b[31m-4500000\u001b[39m",
+                        "stack": "Error: [HW04-FR09-TC02] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: 50000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m50000\u001b[39m\nReceived: \u001b[31m-4500000\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:126:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7",
+                        "location": {
+                          "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                          "column": 16,
+                          "line": 126
+                        },
+                        "snippet": " \u001b[90m 124 |\u001b[39m                 \u001b[32m`[${tc.tcId}] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: ${tc.expectedUiResult.discountAmount})`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 125 |\u001b[39m               )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 126 |\u001b[39m               \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mdiscountAmount)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 127 |\u001b[39m           }\n \u001b[90m 128 |\u001b[39m\n \u001b[90m 129 |\u001b[39m           expect"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 16,
+                            "line": 126
+                          },
+                          "message": "Error: [HW04-FR09-TC02] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: 50000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m50000\u001b[39m\nReceived: \u001b[31m-4500000\u001b[39m\n\n  124 |                 `[${tc.tcId}] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: ${tc.expectedUiResult.discountAmount})`,\n  125 |               )\n> 126 |               .toBe(tc.expectedUiResult.discountAmount);\n      |                ^\n  127 |           }\n  128 |\n  129 |           expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:126:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 134
+                          },
+                          "message": "Error: [HW04-FR09-TC02] Thành tiền sau giảm phải đúng theo đặc tả (kỳ vọng: 450000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m450000\u001b[39m\nReceived: \u001b[31m5000000\u001b[39m\n\n  132 |               `[${tc.tcId}] Thành tiền sau giảm phải đúng theo đặc tả (kỳ vọng: ${tc.expectedUiResult.finalAmount})`,\n  133 |             )\n> 134 |             .toBe(tc.expectedUiResult.finalAmount);\n      |              ^\n  135 |\n  136 |           expect\n  137 |             .soft(\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:134:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 141
+                          },
+                          "message": "Error: [HW04-FR09-TC02] Tổng thanh toán hiển thị trên UI phải là 450000\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m450000\u001b[39m\nReceived: \u001b[31m5000000\u001b[39m\n\n  139 |               `[${tc.tcId}] Tổng thanh toán hiển thị trên UI phải là ${tc.expectedUiResult.finalAmount}`,\n  140 |             )\n> 141 |             .toBe(tc.expectedUiResult.finalAmount);\n      |              ^\n  142 |\n  143 |           // Pattern 2: Component DOM visibility với timeout ngắn 2_000ms\n  144 |           await expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:141:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 294
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 93
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 9,
+                          "error": {
+                            "message": "Error: [HW04-FR09-TC02] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: 50000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m50000\u001b[39m\nReceived: \u001b[31m-4500000\u001b[39m",
+                            "stack": "Error: [HW04-FR09-TC02] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: 50000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m50000\u001b[39m\nReceived: \u001b[31m-4500000\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:126:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                              "column": 16,
+                              "line": 126
+                            },
+                            "snippet": " \u001b[90m 124 |\u001b[39m                 \u001b[32m`[${tc.tcId}] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: ${tc.expectedUiResult.discountAmount})`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 125 |\u001b[39m               )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 126 |\u001b[39m               \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mdiscountAmount)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 127 |\u001b[39m           }\n \u001b[90m 128 |\u001b[39m\n \u001b[90m 129 |\u001b[39m           expect"
+                          }
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 1
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 1
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:36.075Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzAyIiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogInBvc2l0aXZlIiwKICAiaW5wdXQiOiB7CiAgICAiY291cG9uQ29kZSI6ICJTQVZFMTAiLAogICAgIm9yZGVyVG90YWwiOiA1MDAwMDAsCiAgICAiY29tcGxldGVDaGVja291dCI6IGZhbHNlCiAgfSwKICAib3V0Y29tZSI6IHsKICAgICJhcGlTdGF0dXMiOiAyMDAsCiAgICAiYXBpQm9keSI6IHsKICAgICAgInN1Y2Nlc3MiOiB0cnVlLAogICAgICAiY291cG9uX2lkIjogMSwKICAgICAgImRpc2NvdW50X2Ftb3VudCI6IC00NTAwMDAwLAogICAgICAiZmluYWxfYW1vdW50IjogNTAwMDAwMCwKICAgICAgIm1lc3NhZ2UiOiAiw4FwIGThu6VuZyB0aMOgbmggY8O0bmchIEdp4bqjbSAxMCUiCiAgICB9LAogICAgImlzQXBwbGllZCI6IHRydWUsCiAgICAic3VjY2Vzc01lc3NhZ2UiOiAi4pyFIMOBcCBk4bulbmcgdGjDoG5oIGPDtG5nISBHaeG6o20gMTAlIiwKICAgICJlcnJvck1lc3NhZ2UiOiBudWxsLAogICAgImRpc2NvdW50QW1vdW50IjogLTQ1MDAwMDAsCiAgICAiY291cG9uRmluYWxBbW91bnQiOiA1MDAwMDAwLAogICAgImdyYW5kVG90YWwiOiA1MDAwMDAwCiAgfSwKICAiY2hlY2tvdXRPdXRjb21lIjogbnVsbCwKICAicGVyc2lzdGVkVXNhZ2VDb3VudCI6IDAKfQ=="
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr09-coupon-chromium\\fr09-coupon-FR-09-Mã-giảm--1b9a5-g-tròn-500-000-₫-P09-TC-02--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr09-coupon-chromium\\fr09-coupon-FR-09-Mã-giảm--1b9a5-g-tròn-500-000-₫-P09-TC-02--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                        "column": 16,
+                        "line": 126
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-d5c88f7ab320ea9cf227",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC03 [positive] - Áp dụng mã VIP100 lần đầu (uses = 0 < 2) trên đơn hàng 400.000 ₫ và đặt hàng (P09-TC-03)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 695,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 381
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 103
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 12
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 1
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 75
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:37.029Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzAzIiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogInBvc2l0aXZlIiwKICAiaW5wdXQiOiB7CiAgICAiY291cG9uQ29kZSI6ICJWSVAxMDAiLAogICAgIm9yZGVyVG90YWwiOiA0MDAwMDAsCiAgICAiY29tcGxldGVDaGVja291dCI6IHRydWUKICB9LAogICJvdXRjb21lIjogewogICAgImFwaVN0YXR1cyI6IDIwMCwKICAgICJhcGlCb2R5IjogewogICAgICAic3VjY2VzcyI6IHRydWUsCiAgICAgICJjb3Vwb25faWQiOiAzLAogICAgICAiZGlzY291bnRfYW1vdW50IjogMTAwMDAwLAogICAgICAiZmluYWxfYW1vdW50IjogMzAwMDAwLAogICAgICAibWVzc2FnZSI6ICLDgXAgZOG7pW5nIHRow6BuaCBjw7RuZyEgR2nhuqNtIDEwMCwwMDAg4oKrIgogICAgfSwKICAgICJpc0FwcGxpZWQiOiB0cnVlLAogICAgInN1Y2Nlc3NNZXNzYWdlIjogIuKchSDDgXAgZOG7pW5nIHRow6BuaCBjw7RuZyEgR2nhuqNtIDEwMCwwMDAg4oKrIiwKICAgICJlcnJvck1lc3NhZ2UiOiBudWxsLAogICAgImRpc2NvdW50QW1vdW50IjogMTAwMDAwLAogICAgImNvdXBvbkZpbmFsQW1vdW50IjogMzAwMDAwLAogICAgImdyYW5kVG90YWwiOiAzMDAwMDAKICB9LAogICJjaGVja291dE91dGNvbWUiOiB7CiAgICAiY2hlY2tvdXRBcGlTdGF0dXMiOiAyMDAsCiAgICAiY291cG9uVXNhZ2VBcGlTdGF0dXMiOiAyMDAsCiAgICAiZGlhbG9nTWVzc2FnZSI6IG51bGwsCiAgICAiaXNTdWNjZXNzVmlzaWJsZSI6IHRydWUKICB9LAogICJwZXJzaXN0ZWRVc2FnZUNvdW50IjogMQp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-36d4b223b7395a2a2dcc",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC04 [edge] - Áp dụng mã VIP100 tại biên lượt dùng hợp lệ cuối cùng (uses = L - 1 = 1 < 2) (P09-TC-20)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 535,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 310
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 89
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 10
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 0
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 47
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:37.828Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzA0IiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogImVkZ2UiLAogICJpbnB1dCI6IHsKICAgICJjb3Vwb25Db2RlIjogIlZJUDEwMCIsCiAgICAib3JkZXJUb3RhbCI6IDQwMDAwMCwKICAgICJjb21wbGV0ZUNoZWNrb3V0IjogdHJ1ZQogIH0sCiAgIm91dGNvbWUiOiB7CiAgICAiYXBpU3RhdHVzIjogMjAwLAogICAgImFwaUJvZHkiOiB7CiAgICAgICJzdWNjZXNzIjogdHJ1ZSwKICAgICAgImNvdXBvbl9pZCI6IDMsCiAgICAgICJkaXNjb3VudF9hbW91bnQiOiAxMDAwMDAsCiAgICAgICJmaW5hbF9hbW91bnQiOiAzMDAwMDAsCiAgICAgICJtZXNzYWdlIjogIsOBcCBk4bulbmcgdGjDoG5oIGPDtG5nISBHaeG6o20gMTAwLDAwMCDigqsiCiAgICB9LAogICAgImlzQXBwbGllZCI6IHRydWUsCiAgICAic3VjY2Vzc01lc3NhZ2UiOiAi4pyFIMOBcCBk4bulbmcgdGjDoG5oIGPDtG5nISBHaeG6o20gMTAwLDAwMCDigqsiLAogICAgImVycm9yTWVzc2FnZSI6IG51bGwsCiAgICAiZGlzY291bnRBbW91bnQiOiAxMDAwMDAsCiAgICAiY291cG9uRmluYWxBbW91bnQiOiAzMDAwMDAsCiAgICAiZ3JhbmRUb3RhbCI6IDMwMDAwMAogIH0sCiAgImNoZWNrb3V0T3V0Y29tZSI6IHsKICAgICJjaGVja291dEFwaVN0YXR1cyI6IDIwMCwKICAgICJjb3Vwb25Vc2FnZUFwaVN0YXR1cyI6IDIwMCwKICAgICJkaWFsb2dNZXNzYWdlIjogbnVsbCwKICAgICJpc1N1Y2Nlc3NWaXNpYmxlIjogdHJ1ZQogIH0sCiAgInBlcnNpc3RlZFVzYWdlQ291bnQiOiAyCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-abdb1c3c2d3a59fc2cf5",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC05 [edge] - Áp dụng mã BIGBUY tại đúng biên ngưỡng đơn hàng tối thiểu (total = 500.000 ₫) (SRS FR-09 (C3 ON-Boundary) / đối chiếu P09-TC-11)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4485,
+                      "error": {
+                        "message": "Error: [HW04-FR09-TC05] Mã giảm giá \"BIGBUY\" phải được áp dụng thành công trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: [HW04-FR09-TC05] Mã giảm giá \"BIGBUY\" phải được áp dụng thành công trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:118:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7",
+                        "location": {
+                          "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                          "column": 14,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m               \u001b[32m`[${tc.tcId}] Mã giảm giá \"${tc.input.couponCode}\" phải được áp dụng thành công trên UI`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 117 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m\n \u001b[90m 120 |\u001b[39m           \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mdiscountAmount \u001b[33m!==\u001b[39m undefined) {\n \u001b[90m 121 |\u001b[39m             expect"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 118
+                          },
+                          "message": "Error: [HW04-FR09-TC05] Mã giảm giá \"BIGBUY\" phải được áp dụng thành công trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  116 |               `[${tc.tcId}] Mã giảm giá \"${tc.input.couponCode}\" phải được áp dụng thành công trên UI`,\n  117 |             )\n> 118 |             .toBe(true);\n      |              ^\n  119 |\n  120 |           if (tc.expectedUiResult.discountAmount !== undefined) {\n  121 |             expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:118:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 16,
+                            "line": 126
+                          },
+                          "message": "Error: [HW04-FR09-TC05] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: 50000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m50000\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n  124 |                 `[${tc.tcId}] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: ${tc.expectedUiResult.discountAmount})`,\n  125 |               )\n> 126 |               .toBe(tc.expectedUiResult.discountAmount);\n      |                ^\n  127 |           }\n  128 |\n  129 |           expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:126:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 134
+                          },
+                          "message": "Error: [HW04-FR09-TC05] Thành tiền sau giảm phải đúng theo đặc tả (kỳ vọng: 450000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m450000\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n  132 |               `[${tc.tcId}] Thành tiền sau giảm phải đúng theo đặc tả (kỳ vọng: ${tc.expectedUiResult.finalAmount})`,\n  133 |             )\n> 134 |             .toBe(tc.expectedUiResult.finalAmount);\n      |              ^\n  135 |\n  136 |           expect\n  137 |             .soft(\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:134:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 141
+                          },
+                          "message": "Error: [HW04-FR09-TC05] Tổng thanh toán hiển thị trên UI phải là 450000\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m450000\u001b[39m\nReceived: \u001b[31m500000\u001b[39m\n\n  139 |               `[${tc.tcId}] Tổng thanh toán hiển thị trên UI phải là ${tc.expectedUiResult.finalAmount}`,\n  140 |             )\n> 141 |             .toBe(tc.expectedUiResult.finalAmount);\n      |              ^\n  142 |\n  143 |           // Pattern 2: Component DOM visibility với timeout ngắn 2_000ms\n  144 |           await expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:141:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 149
+                          },
+                          "message": "Error: [HW04-FR09-TC05] Thông báo áp dụng thành công phải hiển thị trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/)\nExpected: visible\nTimeout: 2000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - [HW04-FR09-TC05] Thông báo áp dụng thành công phải hiển thị trên UI locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/) with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/)\u001b[22m\n\n\n  147 |               `[${tc.tcId}] Thông báo áp dụng thành công phải hiển thị trên UI`,\n  148 |             )\n> 149 |             .toBeVisible({ timeout: 2_000 });\n      |              ^\n  150 |           await expect\n  151 |             .soft(\n  152 |               checkoutPage.couponErrorText,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:149:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 155
+                          },
+                          "message": "Error: [HW04-FR09-TC05] Thông báo lỗi không được hiển thị khi áp mã hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600')\nExpected: hidden\nReceived: visible\nTimeout:  2000ms\n\nCall log:\n\u001b[2m  - [HW04-FR09-TC05] Thông báo lỗi không được hiển thị khi áp mã hợp lệ locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600') with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600')\u001b[22m\n\u001b[2m    20 × locator resolved to <p class=\"mt-2 text-red-600 text-sm\">Đơn hàng chưa đủ giá trị tối thiểu 500,000 ₫ để á…</p>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n\n\n  153 |               `[${tc.tcId}] Thông báo lỗi không được hiển thị khi áp mã hợp lệ`,\n  154 |             )\n> 155 |             .toBeHidden({ timeout: 2_000 });\n      |              ^\n  156 |         } else {\n  157 |           expect\n  158 |             .soft(\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:155:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 12,
+                            "line": 205
+                          },
+                          "message": "Error: [HW04-FR09-TC05] POST /api/apply-coupon phải trả về HTTP status 200, thực tế nhận: 400\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n\n  203 |             `[${tc.tcId}] POST /api/apply-coupon phải trả về HTTP status ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`,\n  204 |           )\n> 205 |           .toBe(tc.expectedApiStatus);\n      |            ^\n  206 |\n  207 |         if (tc.expectedUiResult.shouldApply && outcome.apiBody) {\n  208 |           expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:205:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:199:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 213
+                          },
+                          "message": "Error: [HW04-FR09-TC05] Thuộc tính success trong phản hồi JSON phải là true\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  211 |               `[${tc.tcId}] Thuộc tính success trong phản hồi JSON phải là true`,\n  212 |             )\n> 213 |             .toBe(true);\n      |              ^\n  214 |         }\n  215 |       });\n  216 |\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:213:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:199:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 291
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 76
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 4031,
+                          "error": {
+                            "message": "Error: [HW04-FR09-TC05] Mã giảm giá \"BIGBUY\" phải được áp dụng thành công trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: [HW04-FR09-TC05] Mã giảm giá \"BIGBUY\" phải được áp dụng thành công trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:118:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                              "column": 14,
+                              "line": 118
+                            },
+                            "snippet": " \u001b[90m 116 |\u001b[39m               \u001b[32m`[${tc.tcId}] Mã giảm giá \"${tc.input.couponCode}\" phải được áp dụng thành công trên UI`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 117 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m\n \u001b[90m 120 |\u001b[39m           \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mdiscountAmount \u001b[33m!==\u001b[39m undefined) {\n \u001b[90m 121 |\u001b[39m             expect"
+                          }
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 1,
+                          "error": {
+                            "message": "Error: [HW04-FR09-TC05] POST /api/apply-coupon phải trả về HTTP status 200, thực tế nhận: 400\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m400\u001b[39m",
+                            "stack": "Error: [HW04-FR09-TC05] POST /api/apply-coupon phải trả về HTTP status 200, thực tế nhận: 400\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:205:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:199:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                              "column": 12,
+                              "line": 205
+                            },
+                            "snippet": " \u001b[90m 203 |\u001b[39m             \u001b[32m`[${tc.tcId}] POST /api/apply-coupon phải trả về HTTP status ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 204 |\u001b[39m           )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 205 |\u001b[39m           \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedApiStatus)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 206 |\u001b[39m\n \u001b[90m 207 |\u001b[39m         \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mshouldApply \u001b[33m&&\u001b[39m outcome\u001b[33m.\u001b[39mapiBody) {\n \u001b[90m 208 |\u001b[39m           expect"
+                          }
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 2
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:38.373Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzA1IiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogImVkZ2UiLAogICJpbnB1dCI6IHsKICAgICJjb3Vwb25Db2RlIjogIkJJR0JVWSIsCiAgICAib3JkZXJUb3RhbCI6IDUwMDAwMCwKICAgICJjb21wbGV0ZUNoZWNrb3V0IjogZmFsc2UKICB9LAogICJvdXRjb21lIjogewogICAgImFwaVN0YXR1cyI6IDQwMCwKICAgICJhcGlCb2R5IjogewogICAgICAiZXJyb3IiOiAixJDGoW4gaMOgbmcgY2jGsGEgxJHhu6cgZ2nDoSB0cuG7iyB04buRaSB0aGnhu4N1IDUwMCwwMDAg4oKrIMSR4buDIMOhcCBk4bulbmcgbcOjIG7DoHkiCiAgICB9LAogICAgImlzQXBwbGllZCI6IGZhbHNlLAogICAgInN1Y2Nlc3NNZXNzYWdlIjogbnVsbCwKICAgICJlcnJvck1lc3NhZ2UiOiAixJDGoW4gaMOgbmcgY2jGsGEgxJHhu6cgZ2nDoSB0cuG7iyB04buRaSB0aGnhu4N1IDUwMCwwMDAg4oKrIMSR4buDIMOhcCBk4bulbmcgbcOjIG7DoHkiLAogICAgImRpc2NvdW50QW1vdW50IjogbnVsbCwKICAgICJjb3Vwb25GaW5hbEFtb3VudCI6IG51bGwsCiAgICAiZ3JhbmRUb3RhbCI6IDUwMDAwMAogIH0sCiAgImNoZWNrb3V0T3V0Y29tZSI6IG51bGwsCiAgInBlcnNpc3RlZFVzYWdlQ291bnQiOiAwCn0="
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr09-coupon-chromium\\fr09-coupon-FR-09-Mã-giảm--87406-undary-đối-chiếu-P09-TC-11--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr09-coupon-chromium\\fr09-coupon-FR-09-Mã-giảm--87406-undary-đối-chiếu-P09-TC-11--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                        "column": 14,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-4abd7938abc4f6257de0",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC06 [edge] - Áp dụng mã VIP100 tại đúng biên ngưỡng đơn hàng tối thiểu (total = 300.000 ₫) (SRS FR-09 (C3 ON-Boundary) / đối chiếu P09-TC-15)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4583,
+                      "error": {
+                        "message": "Error: [HW04-FR09-TC06] Mã giảm giá \"VIP100\" phải được áp dụng thành công trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: [HW04-FR09-TC06] Mã giảm giá \"VIP100\" phải được áp dụng thành công trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:118:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7",
+                        "location": {
+                          "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                          "column": 14,
+                          "line": 118
+                        },
+                        "snippet": " \u001b[90m 116 |\u001b[39m               \u001b[32m`[${tc.tcId}] Mã giảm giá \"${tc.input.couponCode}\" phải được áp dụng thành công trên UI`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 117 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m\n \u001b[90m 120 |\u001b[39m           \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mdiscountAmount \u001b[33m!==\u001b[39m undefined) {\n \u001b[90m 121 |\u001b[39m             expect"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 118
+                          },
+                          "message": "Error: [HW04-FR09-TC06] Mã giảm giá \"VIP100\" phải được áp dụng thành công trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  116 |               `[${tc.tcId}] Mã giảm giá \"${tc.input.couponCode}\" phải được áp dụng thành công trên UI`,\n  117 |             )\n> 118 |             .toBe(true);\n      |              ^\n  119 |\n  120 |           if (tc.expectedUiResult.discountAmount !== undefined) {\n  121 |             expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:118:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 16,
+                            "line": 126
+                          },
+                          "message": "Error: [HW04-FR09-TC06] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: 100000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m100000\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n  124 |                 `[${tc.tcId}] Số tiền giảm phải đúng theo đặc tả (kỳ vọng: ${tc.expectedUiResult.discountAmount})`,\n  125 |               )\n> 126 |               .toBe(tc.expectedUiResult.discountAmount);\n      |                ^\n  127 |           }\n  128 |\n  129 |           expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:126:16\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 134
+                          },
+                          "message": "Error: [HW04-FR09-TC06] Thành tiền sau giảm phải đúng theo đặc tả (kỳ vọng: 200000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200000\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n  132 |               `[${tc.tcId}] Thành tiền sau giảm phải đúng theo đặc tả (kỳ vọng: ${tc.expectedUiResult.finalAmount})`,\n  133 |             )\n> 134 |             .toBe(tc.expectedUiResult.finalAmount);\n      |              ^\n  135 |\n  136 |           expect\n  137 |             .soft(\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:134:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 141
+                          },
+                          "message": "Error: [HW04-FR09-TC06] Tổng thanh toán hiển thị trên UI phải là 200000\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200000\u001b[39m\nReceived: \u001b[31m300000\u001b[39m\n\n  139 |               `[${tc.tcId}] Tổng thanh toán hiển thị trên UI phải là ${tc.expectedUiResult.finalAmount}`,\n  140 |             )\n> 141 |             .toBe(tc.expectedUiResult.finalAmount);\n      |              ^\n  142 |\n  143 |           // Pattern 2: Component DOM visibility với timeout ngắn 2_000ms\n  144 |           await expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:141:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 149
+                          },
+                          "message": "Error: [HW04-FR09-TC06] Thông báo áp dụng thành công phải hiển thị trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/)\nExpected: visible\nTimeout: 2000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - [HW04-FR09-TC06] Thông báo áp dụng thành công phải hiển thị trên UI locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/) with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/)\u001b[22m\n\n\n  147 |               `[${tc.tcId}] Thông báo áp dụng thành công phải hiển thị trên UI`,\n  148 |             )\n> 149 |             .toBeVisible({ timeout: 2_000 });\n      |              ^\n  150 |           await expect\n  151 |             .soft(\n  152 |               checkoutPage.couponErrorText,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:149:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 155
+                          },
+                          "message": "Error: [HW04-FR09-TC06] Thông báo lỗi không được hiển thị khi áp mã hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600')\nExpected: hidden\nReceived: visible\nTimeout:  2000ms\n\nCall log:\n\u001b[2m  - [HW04-FR09-TC06] Thông báo lỗi không được hiển thị khi áp mã hợp lệ locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600') with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600')\u001b[22m\n\u001b[2m    20 × locator resolved to <p class=\"mt-2 text-red-600 text-sm\">Đơn hàng chưa đủ giá trị tối thiểu 300,000 ₫ để á…</p>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n\n\n  153 |               `[${tc.tcId}] Thông báo lỗi không được hiển thị khi áp mã hợp lệ`,\n  154 |             )\n> 155 |             .toBeHidden({ timeout: 2_000 });\n      |              ^\n  156 |         } else {\n  157 |           expect\n  158 |             .soft(\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:155:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 12,
+                            "line": 205
+                          },
+                          "message": "Error: [HW04-FR09-TC06] POST /api/apply-coupon phải trả về HTTP status 200, thực tế nhận: 400\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n\n  203 |             `[${tc.tcId}] POST /api/apply-coupon phải trả về HTTP status ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`,\n  204 |           )\n> 205 |           .toBe(tc.expectedApiStatus);\n      |            ^\n  206 |\n  207 |         if (tc.expectedUiResult.shouldApply && outcome.apiBody) {\n  208 |           expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:205:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:199:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 213
+                          },
+                          "message": "Error: [HW04-FR09-TC06] Thuộc tính success trong phản hồi JSON phải là true\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  211 |               `[${tc.tcId}] Thuộc tính success trong phản hồi JSON phải là true`,\n  212 |             )\n> 213 |             .toBe(true);\n      |              ^\n  214 |         }\n  215 |       });\n  216 |\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:213:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:199:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 339
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 84
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 4036,
+                          "error": {
+                            "message": "Error: [HW04-FR09-TC06] Mã giảm giá \"VIP100\" phải được áp dụng thành công trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                            "stack": "Error: [HW04-FR09-TC06] Mã giảm giá \"VIP100\" phải được áp dụng thành công trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:118:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                              "column": 14,
+                              "line": 118
+                            },
+                            "snippet": " \u001b[90m 116 |\u001b[39m               \u001b[32m`[${tc.tcId}] Mã giảm giá \"${tc.input.couponCode}\" phải được áp dụng thành công trên UI`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 117 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 118 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 119 |\u001b[39m\n \u001b[90m 120 |\u001b[39m           \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mdiscountAmount \u001b[33m!==\u001b[39m undefined) {\n \u001b[90m 121 |\u001b[39m             expect"
+                          }
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 3,
+                          "error": {
+                            "message": "Error: [HW04-FR09-TC06] POST /api/apply-coupon phải trả về HTTP status 200, thực tế nhận: 400\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m400\u001b[39m",
+                            "stack": "Error: [HW04-FR09-TC06] POST /api/apply-coupon phải trả về HTTP status 200, thực tế nhận: 400\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:205:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:199:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                              "column": 12,
+                              "line": 205
+                            },
+                            "snippet": " \u001b[90m 203 |\u001b[39m             \u001b[32m`[${tc.tcId}] POST /api/apply-coupon phải trả về HTTP status ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 204 |\u001b[39m           )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 205 |\u001b[39m           \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedApiStatus)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 206 |\u001b[39m\n \u001b[90m 207 |\u001b[39m         \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mshouldApply \u001b[33m&&\u001b[39m outcome\u001b[33m.\u001b[39mapiBody) {\n \u001b[90m 208 |\u001b[39m           expect"
+                          }
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 3
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:43.341Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzA2IiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogImVkZ2UiLAogICJpbnB1dCI6IHsKICAgICJjb3Vwb25Db2RlIjogIlZJUDEwMCIsCiAgICAib3JkZXJUb3RhbCI6IDMwMDAwMCwKICAgICJjb21wbGV0ZUNoZWNrb3V0IjogZmFsc2UKICB9LAogICJvdXRjb21lIjogewogICAgImFwaVN0YXR1cyI6IDQwMCwKICAgICJhcGlCb2R5IjogewogICAgICAiZXJyb3IiOiAixJDGoW4gaMOgbmcgY2jGsGEgxJHhu6cgZ2nDoSB0cuG7iyB04buRaSB0aGnhu4N1IDMwMCwwMDAg4oKrIMSR4buDIMOhcCBk4bulbmcgbcOjIG7DoHkiCiAgICB9LAogICAgImlzQXBwbGllZCI6IGZhbHNlLAogICAgInN1Y2Nlc3NNZXNzYWdlIjogbnVsbCwKICAgICJlcnJvck1lc3NhZ2UiOiAixJDGoW4gaMOgbmcgY2jGsGEgxJHhu6cgZ2nDoSB0cuG7iyB04buRaSB0aGnhu4N1IDMwMCwwMDAg4oKrIMSR4buDIMOhcCBk4bulbmcgbcOjIG7DoHkiLAogICAgImRpc2NvdW50QW1vdW50IjogbnVsbCwKICAgICJjb3Vwb25GaW5hbEFtb3VudCI6IG51bGwsCiAgICAiZ3JhbmRUb3RhbCI6IDMwMDAwMAogIH0sCiAgImNoZWNrb3V0T3V0Y29tZSI6IG51bGwsCiAgInBlcnNpc3RlZFVzYWdlQ291bnQiOiAwCn0="
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr09-coupon-chromium\\fr09-coupon-FR-09-Mã-giảm--03c99-undary-đối-chiếu-P09-TC-15--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr09-coupon-chromium\\fr09-coupon-FR-09-Mã-giảm--03c99-undary-đối-chiếu-P09-TC-15--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                        "column": 14,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-1f75a3a1e0f9864b3ef0",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC07 [negative] - Từ chối áp dụng khi nhập mã giảm giá không tồn tại (NO_SUCH_P09) (P09-TC-04)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 597,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 370
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 94
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 9
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 0
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 0
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:48.517Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzA3IiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogIm5lZ2F0aXZlIiwKICAiaW5wdXQiOiB7CiAgICAiY291cG9uQ29kZSI6ICJOT19TVUNIX1AwOSIsCiAgICAib3JkZXJUb3RhbCI6IDYwMDAwMCwKICAgICJjb21wbGV0ZUNoZWNrb3V0IjogZmFsc2UKICB9LAogICJvdXRjb21lIjogewogICAgImFwaVN0YXR1cyI6IDQwNCwKICAgICJhcGlCb2R5IjogewogICAgICAiZXJyb3IiOiAiTcOjIGdp4bqjbSBnacOhIGtow7RuZyB04buTbiB04bqhaSBob+G6t2MgxJHDoyBi4buLIHbDtCBoaeG7h3UgaMOzYSIKICAgIH0sCiAgICAiaXNBcHBsaWVkIjogZmFsc2UsCiAgICAic3VjY2Vzc01lc3NhZ2UiOiBudWxsLAogICAgImVycm9yTWVzc2FnZSI6ICJNw6MgZ2nhuqNtIGdpw6Ega2jDtG5nIHThu5NuIHThuqFpIGhv4bq3YyDEkcOjIGLhu4sgdsO0IGhp4buHdSBow7NhIiwKICAgICJkaXNjb3VudEFtb3VudCI6IG51bGwsCiAgICAiY291cG9uRmluYWxBbW91bnQiOiBudWxsLAogICAgImdyYW5kVG90YWwiOiA2MDAwMDAKICB9LAogICJjaGVja291dE91dGNvbWUiOiBudWxsLAogICJwZXJzaXN0ZWRVc2FnZUNvdW50IjogbnVsbAp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-faf6a63f7b56a3d7fba9",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC08 [negative] - Từ chối áp dụng khi mã giảm giá tồn tại nhưng bị vô hiệu hóa (is_active = 0) (P09-TC-05)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 519,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 328
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 86
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 7
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 0
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 2
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:49.215Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzA4IiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogIm5lZ2F0aXZlIiwKICAiaW5wdXQiOiB7CiAgICAiY291cG9uQ29kZSI6ICJJTkFDVElWRTA5IiwKICAgICJvcmRlclRvdGFsIjogNjAwMDAwLAogICAgImNvbXBsZXRlQ2hlY2tvdXQiOiBmYWxzZQogIH0sCiAgIm91dGNvbWUiOiB7CiAgICAiYXBpU3RhdHVzIjogNDA0LAogICAgImFwaUJvZHkiOiB7CiAgICAgICJlcnJvciI6ICJNw6MgZ2nhuqNtIGdpw6Ega2jDtG5nIHThu5NuIHThuqFpIGhv4bq3YyDEkcOjIGLhu4sgdsO0IGhp4buHdSBow7NhIgogICAgfSwKICAgICJpc0FwcGxpZWQiOiBmYWxzZSwKICAgICJzdWNjZXNzTWVzc2FnZSI6IG51bGwsCiAgICAiZXJyb3JNZXNzYWdlIjogIk3DoyBnaeG6o20gZ2nDoSBraMO0bmcgdOG7k24gdOG6oWkgaG/hurdjIMSRw6MgYuG7iyB2w7QgaGnhu4d1IGjDs2EiLAogICAgImRpc2NvdW50QW1vdW50IjogbnVsbCwKICAgICJjb3Vwb25GaW5hbEFtb3VudCI6IG51bGwsCiAgICAiZ3JhbmRUb3RhbCI6IDYwMDAwMAogIH0sCiAgImNoZWNrb3V0T3V0Y29tZSI6IG51bGwsCiAgInBlcnNpc3RlZFVzYWdlQ291bnQiOiAwCn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-eb21e4de15d1fa3c1896",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC09 [negative] - Từ chối áp dụng khi mã giảm giá đã quá hạn sử dụng (EXPIRED) (P09-TC-06)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 522,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 341
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 77
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 7
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 0
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 2
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:49.743Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzA5IiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogIm5lZ2F0aXZlIiwKICAiaW5wdXQiOiB7CiAgICAiY291cG9uQ29kZSI6ICJFWFBJUkVEIiwKICAgICJvcmRlclRvdGFsIjogNjAwMDAwLAogICAgImNvbXBsZXRlQ2hlY2tvdXQiOiBmYWxzZQogIH0sCiAgIm91dGNvbWUiOiB7CiAgICAiYXBpU3RhdHVzIjogNDAwLAogICAgImFwaUJvZHkiOiB7CiAgICAgICJlcnJvciI6ICJNw6MgZ2nhuqNtIGdpw6EgxJHDoyBo4bq/dCBo4bqhbiIKICAgIH0sCiAgICAiaXNBcHBsaWVkIjogZmFsc2UsCiAgICAic3VjY2Vzc01lc3NhZ2UiOiBudWxsLAogICAgImVycm9yTWVzc2FnZSI6ICJNw6MgZ2nhuqNtIGdpw6EgxJHDoyBo4bq/dCBo4bqhbiIsCiAgICAiZGlzY291bnRBbW91bnQiOiBudWxsLAogICAgImNvdXBvbkZpbmFsQW1vdW50IjogbnVsbCwKICAgICJncmFuZFRvdGFsIjogNjAwMDAwCiAgfSwKICAiY2hlY2tvdXRPdXRjb21lIjogbnVsbCwKICAicGVyc2lzdGVkVXNhZ2VDb3VudCI6IDAKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-6aeabe7de10b3d087dd6",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC10 [negative] - Từ chối mã BIGBUY khi tổng đơn hàng thấp hơn ngưỡng tối thiểu (400.000 ₫ < 500.000 ₫) (SRS FR-09 (C3 / P09-EP-07))",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 544,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 362
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 73
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 7
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 1
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 2
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:50.275Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzEwIiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogIm5lZ2F0aXZlIiwKICAiaW5wdXQiOiB7CiAgICAiY291cG9uQ29kZSI6ICJCSUdCVVkiLAogICAgIm9yZGVyVG90YWwiOiA0MDAwMDAsCiAgICAiY29tcGxldGVDaGVja291dCI6IGZhbHNlCiAgfSwKICAib3V0Y29tZSI6IHsKICAgICJhcGlTdGF0dXMiOiA0MDAsCiAgICAiYXBpQm9keSI6IHsKICAgICAgImVycm9yIjogIsSQxqFuIGjDoG5nIGNoxrBhIMSR4bunIGdpw6EgdHLhu4sgdOG7kWkgdGhp4buDdSA1MDAsMDAwIOKCqyDEkeG7gyDDoXAgZOG7pW5nIG3DoyBuw6B5IgogICAgfSwKICAgICJpc0FwcGxpZWQiOiBmYWxzZSwKICAgICJzdWNjZXNzTWVzc2FnZSI6IG51bGwsCiAgICAiZXJyb3JNZXNzYWdlIjogIsSQxqFuIGjDoG5nIGNoxrBhIMSR4bunIGdpw6EgdHLhu4sgdOG7kWkgdGhp4buDdSA1MDAsMDAwIOKCqyDEkeG7gyDDoXAgZOG7pW5nIG3DoyBuw6B5IiwKICAgICJkaXNjb3VudEFtb3VudCI6IG51bGwsCiAgICAiY291cG9uRmluYWxBbW91bnQiOiBudWxsLAogICAgImdyYW5kVG90YWwiOiA0MDAwMDAKICB9LAogICJjaGVja291dE91dGNvbWUiOiBudWxsLAogICJwZXJzaXN0ZWRVc2FnZUNvdW50IjogMAp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-156e0f9f2ca4a7213674",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC11 [edge] - Từ chối mã BIGBUY tại biên chạm trần lượt sử dụng tối đa (uses = L = 1) (P09-TC-18)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 636,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 418
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 96
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 10
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 0
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 2
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:50.832Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzExIiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogImVkZ2UiLAogICJpbnB1dCI6IHsKICAgICJjb3Vwb25Db2RlIjogIkJJR0JVWSIsCiAgICAib3JkZXJUb3RhbCI6IDYwMDAwMCwKICAgICJjb21wbGV0ZUNoZWNrb3V0IjogZmFsc2UKICB9LAogICJvdXRjb21lIjogewogICAgImFwaVN0YXR1cyI6IDQwMCwKICAgICJhcGlCb2R5IjogewogICAgICAiZXJyb3IiOiAiQuG6oW4gxJHDoyBz4butIGThu6VuZyBtw6MgbsOgeSAxIGzhuqduICjEkcOjIMSR4bqhdCBnaeG7m2kgaOG6oW4pIgogICAgfSwKICAgICJpc0FwcGxpZWQiOiBmYWxzZSwKICAgICJzdWNjZXNzTWVzc2FnZSI6IG51bGwsCiAgICAiZXJyb3JNZXNzYWdlIjogIkLhuqFuIMSRw6Mgc+G7rSBk4bulbmcgbcOjIG7DoHkgMSBs4bqnbiAoxJHDoyDEkeG6oXQgZ2nhu5tpIGjhuqFuKSIsCiAgICAiZGlzY291bnRBbW91bnQiOiBudWxsLAogICAgImNvdXBvbkZpbmFsQW1vdW50IjogbnVsbCwKICAgICJncmFuZFRvdGFsIjogNjAwMDAwCiAgfSwKICAiY2hlY2tvdXRPdXRjb21lIjogbnVsbCwKICAicGVyc2lzdGVkVXNhZ2VDb3VudCI6IDEKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-0175fa5d3559ce6bfbc8",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC12 [edge] - Từ chối mã VIP100 tại biên chạm trần lượt sử dụng tối đa (uses = L = 2) (P09-TC-21)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 529,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 305
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 84
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 24
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 1
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 2
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:51.484Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzEyIiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogImVkZ2UiLAogICJpbnB1dCI6IHsKICAgICJjb3Vwb25Db2RlIjogIlZJUDEwMCIsCiAgICAib3JkZXJUb3RhbCI6IDQwMDAwMCwKICAgICJjb21wbGV0ZUNoZWNrb3V0IjogZmFsc2UKICB9LAogICJvdXRjb21lIjogewogICAgImFwaVN0YXR1cyI6IDQwMCwKICAgICJhcGlCb2R5IjogewogICAgICAiZXJyb3IiOiAiQuG6oW4gxJHDoyBz4butIGThu6VuZyBtw6MgbsOgeSAyIGzhuqduICjEkcOjIMSR4bqhdCBnaeG7m2kgaOG6oW4pIgogICAgfSwKICAgICJpc0FwcGxpZWQiOiBmYWxzZSwKICAgICJzdWNjZXNzTWVzc2FnZSI6IG51bGwsCiAgICAiZXJyb3JNZXNzYWdlIjogIkLhuqFuIMSRw6Mgc+G7rSBk4bulbmcgbcOjIG7DoHkgMiBs4bqnbiAoxJHDoyDEkeG6oXQgZ2nhu5tpIGjhuqFuKSIsCiAgICAiZGlzY291bnRBbW91bnQiOiBudWxsLAogICAgImNvdXBvbkZpbmFsQW1vdW50IjogbnVsbCwKICAgICJncmFuZFRvdGFsIjogNDAwMDAwCiAgfSwKICAiY2hlY2tvdXRPdXRjb21lIjogbnVsbCwKICAicGVyc2lzdGVkVXNhZ2VDb3VudCI6IDIKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-162875d367cf97a3dcb1",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            },
+            {
+              "title": "HW04-FR09-TC13 [negative] - Từ chối áp dụng mã giảm giá trên trang Checkout khi người dùng chưa đăng nhập (P09-TC-07 / SRS FR-08 & FR-09 (C4))",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4429,
+                      "error": {
+                        "message": "Error: [HW04-FR09-TC13] Mã giảm giá \"BIGBUY\" không được phép áp dụng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
+                        "stack": "Error: [HW04-FR09-TC13] Mã giảm giá \"BIGBUY\" không được phép áp dụng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:162:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7",
+                        "location": {
+                          "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                          "column": 14,
+                          "line": 162
+                        },
+                        "snippet": " \u001b[90m 160 |\u001b[39m               \u001b[32m`[${tc.tcId}] Mã giảm giá \"${tc.input.couponCode}\" không được phép áp dụng`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 161 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 162 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 163 |\u001b[39m\n \u001b[90m 164 |\u001b[39m           expect\n \u001b[90m 165 |\u001b[39m             \u001b[33m.\u001b[39msoft("
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 162
+                          },
+                          "message": "Error: [HW04-FR09-TC13] Mã giảm giá \"BIGBUY\" không được phép áp dụng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\n  160 |               `[${tc.tcId}] Mã giảm giá \"${tc.input.couponCode}\" không được phép áp dụng`,\n  161 |             )\n> 162 |             .toBe(false);\n      |              ^\n  163 |\n  164 |           expect\n  165 |             .soft(\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:162:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 169
+                          },
+                          "message": "Error: [HW04-FR09-TC13] Tổng thanh toán phải giữ nguyên không giảm (600000)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m600000\u001b[39m\nReceived: \u001b[31m550000\u001b[39m\n\n  167 |               `[${tc.tcId}] Tổng thanh toán phải giữ nguyên không giảm (${tc.expectedUiResult.finalAmount})`,\n  168 |             )\n> 169 |             .toBe(tc.expectedUiResult.finalAmount);\n      |              ^\n  170 |\n  171 |           if (tc.expectedUiResult.expectedErrorSubstring) {\n  172 |             expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:169:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 186
+                          },
+                          "message": "Error: [HW04-FR09-TC13] Thông báo lỗi phải hiển thị trên UI\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600')\nExpected: visible\nTimeout: 2000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - [HW04-FR09-TC13] Thông báo lỗi phải hiển thị trên UI locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600') with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).locator('p.text-red-600')\u001b[22m\n\n\n  184 |               `[${tc.tcId}] Thông báo lỗi phải hiển thị trên UI`,\n  185 |             )\n> 186 |             .toBeVisible({ timeout: 2_000 });\n      |              ^\n  187 |           await expect\n  188 |             .soft(\n  189 |               checkoutPage.couponSuccessText,\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:186:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 14,
+                            "line": 192
+                          },
+                          "message": "Error: [HW04-FR09-TC13] Thông báo thành công không được hiển thị khi áp mã không hợp lệ\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeHidden\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/)\nExpected: hidden\nReceived: visible\nTimeout:  2000ms\n\nCall log:\n\u001b[2m  - [HW04-FR09-TC13] Thông báo thành công không được hiển thị khi áp mã không hợp lệ locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/) with timeout 2000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.bg-gray-50').filter({ hasText: 'Mã Giảm Giá' }).getByText(/^✅/)\u001b[22m\n\u001b[2m    20 × locator resolved to <p>✅ Áp dụng thành công! Giảm 50,000 ₫</p>\u001b[22m\n\u001b[2m       - unexpected value \"visible\"\u001b[22m\n\n\n  190 |               `[${tc.tcId}] Thông báo thành công không được hiển thị khi áp mã không hợp lệ`,\n  191 |             )\n> 192 |             .toBeHidden({ timeout: 2_000 });\n      |              ^\n  193 |         }\n  194 |       });\n  195 |\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:192:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                            "column": 12,
+                            "line": 205
+                          },
+                          "message": "Error: [HW04-FR09-TC13] POST /api/apply-coupon phải trả về HTTP status 401, thực tế nhận: 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  203 |             `[${tc.tcId}] POST /api/apply-coupon phải trả về HTTP status ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`,\n  204 |           )\n> 205 |           .toBe(tc.expectedApiStatus);\n      |            ^\n  206 |\n  207 |         if (tc.expectedUiResult.shouldApply && outcome.apiBody) {\n  208 |           expect\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:205:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:199:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Arrange: Ensure coupons, scoped user & cart subtotal",
+                          "duration": 210
+                        },
+                        {
+                          "title": "Act: Apply discount coupon",
+                          "duration": 100
+                        },
+                        {
+                          "title": "Assert: UI discount calculations & coupon section state",
+                          "duration": 4019,
+                          "error": {
+                            "message": "Error: [HW04-FR09-TC13] Mã giảm giá \"BIGBUY\" không được phép áp dụng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
+                            "stack": "Error: [HW04-FR09-TC13] Mã giảm giá \"BIGBUY\" không được phép áp dụng\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:162:14\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:111:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                              "column": 14,
+                              "line": 162
+                            },
+                            "snippet": " \u001b[90m 160 |\u001b[39m               \u001b[32m`[${tc.tcId}] Mã giảm giá \"${tc.input.couponCode}\" không được phép áp dụng`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 161 |\u001b[39m             )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 162 |\u001b[39m             \u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 163 |\u001b[39m\n \u001b[90m 164 |\u001b[39m           expect\n \u001b[90m 165 |\u001b[39m             \u001b[33m.\u001b[39msoft("
+                          }
+                        },
+                        {
+                          "title": "Assert: API response status & body",
+                          "duration": 1,
+                          "error": {
+                            "message": "Error: [HW04-FR09-TC13] POST /api/apply-coupon phải trả về HTTP status 401, thực tế nhận: 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                            "stack": "Error: [HW04-FR09-TC13] POST /api/apply-coupon phải trả về HTTP status 401, thực tế nhận: 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:205:12\n    at D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts:199:7",
+                            "location": {
+                              "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                              "column": 12,
+                              "line": 205
+                            },
+                            "snippet": " \u001b[90m 203 |\u001b[39m             \u001b[32m`[${tc.tcId}] POST /api/apply-coupon phải trả về HTTP status ${tc.expectedApiStatus}, thực tế nhận: ${outcome.apiStatus}`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 204 |\u001b[39m           )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 205 |\u001b[39m           \u001b[33m.\u001b[39mtoBe(tc\u001b[33m.\u001b[39mexpectedApiStatus)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 206 |\u001b[39m\n \u001b[90m 207 |\u001b[39m         \u001b[36mif\u001b[39m (tc\u001b[33m.\u001b[39mexpectedUiResult\u001b[33m.\u001b[39mshouldApply \u001b[33m&&\u001b[39m outcome\u001b[33m.\u001b[39mapiBody) {\n \u001b[90m 208 |\u001b[39m           expect"
+                          }
+                        },
+                        {
+                          "title": "Act & Assert: Order placement & Database persistence (if completeCheckout)",
+                          "duration": 0
+                        }
+                      ],
+                      "startTime": "2026-11-18T04:37:52.030Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "fr09-execution-evidence.json",
+                          "contentType": "application/json",
+                          "body": "ewogICJ0Y0lkIjogIkhXMDQtRlIwOS1UQzEzIiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImNhdGVnb3J5IjogIm5lZ2F0aXZlIiwKICAiaW5wdXQiOiB7CiAgICAiY291cG9uQ29kZSI6ICJCSUdCVVkiLAogICAgIm9yZGVyVG90YWwiOiA2MDAwMDAsCiAgICAiY29tcGxldGVDaGVja291dCI6IGZhbHNlCiAgfSwKICAib3V0Y29tZSI6IHsKICAgICJhcGlTdGF0dXMiOiAyMDAsCiAgICAiYXBpQm9keSI6IHsKICAgICAgInN1Y2Nlc3MiOiB0cnVlLAogICAgICAiY291cG9uX2lkIjogMiwKICAgICAgImRpc2NvdW50X2Ftb3VudCI6IDUwMDAwLAogICAgICAiZmluYWxfYW1vdW50IjogNTUwMDAwLAogICAgICAibWVzc2FnZSI6ICLDgXAgZOG7pW5nIHRow6BuaCBjw7RuZyEgR2nhuqNtIDUwLDAwMCDigqsiCiAgICB9LAogICAgImlzQXBwbGllZCI6IHRydWUsCiAgICAic3VjY2Vzc01lc3NhZ2UiOiAi4pyFIMOBcCBk4bulbmcgdGjDoG5oIGPDtG5nISBHaeG6o20gNTAsMDAwIOKCqyIsCiAgICAiZXJyb3JNZXNzYWdlIjogbnVsbCwKICAgICJkaXNjb3VudEFtb3VudCI6IDUwMDAwLAogICAgImNvdXBvbkZpbmFsQW1vdW50IjogNTUwMDAwLAogICAgImdyYW5kVG90YWwiOiA1NTAwMDAKICB9LAogICJjaGVja291dE91dGNvbWUiOiBudWxsLAogICJwZXJzaXN0ZWRVc2FnZUNvdW50IjogbnVsbAp9"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr09-coupon-chromium\\fr09-coupon-FR-09-Mã-giảm--3f63f-9-TC-07-SRS-FR-08-FR-09-C4--chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\evidence\\runs\\20261118-113423-939\\fr09-coupon-chromium\\fr09-coupon-FR-09-Mã-giảm--3f63f-9-TC-07-SRS-FR-08-FR-09-C4--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\HCM Ú\\Năm 4\\Testing\\23120393_HW04_AI_Automation\\HW04\\tests\\fr09-coupon.spec.ts",
+                        "column": 14,
+                        "line": 162
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "a554c4a113fbe72ba729-5fe233127d6b3413799f",
+              "file": "fr09-coupon.spec.ts",
+              "line": 59,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-18T04:37:34.883Z",
+    "duration": 21695.575999999997,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

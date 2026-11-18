@@ -1,0 +1,1140 @@
+{
+  "status": "complete",
+  "automatedCases": 42,
+  "browserRuns": 9,
+  "scheduled": 126,
+  "executions": 126,
+  "passed": 74,
+  "failed": 52,
+  "skipped": 0,
+  "durationMs": 418037.413,
+  "verifiedHtml": 9,
+  "totalHtml": 9,
+  "browsers": [
+    {
+      "browser": "chromium",
+      "scheduled": 42,
+      "executions": 42,
+      "passed": 26,
+      "failed": 16,
+      "skipped": 0,
+      "durationMs": 81385.19200000001
+    },
+    {
+      "browser": "firefox",
+      "scheduled": 42,
+      "executions": 42,
+      "passed": 26,
+      "failed": 16,
+      "skipped": 0,
+      "durationMs": 210820.077
+    },
+    {
+      "browser": "webkit",
+      "scheduled": 42,
+      "executions": 42,
+      "passed": 22,
+      "failed": 20,
+      "skipped": 0,
+      "durationMs": 125832.144
+    }
+  ],
+  "runs": [
+    {
+      "feature": "fr04-profile",
+      "browser": "chromium",
+      "scheduled": 15,
+      "executions": 15,
+      "passed": 9,
+      "failed": 6,
+      "skipped": 0,
+      "startTime": "2026-11-18T04:34:25.018Z",
+      "durationMs": 44189.08,
+      "exitCode": 1,
+      "complete": true,
+      "index": "reports/fr04-profile-chromium/index.html",
+      "timestamp": "2026-11-18T11:34:23+07:00",
+      "verified": true,
+      "log": "evidence/runs/20261118-113423-939/fr04-profile-chromium.log",
+      "json": "evidence/runs/20261118-113423-939/fr04-profile-chromium.json",
+      "tests": [
+        {
+          "id": "HW04-FR04-TC01",
+          "status": "failed",
+          "durationMs": 4714,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-chromium/fr04-profile-FR-04-Quản-lý-dba4c-ố-bắt-đầu-bằng-0-P04-TC-01--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC02",
+          "status": "failed",
+          "durationMs": 3683,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-chromium/fr04-profile-FR-04-Quản-lý-c84f9-ố-bắt-đầu-bằng-0-P04-TC-02--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC03",
+          "status": "failed",
+          "durationMs": 6704,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-chromium/fr04-profile-FR-04-Quản-lý-e10dd-09-P04-TC-10-UI-Adaptation--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC04",
+          "status": "passed",
+          "durationMs": 514,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC05",
+          "status": "passed",
+          "durationMs": 270,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC06",
+          "status": "passed",
+          "durationMs": 555,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC07",
+          "status": "passed",
+          "durationMs": 575,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC08",
+          "status": "passed",
+          "durationMs": 563,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC09",
+          "status": "passed",
+          "durationMs": 536,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC10",
+          "status": "failed",
+          "durationMs": 6636,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-chromium/fr04-profile-FR-04-Quản-lý-86702-bằng-0-P04-TC-07-P04-TC-11--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC11",
+          "status": "failed",
+          "durationMs": 6703,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-chromium/fr04-profile-FR-04-Quản-lý-a764e-S-FR-04-R-03-R-04-Boundary--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC12",
+          "status": "passed",
+          "durationMs": 628,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC13",
+          "status": "passed",
+          "durationMs": 568,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC14",
+          "status": "passed",
+          "durationMs": 559,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC15",
+          "status": "failed",
+          "durationMs": 6625,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-chromium/fr04-profile-FR-04-Quản-lý-64064-espace-Name-SRS-FR-04-R-02--chromium/test-failed-1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "feature": "fr04-profile",
+      "browser": "firefox",
+      "scheduled": 15,
+      "executions": 15,
+      "passed": 9,
+      "failed": 6,
+      "skipped": 0,
+      "startTime": "2026-11-18T04:35:09.780Z",
+      "durationMs": 88541.788,
+      "exitCode": 1,
+      "complete": true,
+      "index": "reports/fr04-profile-firefox/index.html",
+      "timestamp": "2026-11-18T11:35:09+07:00",
+      "verified": true,
+      "log": "evidence/runs/20261118-113423-939/fr04-profile-firefox.log",
+      "json": "evidence/runs/20261118-113423-939/fr04-profile-firefox.json",
+      "tests": [
+        {
+          "id": "HW04-FR04-TC01",
+          "status": "failed",
+          "durationMs": 6764,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-firefox/fr04-profile-FR-04-Quản-lý-dba4c-ố-bắt-đầu-bằng-0-P04-TC-01--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC02",
+          "status": "failed",
+          "durationMs": 6875,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-firefox/fr04-profile-FR-04-Quản-lý-c84f9-ố-bắt-đầu-bằng-0-P04-TC-02--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC03",
+          "status": "failed",
+          "durationMs": 9895,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-firefox/fr04-profile-FR-04-Quản-lý-e10dd-09-P04-TC-10-UI-Adaptation--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC04",
+          "status": "passed",
+          "durationMs": 3614,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC05",
+          "status": "passed",
+          "durationMs": 2724,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC06",
+          "status": "passed",
+          "durationMs": 3133,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC07",
+          "status": "passed",
+          "durationMs": 3141,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC08",
+          "status": "passed",
+          "durationMs": 3344,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC09",
+          "status": "passed",
+          "durationMs": 3483,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC10",
+          "status": "failed",
+          "durationMs": 9217,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-firefox/fr04-profile-FR-04-Quản-lý-86702-bằng-0-P04-TC-07-P04-TC-11--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC11",
+          "status": "failed",
+          "durationMs": 9833,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-firefox/fr04-profile-FR-04-Quản-lý-a764e-S-FR-04-R-03-R-04-Boundary--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC12",
+          "status": "passed",
+          "durationMs": 3784,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC13",
+          "status": "passed",
+          "durationMs": 3108,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC14",
+          "status": "passed",
+          "durationMs": 3177,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC15",
+          "status": "failed",
+          "durationMs": 9134,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-firefox/fr04-profile-FR-04-Quản-lý-64064-espace-Name-SRS-FR-04-R-02--firefox/test-failed-1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "feature": "fr04-profile",
+      "browser": "webkit",
+      "scheduled": 15,
+      "executions": 15,
+      "passed": 8,
+      "failed": 7,
+      "skipped": 0,
+      "startTime": "2026-11-18T04:36:38.874Z",
+      "durationMs": 55449.273,
+      "exitCode": 1,
+      "complete": true,
+      "index": "reports/fr04-profile-webkit/index.html",
+      "timestamp": "2026-11-18T11:36:38+07:00",
+      "verified": true,
+      "log": "evidence/runs/20261118-113423-939/fr04-profile-webkit.log",
+      "json": "evidence/runs/20261118-113423-939/fr04-profile-webkit.json",
+      "tests": [
+        {
+          "id": "HW04-FR04-TC01",
+          "status": "failed",
+          "durationMs": 4381,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-webkit/fr04-profile-FR-04-Quản-lý-dba4c-ố-bắt-đầu-bằng-0-P04-TC-01--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC02",
+          "status": "failed",
+          "durationMs": 4197,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-webkit/fr04-profile-FR-04-Quản-lý-c84f9-ố-bắt-đầu-bằng-0-P04-TC-02--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC03",
+          "status": "failed",
+          "durationMs": 7362,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-webkit/fr04-profile-FR-04-Quản-lý-e10dd-09-P04-TC-10-UI-Adaptation--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC04",
+          "status": "passed",
+          "durationMs": 921,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC05",
+          "status": "passed",
+          "durationMs": 526,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC06",
+          "status": "passed",
+          "durationMs": 1171,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC07",
+          "status": "passed",
+          "durationMs": 1251,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC08",
+          "status": "passed",
+          "durationMs": 1216,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC09",
+          "status": "passed",
+          "durationMs": 1355,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC10",
+          "status": "failed",
+          "durationMs": 7315,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-webkit/fr04-profile-FR-04-Quản-lý-86702-bằng-0-P04-TC-07-P04-TC-11--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC11",
+          "status": "failed",
+          "durationMs": 4255,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-webkit/fr04-profile-FR-04-Quản-lý-a764e-S-FR-04-R-03-R-04-Boundary--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC12",
+          "status": "passed",
+          "durationMs": 1312,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC13",
+          "status": "passed",
+          "durationMs": 1155,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR04-TC14",
+          "status": "failed",
+          "durationMs": 11159,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-webkit/fr04-profile-FR-04-Quản-lý-ebcde-L5-Required-SRS-FR-04-R-02--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR04-TC15",
+          "status": "failed",
+          "durationMs": 4245,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr04-profile-webkit/fr04-profile-FR-04-Quản-lý-64064-espace-Name-SRS-FR-04-R-02--webkit/test-failed-1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "feature": "fr09-coupon",
+      "browser": "chromium",
+      "scheduled": 13,
+      "executions": 13,
+      "passed": 9,
+      "failed": 4,
+      "skipped": 0,
+      "startTime": "2026-11-18T04:37:34.883Z",
+      "durationMs": 21695.575999999997,
+      "exitCode": 1,
+      "complete": true,
+      "index": "reports/fr09-coupon-chromium/index.html",
+      "timestamp": "2026-11-18T11:37:34+07:00",
+      "verified": true,
+      "log": "evidence/runs/20261118-113423-939/fr09-coupon-chromium.log",
+      "json": "evidence/runs/20261118-113423-939/fr09-coupon-chromium.json",
+      "tests": [
+        {
+          "id": "HW04-FR09-TC01",
+          "status": "passed",
+          "durationMs": 670,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC02",
+          "status": "failed",
+          "durationMs": 505,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-chromium/fr09-coupon-FR-09-Mã-giảm--1b9a5-g-tròn-500-000-₫-P09-TC-02--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC03",
+          "status": "passed",
+          "durationMs": 695,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC04",
+          "status": "passed",
+          "durationMs": 535,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC05",
+          "status": "failed",
+          "durationMs": 4485,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-chromium/fr09-coupon-FR-09-Mã-giảm--87406-undary-đối-chiếu-P09-TC-11--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC06",
+          "status": "failed",
+          "durationMs": 4583,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-chromium/fr09-coupon-FR-09-Mã-giảm--03c99-undary-đối-chiếu-P09-TC-15--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC07",
+          "status": "passed",
+          "durationMs": 597,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC08",
+          "status": "passed",
+          "durationMs": 519,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC09",
+          "status": "passed",
+          "durationMs": 522,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC10",
+          "status": "passed",
+          "durationMs": 544,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC11",
+          "status": "passed",
+          "durationMs": 636,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC12",
+          "status": "passed",
+          "durationMs": 529,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC13",
+          "status": "failed",
+          "durationMs": 4429,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-chromium/fr09-coupon-FR-09-Mã-giảm--3f63f-9-TC-07-SRS-FR-08-FR-09-C4--chromium/test-failed-1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "feature": "fr09-coupon",
+      "browser": "firefox",
+      "scheduled": 13,
+      "executions": 13,
+      "passed": 9,
+      "failed": 4,
+      "skipped": 0,
+      "startTime": "2026-11-18T04:37:57.193Z",
+      "durationMs": 64644.27,
+      "exitCode": 1,
+      "complete": true,
+      "index": "reports/fr09-coupon-firefox/index.html",
+      "timestamp": "2026-11-18T11:37:56+07:00",
+      "verified": true,
+      "log": "evidence/runs/20261118-113423-939/fr09-coupon-firefox.log",
+      "json": "evidence/runs/20261118-113423-939/fr09-coupon-firefox.json",
+      "tests": [
+        {
+          "id": "HW04-FR09-TC01",
+          "status": "passed",
+          "durationMs": 4746,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC02",
+          "status": "failed",
+          "durationMs": 3274,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-firefox/fr09-coupon-FR-09-Mã-giảm--1b9a5-g-tròn-500-000-₫-P09-TC-02--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC03",
+          "status": "passed",
+          "durationMs": 4095,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC04",
+          "status": "passed",
+          "durationMs": 3452,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC05",
+          "status": "failed",
+          "durationMs": 7183,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-firefox/fr09-coupon-FR-09-Mã-giảm--87406-undary-đối-chiếu-P09-TC-11--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC06",
+          "status": "failed",
+          "durationMs": 7743,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-firefox/fr09-coupon-FR-09-Mã-giảm--03c99-undary-đối-chiếu-P09-TC-15--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC07",
+          "status": "passed",
+          "durationMs": 4297,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC08",
+          "status": "passed",
+          "durationMs": 3718,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC09",
+          "status": "passed",
+          "durationMs": 3427,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC10",
+          "status": "passed",
+          "durationMs": 3222,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC11",
+          "status": "passed",
+          "durationMs": 3413,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC12",
+          "status": "passed",
+          "durationMs": 2938,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC13",
+          "status": "failed",
+          "durationMs": 6887,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-firefox/fr09-coupon-FR-09-Mã-giảm--3f63f-9-TC-07-SRS-FR-08-FR-09-C4--firefox/test-failed-1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "feature": "fr09-coupon",
+      "browser": "webkit",
+      "scheduled": 13,
+      "executions": 13,
+      "passed": 7,
+      "failed": 6,
+      "skipped": 0,
+      "startTime": "2026-11-18T04:39:02.370Z",
+      "durationMs": 31973.648999999998,
+      "exitCode": 1,
+      "complete": true,
+      "index": "reports/fr09-coupon-webkit/index.html",
+      "timestamp": "2026-11-18T11:39:01+07:00",
+      "verified": true,
+      "log": "evidence/runs/20261118-113423-939/fr09-coupon-webkit.log",
+      "json": "evidence/runs/20261118-113423-939/fr09-coupon-webkit.json",
+      "tests": [
+        {
+          "id": "HW04-FR09-TC01",
+          "status": "passed",
+          "durationMs": 1136,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC02",
+          "status": "failed",
+          "durationMs": 902,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-webkit/fr09-coupon-FR-09-Mã-giảm--1b9a5-g-tròn-500-000-₫-P09-TC-02--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC03",
+          "status": "passed",
+          "durationMs": 998,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC04",
+          "status": "failed",
+          "durationMs": 4887,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-webkit/fr09-coupon-FR-09-Mã-giảm--e2069-g-uses-L---1-1-2-P09-TC-20--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC05",
+          "status": "failed",
+          "durationMs": 5019,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-webkit/fr09-coupon-FR-09-Mã-giảm--87406-undary-đối-chiếu-P09-TC-11--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC06",
+          "status": "failed",
+          "durationMs": 5045,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-webkit/fr09-coupon-FR-09-Mã-giảm--03c99-undary-đối-chiếu-P09-TC-15--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC07",
+          "status": "passed",
+          "durationMs": 966,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC08",
+          "status": "passed",
+          "durationMs": 934,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC09",
+          "status": "passed",
+          "durationMs": 914,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC10",
+          "status": "failed",
+          "durationMs": 891,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-webkit/fr09-coupon-FR-09-Mã-giảm--94bfa-0-₫-SRS-FR-09-C3-P09-EP-07--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR09-TC11",
+          "status": "passed",
+          "durationMs": 959,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC12",
+          "status": "passed",
+          "durationMs": 1046,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR09-TC13",
+          "status": "failed",
+          "durationMs": 4841,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr09-coupon-webkit/fr09-coupon-FR-09-Mã-giảm--3f63f-9-TC-07-SRS-FR-08-FR-09-C4--webkit/test-failed-1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "feature": "fr15-products",
+      "browser": "chromium",
+      "scheduled": 14,
+      "executions": 14,
+      "passed": 8,
+      "failed": 6,
+      "skipped": 0,
+      "startTime": "2026-11-18T04:39:34.915Z",
+      "durationMs": 15500.536,
+      "exitCode": 1,
+      "complete": true,
+      "index": "reports/fr15-products-chromium/index.html",
+      "timestamp": "2026-11-18T11:39:34+07:00",
+      "verified": true,
+      "log": "evidence/runs/20261118-113423-939/fr15-products-chromium.log",
+      "json": "evidence/runs/20261118-113423-939/fr15-products-chromium.json",
+      "tests": [
+        {
+          "id": "HW04-FR15-TC01",
+          "status": "passed",
+          "durationMs": 820,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC02",
+          "status": "passed",
+          "durationMs": 775,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC03",
+          "status": "passed",
+          "durationMs": 653,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC04",
+          "status": "failed",
+          "durationMs": 771,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-chromium/fr15-products-FR-15-Quản-l-0227d-y-đổi-sản-phẩm-B-P15-TC-05--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC05",
+          "status": "passed",
+          "durationMs": 837,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC06",
+          "status": "passed",
+          "durationMs": 789,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC07",
+          "status": "passed",
+          "durationMs": 778,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC08",
+          "status": "failed",
+          "durationMs": 784,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-chromium/fr15-products-FR-15-Quản-l-87e5e-II-P15-TC-15-UI-Adaptation--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC09",
+          "status": "passed",
+          "durationMs": 930,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC10",
+          "status": "failed",
+          "durationMs": 846,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-chromium/fr15-products-FR-15-Quản-l-e9b6a-rice-0-P15-TC-31-P15-TC-19--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC11",
+          "status": "failed",
+          "durationMs": 889,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-chromium/fr15-products-FR-15-Quản-l-f343f--1-P15-TC-18-UI-Adaptation--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC12",
+          "status": "passed",
+          "durationMs": 798,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC13",
+          "status": "failed",
+          "durationMs": 761,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-chromium/fr15-products-FR-15-Quản-l-d4149-ền-P15-TC-21-UI-Adaptation--chromium/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC14",
+          "status": "failed",
+          "durationMs": 1031,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-chromium/fr15-products-FR-15-Quản-l-d06f1--0-P15-TC-27-UI-Adaptation--chromium/test-failed-1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "feature": "fr15-products",
+      "browser": "firefox",
+      "scheduled": 14,
+      "executions": 14,
+      "passed": 8,
+      "failed": 6,
+      "skipped": 0,
+      "startTime": "2026-11-18T04:39:51.049Z",
+      "durationMs": 57634.019,
+      "exitCode": 1,
+      "complete": true,
+      "index": "reports/fr15-products-firefox/index.html",
+      "timestamp": "2026-11-18T11:39:50+07:00",
+      "verified": true,
+      "log": "evidence/runs/20261118-113423-939/fr15-products-firefox.log",
+      "json": "evidence/runs/20261118-113423-939/fr15-products-firefox.json",
+      "tests": [
+        {
+          "id": "HW04-FR15-TC01",
+          "status": "passed",
+          "durationMs": 4500,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC02",
+          "status": "passed",
+          "durationMs": 3460,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC03",
+          "status": "passed",
+          "durationMs": 3101,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC04",
+          "status": "failed",
+          "durationMs": 3318,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-firefox/fr15-products-FR-15-Quản-l-0227d-y-đổi-sản-phẩm-B-P15-TC-05--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC05",
+          "status": "passed",
+          "durationMs": 3873,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC06",
+          "status": "passed",
+          "durationMs": 3074,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC07",
+          "status": "passed",
+          "durationMs": 3114,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC08",
+          "status": "failed",
+          "durationMs": 3189,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-firefox/fr15-products-FR-15-Quản-l-87e5e-II-P15-TC-15-UI-Adaptation--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC09",
+          "status": "passed",
+          "durationMs": 3953,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC10",
+          "status": "failed",
+          "durationMs": 3085,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-firefox/fr15-products-FR-15-Quản-l-e9b6a-rice-0-P15-TC-31-P15-TC-19--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC11",
+          "status": "failed",
+          "durationMs": 4060,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-firefox/fr15-products-FR-15-Quản-l-f343f--1-P15-TC-18-UI-Adaptation--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC12",
+          "status": "passed",
+          "durationMs": 3853,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC13",
+          "status": "failed",
+          "durationMs": 3095,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-firefox/fr15-products-FR-15-Quản-l-d4149-ền-P15-TC-21-UI-Adaptation--firefox/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC14",
+          "status": "failed",
+          "durationMs": 4187,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-firefox/fr15-products-FR-15-Quản-l-d06f1--0-P15-TC-27-UI-Adaptation--firefox/test-failed-1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "feature": "fr15-products",
+      "browser": "webkit",
+      "scheduled": 14,
+      "executions": 14,
+      "passed": 7,
+      "failed": 7,
+      "skipped": 0,
+      "startTime": "2026-11-18T04:40:49.252Z",
+      "durationMs": 38409.222,
+      "exitCode": 1,
+      "complete": true,
+      "index": "reports/fr15-products-webkit/index.html",
+      "timestamp": "2026-11-18T11:40:48+07:00",
+      "verified": true,
+      "log": "evidence/runs/20261118-113423-939/fr15-products-webkit.log",
+      "json": "evidence/runs/20261118-113423-939/fr15-products-webkit.json",
+      "tests": [
+        {
+          "id": "HW04-FR15-TC01",
+          "status": "passed",
+          "durationMs": 1380,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC02",
+          "status": "passed",
+          "durationMs": 1387,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC03",
+          "status": "passed",
+          "durationMs": 1370,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC04",
+          "status": "failed",
+          "durationMs": 1645,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-webkit/fr15-products-FR-15-Quản-l-0227d-y-đổi-sản-phẩm-B-P15-TC-05--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC05",
+          "status": "failed",
+          "durationMs": 16222,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-webkit/fr15-products-FR-15-Quản-l-6406e-P15-TC-07-sản-phẩm-độc-lập--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC06",
+          "status": "passed",
+          "durationMs": 1379,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC07",
+          "status": "passed",
+          "durationMs": 1359,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC08",
+          "status": "failed",
+          "durationMs": 1327,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-webkit/fr15-products-FR-15-Quản-l-87e5e-II-P15-TC-15-UI-Adaptation--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC09",
+          "status": "passed",
+          "durationMs": 1447,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC10",
+          "status": "failed",
+          "durationMs": 1312,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-webkit/fr15-products-FR-15-Quản-l-e9b6a-rice-0-P15-TC-31-P15-TC-19--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC11",
+          "status": "failed",
+          "durationMs": 1397,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-webkit/fr15-products-FR-15-Quản-l-f343f--1-P15-TC-18-UI-Adaptation--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC12",
+          "status": "passed",
+          "durationMs": 1502,
+          "screenshots": []
+        },
+        {
+          "id": "HW04-FR15-TC13",
+          "status": "failed",
+          "durationMs": 1342,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-webkit/fr15-products-FR-15-Quản-l-d4149-ền-P15-TC-21-UI-Adaptation--webkit/test-failed-1.png"
+          ]
+        },
+        {
+          "id": "HW04-FR15-TC14",
+          "status": "failed",
+          "durationMs": 1662,
+          "screenshots": [
+            "evidence/runs/20261118-113423-939/fr15-products-webkit/fr15-products-FR-15-Quản-l-d06f1--0-P15-TC-27-UI-Adaptation--webkit/test-failed-1.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "audits": [
+    {
+      "index": "reports/fr04-profile-chromium/index.html",
+      "visible": true,
+      "timestamp": "2026-11-18T11:34:23+07:00",
+      "valid": true
+    },
+    {
+      "index": "reports/fr04-profile-firefox/index.html",
+      "visible": true,
+      "timestamp": "2026-11-18T11:35:09+07:00",
+      "valid": true
+    },
+    {
+      "index": "reports/fr04-profile-webkit/index.html",
+      "visible": true,
+      "timestamp": "2026-11-18T11:36:38+07:00",
+      "valid": true
+    },
+    {
+      "index": "reports/fr09-coupon-chromium/index.html",
+      "visible": true,
+      "timestamp": "2026-11-18T11:37:34+07:00",
+      "valid": true
+    },
+    {
+      "index": "reports/fr09-coupon-firefox/index.html",
+      "visible": true,
+      "timestamp": "2026-11-18T11:37:56+07:00",
+      "valid": true
+    },
+    {
+      "index": "reports/fr09-coupon-webkit/index.html",
+      "visible": true,
+      "timestamp": "2026-11-18T11:39:01+07:00",
+      "valid": true
+    },
+    {
+      "index": "reports/fr15-products-chromium/index.html",
+      "visible": true,
+      "timestamp": "2026-11-18T11:39:34+07:00",
+      "valid": true
+    },
+    {
+      "index": "reports/fr15-products-firefox/index.html",
+      "visible": true,
+      "timestamp": "2026-11-18T11:39:50+07:00",
+      "valid": true
+    },
+    {
+      "index": "reports/fr15-products-webkit/index.html",
+      "visible": true,
+      "timestamp": "2026-11-18T11:40:48+07:00",
+      "valid": true
+    }
+  ]
+}

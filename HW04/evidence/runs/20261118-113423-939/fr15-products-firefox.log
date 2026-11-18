@@ -1,0 +1,363 @@
+◇ injected env (7) from .env
+◇ injected env (0) from .env
+
+Running 14 tests using 1 worker
+
+(node:4312) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  ok  1 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC01 [positive] - Thêm sản phẩm mới hợp lệ (nominal) qua Web Admin và kiểm chứng bền vững sau reload (P15-TC-04 / P15-TC-01) (4.5s)
+  ok  2 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC02 [positive] - Thêm sản phẩm mới hợp lệ với danh mục thứ hai có sẵn (Laptop - category_id = 2) (P15-TC-24 (UI Adaptation)) (3.5s)
+  ok  3 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC03 [positive] - Xem danh sách sản phẩm trên Web Admin hiển thị đúng dữ liệu hai sản phẩm mẫu A và B (P15-TC-02 (UI Read)) (3.1s)
+  x   4 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC04 [positive] - Sửa tên sản phẩm A trên Web Admin — đảm bảo cô lập không làm thay đổi sản phẩm B (P15-TC-05) (3.3s)
+(node:7228) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  ok  5 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC05 [positive] - Xóa sản phẩm độc lập A trên Web Admin và kiểm chứng biến mất bền vững sau reload (SRS FR-15 (Delete CRUD) / đối chiếu P15-TC-07 (sản phẩm độc lập)) (3.9s)
+  ok  6 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC06 [edge] - Thêm sản phẩm hợp lệ tại biên dưới độ dài tên — đúng 1 ký tự ASCII (P15-TC-10 (UI Adaptation)) (3.1s)
+  ok  7 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC07 [edge] - Thêm sản phẩm hợp lệ tại biên trên độ dài tên — đúng 255 ký tự ASCII (P15-TC-14 (UI Adaptation)) (3.1s)
+  x   8 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC08 [edge] - Từ chối thêm sản phẩm khi tên vượt biên tối đa — 256 ký tự ASCII (P15-TC-15 (UI Adaptation)) (3.2s)
+(node:11864) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  ok  9 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC09 [edge] - Thêm sản phẩm hợp lệ tại biên giá nguyên dương nhỏ nhất (price = 1) (P15-TC-20 (UI Adaptation)) (4.0s)
+  x  10 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC10 [edge] - Từ chối thêm sản phẩm tại biên giá không dương (price = 0) (P15-TC-31 / P15-TC-19) (3.1s)
+(node:8708) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  x  11 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC11 [negative] - Từ chối thêm sản phẩm khi nhập giá âm (price = -1) (P15-TC-18 (UI Adaptation)) (4.1s)
+(node:38184) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  ok 12 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC12 [negative] - Từ chối thêm sản phẩm khi bỏ trống trường bắt buộc Tên sản phẩm (P15-TC-30 / P15-TC-09) (3.9s)
+  x  13 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC13 [negative] - Từ chối thêm sản phẩm khi bỏ trống trường bắt buộc Giá tiền (P15-TC-21 (UI Adaptation)) (3.1s)
+(node:37844) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  x  14 [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC14 [negative] - Từ chối cập nhật sản phẩm A khi sửa Giá tiền thành 0 (P15-TC-27 (UI Adaptation)) (4.2s)
+
+
+  1) [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC04 [positive] - Sửa tên sản phẩm A trên Web Admin — đảm bảo cô lập không làm thay đổi sản phẩm B (P15-TC-05) › Assert: API response & Immediate UI table state 
+
+    Error: [HW04-FR15-TC04] UI BUG: Sản phẩm B "P15 Product B" bị đổi sai tên trên giao diện trước khi reload (do App.jsx map ghi đè toàn bộ state)
+
+    expect(received).not.toBeNull()
+
+    Received: null
+
+      338 |                   `[${tc.tcId}] UI BUG: Sản phẩm B "${tc.expectedUiResult.untouchedProductBName}" bị đổi sai tên trên giao diện trước khi reload (do App.jsx map ghi đè toàn bộ state)`,
+      339 |                 )
+    > 340 |                 .not.toBeNull();
+          |                      ^
+      341 |             } else if (tc.expectedUiResult.shouldAccept === false) {
+      342 |               // TC14: Cập nhật giá thành 0 bị từ chối
+      343 |               const rowA = await adminProductsPage.readRowByName(tc.precondition.fixtureA!.name);
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:340:22
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-0227d-y-đổi-sản-phẩm-B-P15-TC-05--firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-0227d-y-đổi-sản-phẩm-B-P15-TC-05--firefox\error-context.md
+
+  2) [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC08 [edge] - Từ chối thêm sản phẩm khi tên vượt biên tối đa — 256 ký tự ASCII (P15-TC-15 (UI Adaptation)) 
+
+    Error: [HW04-FR15-TC08] Căn cứ SRS FR-15: Dữ liệu không hợp lệ phải bị từ chối (HTTP 4xx). Thực tế SUT chấp nhận HTTP 200
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      265 |                     `[${tc.tcId}] Căn cứ SRS FR-15: Dữ liệu không hợp lệ phải bị từ chối (HTTP 4xx). Thực tế SUT chấp nhận HTTP ${outcome?.apiStatus}`,
+      266 |                   )
+    > 267 |                   .toBe(true);
+          |                    ^
+      268 |               }
+      269 |             }
+      270 |           }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:267:20
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    Error: [HW04-FR15-TC08] Sản phẩm không hợp lệ "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" không được phép xuất hiện trong bảng
+
+    expect(received).toBeNull()
+
+    Received: {"imageAlt": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", "name": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", "priceText": "100000 ₫"}
+
+      303 |                   `[${tc.tcId}] Sản phẩm không hợp lệ "${tc.input.name}" không được phép xuất hiện trong bảng`,
+      304 |                 )
+    > 305 |                 .toBeNull();
+          |                  ^
+      306 |             }
+      307 |           } else if (tc.input.operation === 'read_list') {
+      308 |             if (tc.expectedUiResult.expectedRows) {
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:305:18
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    Error: [HW04-FR15-TC08] Dữ liệu vi phạm (AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA) KHÔNG ĐƯỢC PHÉP lưu vào CSDL hoặc hiển thị sau khi F5
+
+    expect(received).toBeNull()
+
+    Received: {"imageAlt": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", "name": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", "priceText": "100000 ₫"}
+
+      442 |                   `[${tc.tcId}] Dữ liệu vi phạm (${tc.input.name}) KHÔNG ĐƯỢC PHÉP lưu vào CSDL hoặc hiển thị sau khi F5`,
+      443 |                 )
+    > 444 |                 .toBeNull();
+          |                  ^
+      445 |             }
+      446 |           }
+      447 |         });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:444:18
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:377:9
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-87e5e-II-P15-TC-15-UI-Adaptation--firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-87e5e-II-P15-TC-15-UI-Adaptation--firefox\error-context.md
+
+  3) [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC10 [edge] - Từ chối thêm sản phẩm tại biên giá không dương (price = 0) (P15-TC-31 / P15-TC-19) 
+
+    Error: [HW04-FR15-TC10] Căn cứ SRS FR-15: Dữ liệu không hợp lệ phải bị từ chối (HTTP 4xx). Thực tế SUT chấp nhận HTTP 200
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      265 |                     `[${tc.tcId}] Căn cứ SRS FR-15: Dữ liệu không hợp lệ phải bị từ chối (HTTP 4xx). Thực tế SUT chấp nhận HTTP ${outcome?.apiStatus}`,
+      266 |                   )
+    > 267 |                   .toBe(true);
+          |                    ^
+      268 |               }
+      269 |             }
+      270 |           }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:267:20
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    Error: [HW04-FR15-TC10] Sản phẩm không hợp lệ "P15 Invalid Zero Price" không được phép xuất hiện trong bảng
+
+    expect(received).toBeNull()
+
+    Received: {"imageAlt": "P15 Invalid Zero Price", "name": "P15 Invalid Zero Price", "priceText": "0 ₫"}
+
+      303 |                   `[${tc.tcId}] Sản phẩm không hợp lệ "${tc.input.name}" không được phép xuất hiện trong bảng`,
+      304 |                 )
+    > 305 |                 .toBeNull();
+          |                  ^
+      306 |             }
+      307 |           } else if (tc.input.operation === 'read_list') {
+      308 |             if (tc.expectedUiResult.expectedRows) {
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:305:18
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    Error: [HW04-FR15-TC10] Dữ liệu vi phạm (P15 Invalid Zero Price) KHÔNG ĐƯỢC PHÉP lưu vào CSDL hoặc hiển thị sau khi F5
+
+    expect(received).toBeNull()
+
+    Received: {"imageAlt": "P15 Invalid Zero Price", "name": "P15 Invalid Zero Price", "priceText": "0 ₫"}
+
+      442 |                   `[${tc.tcId}] Dữ liệu vi phạm (${tc.input.name}) KHÔNG ĐƯỢC PHÉP lưu vào CSDL hoặc hiển thị sau khi F5`,
+      443 |                 )
+    > 444 |                 .toBeNull();
+          |                  ^
+      445 |             }
+      446 |           }
+      447 |         });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:444:18
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:377:9
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-e9b6a-rice-0-P15-TC-31-P15-TC-19--firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-e9b6a-rice-0-P15-TC-31-P15-TC-19--firefox\error-context.md
+
+  4) [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC11 [negative] - Từ chối thêm sản phẩm khi nhập giá âm (price = -1) (P15-TC-18 (UI Adaptation)) 
+
+    Error: [HW04-FR15-TC11] Căn cứ SRS FR-15: Dữ liệu không hợp lệ phải bị từ chối (HTTP 4xx). Thực tế SUT chấp nhận HTTP 200
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      265 |                     `[${tc.tcId}] Căn cứ SRS FR-15: Dữ liệu không hợp lệ phải bị từ chối (HTTP 4xx). Thực tế SUT chấp nhận HTTP ${outcome?.apiStatus}`,
+      266 |                   )
+    > 267 |                   .toBe(true);
+          |                    ^
+      268 |               }
+      269 |             }
+      270 |           }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:267:20
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    Error: [HW04-FR15-TC11] Sản phẩm không hợp lệ "P15 Invalid Negative Price" không được phép xuất hiện trong bảng
+
+    expect(received).toBeNull()
+
+    Received: {"imageAlt": "P15 Invalid Negative Price", "name": "P15 Invalid Negative Price", "priceText": "-1 ₫"}
+
+      303 |                   `[${tc.tcId}] Sản phẩm không hợp lệ "${tc.input.name}" không được phép xuất hiện trong bảng`,
+      304 |                 )
+    > 305 |                 .toBeNull();
+          |                  ^
+      306 |             }
+      307 |           } else if (tc.input.operation === 'read_list') {
+      308 |             if (tc.expectedUiResult.expectedRows) {
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:305:18
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    Error: [HW04-FR15-TC11] Dữ liệu vi phạm (P15 Invalid Negative Price) KHÔNG ĐƯỢC PHÉP lưu vào CSDL hoặc hiển thị sau khi F5
+
+    expect(received).toBeNull()
+
+    Received: {"imageAlt": "P15 Invalid Negative Price", "name": "P15 Invalid Negative Price", "priceText": "-1 ₫"}
+
+      442 |                   `[${tc.tcId}] Dữ liệu vi phạm (${tc.input.name}) KHÔNG ĐƯỢC PHÉP lưu vào CSDL hoặc hiển thị sau khi F5`,
+      443 |                 )
+    > 444 |                 .toBeNull();
+          |                  ^
+      445 |             }
+      446 |           }
+      447 |         });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:444:18
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:377:9
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-f343f--1-P15-TC-18-UI-Adaptation--firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-f343f--1-P15-TC-18-UI-Adaptation--firefox\error-context.md
+
+  5) [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC13 [negative] - Từ chối thêm sản phẩm khi bỏ trống trường bắt buộc Giá tiền (P15-TC-21 (UI Adaptation)) 
+
+    Error: [HW04-FR15-TC13] Căn cứ SRS FR-15: Dữ liệu không hợp lệ phải bị từ chối (HTTP 4xx). Thực tế SUT chấp nhận HTTP 200
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      265 |                     `[${tc.tcId}] Căn cứ SRS FR-15: Dữ liệu không hợp lệ phải bị từ chối (HTTP 4xx). Thực tế SUT chấp nhận HTTP ${outcome?.apiStatus}`,
+      266 |                   )
+    > 267 |                   .toBe(true);
+          |                    ^
+      268 |               }
+      269 |             }
+      270 |           }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:267:20
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    Error: [HW04-FR15-TC13] Sản phẩm không hợp lệ "P15 Missing Price Product" không được phép xuất hiện trong bảng
+
+    expect(received).toBeNull()
+
+    Received: {"imageAlt": "P15 Missing Price Product", "name": "P15 Missing Price Product", "priceText": "₫"}
+
+      303 |                   `[${tc.tcId}] Sản phẩm không hợp lệ "${tc.input.name}" không được phép xuất hiện trong bảng`,
+      304 |                 )
+    > 305 |                 .toBeNull();
+          |                  ^
+      306 |             }
+      307 |           } else if (tc.input.operation === 'read_list') {
+      308 |             if (tc.expectedUiResult.expectedRows) {
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:305:18
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    Error: [HW04-FR15-TC13] Dữ liệu vi phạm (P15 Missing Price Product) KHÔNG ĐƯỢC PHÉP lưu vào CSDL hoặc hiển thị sau khi F5
+
+    expect(received).toBeNull()
+
+    Received: {"imageAlt": "P15 Missing Price Product", "name": "P15 Missing Price Product", "priceText": "₫"}
+
+      442 |                   `[${tc.tcId}] Dữ liệu vi phạm (${tc.input.name}) KHÔNG ĐƯỢC PHÉP lưu vào CSDL hoặc hiển thị sau khi F5`,
+      443 |                 )
+    > 444 |                 .toBeNull();
+          |                  ^
+      445 |             }
+      446 |           }
+      447 |         });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:444:18
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:377:9
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-d4149-ền-P15-TC-21-UI-Adaptation--firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-d4149-ền-P15-TC-21-UI-Adaptation--firefox\error-context.md
+
+  6) [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC14 [negative] - Từ chối cập nhật sản phẩm A khi sửa Giá tiền thành 0 (P15-TC-27 (UI Adaptation)) 
+
+    Error: [HW04-FR15-TC14] Căn cứ SRS FR-15: Dữ liệu không hợp lệ phải bị từ chối (HTTP 4xx). Thực tế SUT chấp nhận HTTP 200
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      265 |                     `[${tc.tcId}] Căn cứ SRS FR-15: Dữ liệu không hợp lệ phải bị từ chối (HTTP 4xx). Thực tế SUT chấp nhận HTTP ${outcome?.apiStatus}`,
+      266 |                   )
+    > 267 |                   .toBe(true);
+          |                    ^
+      268 |               }
+      269 |             }
+      270 |           }
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:267:20
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    Error: [HW04-FR15-TC14] Giá sản phẩm A phải giữ nguyên 100000 ₫, không được nhận giá 0 ₫
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "100000 ₫"
+    Received: "30000000 ₫"
+
+      347 |                   `[${tc.tcId}] Giá sản phẩm A phải giữ nguyên 100000 ₫, không được nhận giá 0 ₫`,
+      348 |                 )
+    > 349 |                 .toBe(tc.expectedUiResult.expectedDisplayedPrice);
+          |                  ^
+      350 |             }
+      351 |           } else if (tc.input.operation === 'delete') {
+      352 |             const deletedRow = await adminProductsPage.readRowByName(
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:349:18
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:225:9
+
+    Error: [HW04-FR15-TC14] Dữ liệu vi phạm (P15 Product A) KHÔNG ĐƯỢC PHÉP lưu vào CSDL hoặc hiển thị sau khi F5
+
+    expect(received).toBeNull()
+
+    Received: {"imageAlt": "P15 Product A", "name": "P15 Product A", "priceText": "0 ₫"}
+
+      442 |                   `[${tc.tcId}] Dữ liệu vi phạm (${tc.input.name}) KHÔNG ĐƯỢC PHÉP lưu vào CSDL hoặc hiển thị sau khi F5`,
+      443 |                 )
+    > 444 |                 .toBeNull();
+          |                  ^
+      445 |             }
+      446 |           }
+      447 |         });
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:444:18
+        at D:\HCM Ú\Năm 4\Testing\23120393_HW04_AI_Automation\HW04\tests\fr15-products.spec.ts:377:9
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-d06f1--0-P15-TC-27-UI-Adaptation--firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\runs\20261118-113423-939\fr15-products-firefox\fr15-products-FR-15-Quản-l-d06f1--0-P15-TC-27-UI-Adaptation--firefox\error-context.md
+
+  6 failed
+    [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC04 [positive] - Sửa tên sản phẩm A trên Web Admin — đảm bảo cô lập không làm thay đổi sản phẩm B (P15-TC-05) 
+    [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC08 [edge] - Từ chối thêm sản phẩm khi tên vượt biên tối đa — 256 ký tự ASCII (P15-TC-15 (UI Adaptation)) 
+    [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC10 [edge] - Từ chối thêm sản phẩm tại biên giá không dương (price = 0) (P15-TC-31 / P15-TC-19) 
+    [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC11 [negative] - Từ chối thêm sản phẩm khi nhập giá âm (price = -1) (P15-TC-18 (UI Adaptation)) 
+    [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC13 [negative] - Từ chối thêm sản phẩm khi bỏ trống trường bắt buộc Giá tiền (P15-TC-21 (UI Adaptation)) 
+    [firefox] › tests\fr15-products.spec.ts:79:5 › FR-15: Quản lý sản phẩm CRUD - Web Admin (Refined Data-Driven) › HW04-FR15-TC14 [negative] - Từ chối cập nhật sản phẩm A khi sửa Giá tiền thành 0 (P15-TC-27 (UI Adaptation)) 
+  8 passed (57.6s)
