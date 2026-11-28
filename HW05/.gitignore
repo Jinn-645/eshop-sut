@@ -1,0 +1,2 @@
+# Ignore temporary JMeter logs if needed
+jmeter.log
