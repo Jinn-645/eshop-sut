@@ -1,0 +1,11 @@
+email,correct_password,wrong_password,name
+lock_001@eshop.com,LockPass1234!,WrongPass999!,Lockout User 001
+lock_002@eshop.com,LockPass1234!,WrongPass999!,Lockout User 002
+lock_003@eshop.com,LockPass1234!,WrongPass999!,Lockout User 003
+lock_004@eshop.com,LockPass1234!,WrongPass999!,Lockout User 004
+lock_005@eshop.com,LockPass1234!,WrongPass999!,Lockout User 005
+lock_006@eshop.com,LockPass1234!,WrongPass999!,Lockout User 006
+lock_007@eshop.com,LockPass1234!,WrongPass999!,Lockout User 007
+lock_008@eshop.com,LockPass1234!,WrongPass999!,Lockout User 008
+lock_009@eshop.com,LockPass1234!,WrongPass999!,Lockout User 009
+lock_010@eshop.com,LockPass1234!,WrongPass999!,Lockout User 010

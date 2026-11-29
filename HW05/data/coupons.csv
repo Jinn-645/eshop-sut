@@ -1,0 +1,12 @@
+code,total_amount,expected_status,expected_discount,expected_final,expected_error_contains,case_type
+FIX_001,400000,200,50000,350000,,valid_fixed
+FIX_002,400000,200,50000,350000,,valid_fixed
+FIX_003,400000,200,50000,350000,,valid_fixed
+BIGBUY,600000,200,50000,550000,,valid_fixed
+SAVE10,400000,200,40000,360000,,valid_percent
+PCT_001,500000,200,50000,450000,,valid_percent
+SAVE10,300000,200,30000,270000,,min_amount_boundary
+EXHAUST_01,400000,400,,,đã đạt giới hạn,exhausted
+EXPIRED,400000,400,,,hết hạn,expired
+EXP_001,400000,400,,,hết hạn,expired
+FIX_001,150000,400,,,giá trị tối thiểu,below_min_amount
