@@ -261,3 +261,100 @@ Bài Soak xác nhận hệ thống duy trì khoảng **665 req/s ở 500 VU tron
 
 Trong các lần chạy chính thức, không ghi nhận lỗi lockout. Quy trình khởi động lại backend và seed lại trước mỗi bài đưa dữ liệu, gồm trạng thái khóa tài khoản, về trạng thái ban đầu. Các lỗi HTTP 401 trong smoke được trình bày riêng ở mục 9 và không gộp vào số liệu chạy tải chính thức.
 
+---
+## 13. Task 2 — Phân tích dữ liệu chính thức, Mục tiêu đề xuất & Kiểm chứng AI (Human Review)
+
+### 13.1. Phân tích số liệu đã rà soát theo nhóm Endpoint & Tách lỗi (4 file JTL chính thức)
+
+Dữ liệu lấy trực tiếp từ 4 file `.jtl` chính thức (`load_20261201_152516.jtl`, `stress_20261130_235723.jtl`, `spike_20261201_145435.jtl`, `soak_20261201_154330.jtl`), không gộp các lần smoke hay lần chạy lại.
+
+#### A. So sánh theo 3 nhóm Endpoint (`Auth-heavy`: `01–02`, `Read-heavy`: `03–05`, `Transactional`: `06–07`)
+
+| Nhóm Endpoint | Bài chạy | Samples | Throughput (`req/s`) | Avg (`ms`) | p95 (`ms`) | p99 (`ms`) | Max (`ms`) | Fail (`%`) |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| **Auth-heavy** (`01`, `02`) | Load (`357.8s`) | `3,169` | `8.86` | `1.12` | `2` | `3` | `31` | `0` (`0.00%`) |
+| | Spike (`208.6s`) | `14,573` | `69.87` | `0.99` | `2` | `3` | `29` | `0` (`0.00%`) |
+| | Soak (`958.7s`) | `177,099` | `184.73` | `1.03` | `2` | `3` | `159` | `0` (`0.00%`) |
+| | Stress (`448.8s`) | `83,811` | `186.75` | `1.46` | `3` | `6` | `116` | `0` (`0.00%`) |
+| **Read-heavy** (`03`, `04`, `05`) | Load | `4,716` | `13.18` | `1.22` | `2` | `3` | `18` | `0` (`0.00%`) |
+| | Spike | `21,532` | `103.23` | `1.08` | `2` | `3` | `13` | `0` (`0.00%`) |
+| | Soak | `265,112` | `276.53` | `1.14` | `2` | `3` | `149` | `0` (`0.00%`) |
+| | Stress | `124,629` | `277.70` | `1.51` | `3` | `6` | `100` | `0` (`0.00%`) |
+| **Transactional** (`06`, `07`) | Load | `3,107` | `8.68` | `1.20` | `2` | `5` | `7` | `423` (`13.61%`) |
+| | Spike | `14,131` | `67.75` | `1.05` | `2` | `4` | `12` | `1,921` (`13.59%`) |
+| | Soak | `176,384` | `183.98` | `1.07` | `2` | `4` | `190` | `24,043` (`13.63%`) |
+| | Stress | `82,370` | `183.54` | `1.57` | `4` | `7` | `143` | `11,216` (`13.62%`) |
+
+- **Phương pháp tính tổng hợp để kiểm tra lại:**
+  - **Percentile (nearest-rank):** Sắp xếp toàn bộ giá trị `elapsed` (ms) của tập mẫu tăng dần (mảng 0-based độ dài $n$), lấy phần tử tại chỉ số `Math.ceil(n * q) - 1` (với Stress: $n = 290,810$, $q = 0.99 \Rightarrow$ chỉ số `287,901` cho **`p99 = 6 ms`**).
+  - **Throughput (`req/s`):** Tính bằng `Số sample trong cửa sổ / Độ dài cửa sổ (s)`, trong đó `Độ dài toàn bài = (max(timeStamp + elapsed) - min(timeStamp)) / 1000`, tính từ lúc bắt đầu sample đầu tiên đến lúc hoàn tất sample cuối cùng. Với cửa sổ con, chọn sample theo thời điểm bắt đầu trong khoảng `[a, b)` và chia cho độ dài cửa sổ thực tế; cửa sổ cuối được giới hạn bởi thời điểm kết thúc bài. Throughput theo nhóm endpoint dùng cùng thời lượng toàn bài để có thể so sánh giữa các nhóm.
+  - **Lưu ý mốc thời gian Stress (`stress_20261130_235723.jtl`):** Mốc $t = 0\text{s}$ được lấy từ `timeStamp` của sample đầu tiên (`1796057846763`), không phải thời điểm JMeter khởi tạo engine, nên ranh giới các cửa sổ ramp/hold dưới đây mang tính **xấp xỉ**:
+  - Step 1 (`100 VU`): Ramp `0–30s` (`71.9 req/s`, `p95=4ms`, `p99=6ms`) | Hold `30–90s` (`132.8 req/s`, `p95=2ms`, `p99=2ms`)
+  - Step 2 (`250 VU`): Ramp `90–120s` (`240.5 req/s`, `p95=2ms`, `p99=5ms`) | Hold `120–180s` (`333.1 req/s`, `p95=2ms`, `p99=3ms`)
+  - Step 3 (`500 VU`): Ramp `180–210s` (`511.8 req/s`, `p95=2ms`, `p99=5ms`) | Hold `210–270s` (`664.3 req/s`, `p95=3ms`, `p99=4ms`)
+  - Step 4 (`750 VU`): Ramp `270–300s` (`840.9 req/s`, `p95=3ms`, `p99=5ms`) | Hold `300–360s` (`998.8 req/s`, `p95=3ms`, `p99=5ms`)
+  - Step 5 (`1000 VU`): Ramp `360–390s` (`1,172.9 req/s`, `p95=5ms`, `p99=13ms`, `Max=143ms`) | Hold `390–448.8s` (`1,325.5 req/s`, `p95=4ms`, `p99=8ms`, `Max=47ms`)
+- **Phân tách lỗi dựa trên `failureMessage` tại `07 POST /api/apply-coupon`:**
+  - **Pass `200` hợp lệ:** Load `564`, Spike `2,563`, Stress `14,951`, Soak `32,055`.
+  - **Pass `400` mong đợi (negative cases):** Load `561`, Spike `2,564`, Stress `14,954`, Soak `32,057` (`success = true`).
+  - **Fail do bug coupon đã biết:** Load `423`, Spike `1,921`, Stress `11,216` (`7,477` ca `Case [valid_percent]` và `3,739` ca `Case [min_amount_boundary]` theo giả định nghiệp vụ `>= min_order_amount`), Soak `24,043`.
+  - **Lỗi ngoài dự kiến (tính trên cả `01–06` và `07`):** **`0` (`0.00%`)** ở cả 4 bài.
+
+---
+
+### 13.2. Mục tiêu đề xuất cho `p95` và Tỷ lệ lỗi (môi trường localhost hiện tại)
+
+*(Đây là **mục tiêu đề xuất**, chưa phải SLA chính thức. Nếu chạy qua mạng thật, cần **đo lại thực nghiệm** trên môi trường đó chứ không chỉ cộng RTT).*
+
+- **Cửa sổ đo:** Toàn bài với **Load** (`357.8s`) và **Soak** (`958.7s`); theo từng cửa sổ giữ tải (xấp xỉ `60s/bậc`, riêng cửa sổ cuối `390–448.8s` dài khoảng `58.8s` theo mốc sample đầu tiên) với **Stress**; và theo từng pha với **Spike** (`0–60s` Baseline, `60–120s` gồm `5s` tăng tải `20→300 VU` + `55s` giữ `300 VU`, `120–208.6s` Recovery).
+- **Cách tính tỷ lệ lỗi:** `(Số sample lỗi thuộc nhóm đang xét / Tổng số sample trong cửa sổ đo) × 100%`.
+
+| Chỉ số | Load (`50 VU`) & Soak (`500 VU`) | Stress (`100–1000 VU`) & Spike (`20→300→20 VU`) |
+|---|---|---|
+| **Mục tiêu `p95`** | Cảnh báo `> 10 ms` / Vượt ngưỡng `> 20 ms` | Cảnh báo `> 25 ms` / Vượt ngưỡng `> 50 ms` |
+| **Tỷ lệ lỗi ngoài dự kiến** *(tính trên cả `01–07`, không tính 3 ca bug coupon đã biết)* | **`0%`** | **`< 1%`** |
+| **Lỗi coupon đã biết (`07`)** | Theo dõi tách riêng (`~3.85%` toàn bài) | Theo dõi tách riêng (`~3.85%` toàn bài) |
+
+- **Lý do chọn các ngưỡng đề xuất:** Thực tế đo trên localhost cho thấy Load/Soak đạt `p95 = 2–3 ms`, Stress/Spike đạt `p95 = 2–5 ms` và `0%` lỗi ngoài dự kiến. Các mốc `10/20 ms` (tải ổn định) và `25/50 ms` (tải đỉnh/sốc) cùng `< 1%` lỗi được chọn làm **mức mục tiêu tham khảo ban đầu** (chừa khoảng đệm gấp vài lần mức đo thực tế để phát hiện bất thường rõ rệt), **không phải SLA chính thức và chưa phải ngưỡng đã được kiểm chứng** qua mạng thật hay tải cao hơn.
+
+---
+
+### 13.3. Đánh giá các đề xuất tối ưu đối chiếu với code SUT (chưa sửa code)
+
+| Đề xuất | Đánh giá | Căn cứ từ code | Lợi ích dự kiến | Điều cần kiểm chứng |
+|---|---|---|---|---|
+| **1. Thêm Index** (`users(email)`, `orders(user_id)`, `coupon_usage(coupon_id, user_id)`) | **Khả thi** | `database.js:29-81` mới có `PRIMARY KEY(id)` và `UNIQUE(coupons.code)`; chưa có index cho cột lọc ở `01`, `05`, `07`. | Giảm quét toàn bảng khi dữ liệu lớn dần. | Đo lại `p95`/`p99` của `01`, `05`, `07` khi DB lớn hơn (`> 11k` orders). |
+| **2. Bật `PRAGMA journal_mode = WAL` & `busy_timeout`** | **Chưa có căn cứ cho SUT hiện tại** | `database.js:5-11` mở **1 connection `sqlite3.Database`** duy nhất với mode mặc định. | Với 1 connection hiện tại chưa có căn cứ khẳng định WAL giúp đọc/ghi đồng thời tốt hơn; `busy_timeout` chỉ cho phép chờ khóa, có thể làm tăng latency. | Benchmark thực nghiệm so sánh với kịch bản ghi nặng hơn; hiện tại ghi nhận `0` lỗi `SQLITE_BUSY`. |
+| **3. Bỏ `SELECT *` ở `01`, `02` và giới hạn dữ liệu ở `04`, `05`** | **Khả thi** | `01`/`02` (`server.js:35, 113`) trả 1 user nhưng lộ `password`, `reset_token`; `04` (`L357`) đọc toàn bộ bảng `coupons`; `05` (`L313`) đọc đơn của `req.user.id` (`WHERE user_id = ?`). | Giảm JSON thừa, tăng bảo mật ở `01`/`02`; tránh payload phình to ở `04` (hoặc `05` nếu 1 user có rất nhiều đơn). | Kiểm tra tương thích với `frontend-web` trước khi bỏ field hoặc thêm phân trang. |
+| **4. Áp dụng Connection Pool** | **Chưa có căn cứ cho SUT hiện tại** | `database.js:5` chỉ dùng **1 instance `sqlite3.Database`** trong 1 tiến trình Node.js. | SUT hiện không có pool để điều chỉnh; chưa có bằng chứng việc thêm nhiều connection cải thiện hiệu năng. Điều này không có nghĩa SQLite không thể dùng nhiều connection hoặc pool. | Nếu muốn thử nghiệm nhiều connection đọc cho SQLite, cần benchmark riêng để đo thực tế. |
+| **5. Cache in-memory / Redis cho `03 GET /api/categories`** | **Chưa có căn cứ cho SUT hiện tại** | `03` (`server.js:243-247`) đọc 50 dòng, thực tế `Avg = 0.80–1.24 ms`. | Giảm truy vấn SQLite cho danh mục. | Chi phí đồng bộ cache khi CRUD categories (`L249-278`) trong khi `03` không phải điểm nghẽn. |
+| **6. Sửa bug `07 POST /api/apply-coupon`** (`>=` và công thức `%`) | **Sửa chức năng** | `server.js:379, 400, 420`. | Sửa đúng kết quả tính giảm giá và điều kiện biên (không phải tối ưu hiệu năng). | Chạy lại bộ test `coupons.csv` sau khi sửa để xác nhận 11/11 ca pass. |
+
+---
+
+### 13.4. Bằng chứng Human Review — Các nhận định sai của AI đã được phát hiện & sửa
+
+| # | Nhận định / Thiết kế sai ban đầu của AI | Yêu cầu sửa từ người kiểm tra (Student) | Số liệu / Code thực tế chứng minh |
+|---|---|---|---|
+| **1** | Đọc `pct3ResTime = 4 ms` từ `statistics.json` làm `p99` toàn bài Stress. | Yêu cầu kiểm tra trực tiếp `.jtl` thô và nêu rõ cách tính percentile. | Tính nearest-rank trên `290,810` mẫu trong `stress_20261130_235723.jtl` cho **`p99 = 6 ms`** (chênh với `4.0 ms` của `statistics.json`). |
+| **2** | Gọi `1,274.0 req/s` (`360–448.8s`) là "throughput đỉnh" hoặc mức giữ `1000 VU`. | Yêu cầu tách riêng cửa sổ tăng tải và giữ tải theo mốc thời gian. | Đoạn `360–390s` (ramp `750→1000 VU`) đạt `1,172.9 req/s` (`Max=143ms`); đoạn giữ `1000 VU` (`390–448.8s`) đạt **`1,325.5 req/s`** (`Max=47ms`). |
+| **3** | Ghi nhận sai hệ quả của bug `SAVE10` (`400000`) là `final_amount` âm; và xếp biên `SAVE10 300000` vào nhóm dưới ngưỡng (`400`). | Yêu cầu đối chiếu lại công thức và giữ giả định nghiệp vụ `>= min_order_amount`. | `server.js:400, 420` tính `discount = -3,600,000`, `final_amount = 4,000,000` (tăng 10 lần). Ca `SAVE10 300000` đặt expected `200 / 30000 / 270000` và bắt được `3,739` lỗi biên ở Stress. |
+| **4** | Cho rằng server restart xóa DB làm JWT cũ trả `401` hàng loạt; và kết luận lỗi coupon chỉ dựa vào tỷ lệ lỗi không đổi. | Yêu cầu kiểm tra lại `authenticateToken` và dùng `failureMessage` từ `.jtl`. | `authenticateToken` (`server.js:100-110`) stateless với `SECRET_KEY` hardcode nên không trả `401` cho JWT cũ. Trong JTL, `11,216` lỗi Stress đều có `failureMessage` là `valid_percent` (`7,477`) và `min_amount_boundary` (`3,739`). |
+| **5** | Cho rằng `WAL` chắc chắn giúp đọc/ghi đồng thời tốt hơn, `SQLite` không thể dùng pool, và `02`/`05` cần phân trang toàn bảng. | Yêu cầu đối chiếu đúng kiến trúc 1 connection, phân biệt lỗi ngoài dự kiến cho cả `07`, và không khẳng định khi chưa đo. | `database.js:5` mở 1 connection; `server.js:113` (`db.get` 1 user) và `L313` (`WHERE user_id = ?`). |
+
+#### Dòng JTL thực tế trích nguyên văn từ `results/stress_20261130_235723.jtl` (minh họa kiểm chứng)
+- **Sample đầu tiên (mốc $t = 0\text{s}$):**
+  ```csv
+  1796057846763,29,01 POST /api/login,200,OK,"Step 1 (+100 VU -> 100 total, users 1-100) 1-4",text,true,,645,261,6,6,http://localhost:3000/api/login,28,0,21
+  ```
+- **Lỗi `valid_percent` (`responseCode=200`, `success=false`):**
+  ```csv
+  1796057851820,2,07 POST /api/apply-coupon,200,OK,"Step 1 (+100 VU -> 100 total, users 1-100) 1-5",text,false,"Case [valid_percent] expected discount=40000, final=360000 but got discount=-3600000, final=4000000",396,265,22,22,http://localhost:3000/api/apply-coupon,2,0,0
+  ```
+- **Lỗi `min_amount_boundary` (`responseCode=400`, `success=false`):**
+  ```csv
+  1796057852305,1,07 POST /api/apply-coupon,400,Bad Request,"Step 1 (+100 VU -> 100 total, users 1-100) 1-7",text,false,"Case [min_amount_boundary] expected HTTP 200 but got 400 | body: {""error"":""Đơn hàng chưa đủ giá trị tối thiểu 300,000 ₫ để áp dụng mã này""}",374,265,24,24,http://localhost:3000/api/apply-coupon,1,0,0
+  ```
+
+
+---
