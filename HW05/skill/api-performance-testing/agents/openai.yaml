@@ -1,0 +1,4 @@
+interface:
+  display_name: "API Performance Testing"
+  short_description: "JMeter API tests and evidence-based JTL analysis"
+  default_prompt: "Use $api-performance-testing to design an API workload or analyze existing performance evidence."

@@ -1,0 +1,24 @@
+{
+  "groups": {
+    "Auth-heavy": ["01 POST /api/login", "02 GET /api/users/me"],
+    "Read-heavy": ["03 GET /api/categories", "04 GET /api/coupons", "05 GET /api/orders/my-orders"],
+    "Transactional": ["06 PUT /api/users/me", "07 POST /api/apply-coupon"]
+  },
+  "known_failures": [
+    {
+      "label": "07 POST /api/apply-coupon",
+      "responseCode": "200",
+      "failureMessage": "Case [valid_percent] expected discount=40000, final=360000 but got discount=-3600000, final=4000000"
+    },
+    {
+      "label": "07 POST /api/apply-coupon",
+      "responseCode": "200",
+      "failureMessage": "Case [valid_percent] expected discount=50000, final=450000 but got discount=-4500000, final=5000000"
+    },
+    {
+      "label": "07 POST /api/apply-coupon",
+      "responseCode": "400",
+      "failureMessage": "Case [min_amount_boundary] expected HTTP 200 but got 400 | body: {\"error\":\"Đơn hàng chưa đủ giá trị tối thiểu 300,000 ₫ để áp dụng mã này\"}"
+    }
+  ]
+}
