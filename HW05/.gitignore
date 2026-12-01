@@ -1,2 +1,4 @@
-# Ignore temporary JMeter logs if needed
+# Ignore temporary JMeter logs and external SUT directory
 jmeter.log
+eshop-sut/
+[AI-02] - FIT@HCMUS - AI Audit Report_Vn.docx

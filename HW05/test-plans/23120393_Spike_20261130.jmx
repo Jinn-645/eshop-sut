@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <jmeterTestPlan version="1.2" properties="5.0" jmeter="5.6.3">
   <hashTree>
-    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="EShop Spike Test (20 -> 300 -> 20 VU)" enabled="true">
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="EShop Spike Test (20 -&gt; 300 -&gt; 20 VU)" enabled="true">
       <stringProp name="TestPlan.comments">Spike Test: Baseline 20 VU (0-60s), Spike +280 VU in 5s (60-120s), Recovery 20 VU (120-210s). Disjoint users 1-300.</stringProp>
       <boolProp name="TestPlan.functional_mode">false</boolProp>
       <boolProp name="TestPlan.tearDown_on_shutdown">true</boolProp>
@@ -22,12 +22,12 @@
       </elementProp>
     </TestPlan>
     <hashTree>
-      <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults" enabled="true">
+      <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults">
         <stringProp name="HTTPSampler.domain">${BASE_HOST}</stringProp>
         <stringProp name="HTTPSampler.port">${BASE_PORT}</stringProp>
         <stringProp name="HTTPSampler.protocol">http</stringProp>
         <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
-        <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+        <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
           <collectionProp name="Arguments.arguments"/>
         </elementProp>
         <stringProp name="HTTPSampler.implementation">HttpClient4</stringProp>
@@ -61,12 +61,12 @@
       <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Spike Baseline &amp; Recovery (20 VU, 0-210s, users 1-20)" enabled="true">
         <stringProp name="ThreadGroup.num_threads">${__P(base_threads,20)}</stringProp>
         <stringProp name="ThreadGroup.ramp_time">${__P(base_ramp,10)}</stringProp>
-        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
-        <boolProp name="ThreadGroup.scheduler">true</boolProp>
         <stringProp name="ThreadGroup.duration">${__P(base_duration,210)}</stringProp>
         <stringProp name="ThreadGroup.delay">${__P(base_delay,0)}</stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
         <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
-        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller">
           <stringProp name="LoopController.loops">${__P(loops,-1)}</stringProp>
           <boolProp name="LoopController.continue_forever">false</boolProp>
         </elementProp>
@@ -79,15 +79,15 @@
         <hashTree/>
         <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01 POST /api/login" enabled="true">
           <stringProp name="HTTPSampler.path">/api/login</stringProp>
-          <stringProp name="HTTPSampler.method">POST</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
             <collectionProp name="Arguments.arguments">
               <elementProp name="" elementType="HTTPArgument">
                 <boolProp name="HTTPArgument.always_encode">false</boolProp>
-                <stringProp name="Argument.value">{"email":"${email}","password":"${password}"}</stringProp>
+                <stringProp name="Argument.value">{&quot;email&quot;:&quot;${email}&quot;,&quot;password&quot;:&quot;${password}&quot;}</stringProp>
                 <stringProp name="Argument.metadata">=</stringProp>
               </elementProp>
             </collectionProp>
@@ -96,39 +96,42 @@
         <hashTree>
           <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="Bind Fixed User Per VU (offset=0)" enabled="true">
             <stringProp name="scriptLanguage">groovy</stringProp>
-            <stringProp name="script">if (vars.get("user_initialized") == null) {
-    def lines = props.get("USERS_CSV_LINES")
+            <stringProp name="script">if (vars.get(&quot;user_initialized&quot;) == null) {
+    def lines = props.get(&quot;USERS_CSV_LINES&quot;)
     if (lines == null) {
         synchronized (props) {
-            lines = props.get("USERS_CSV_LINES")
+            lines = props.get(&quot;USERS_CSV_LINES&quot;)
             if (lines == null) {
                 def baseDir = org.apache.jmeter.services.FileServer.getFileServer().getBaseDir()
-                def csvFile = new File(baseDir, "../data/users.csv")
-                lines = csvFile.readLines("UTF-8").drop(1).findAll { it?.trim() }
-                props.put("USERS_CSV_LINES", lines)
+                def csvFile = new File(baseDir, &quot;../data/users.csv&quot;)
+                lines = csvFile.readLines(&quot;UTF-8&quot;).drop(1).findAll { it?.trim() }
+                props.put(&quot;USERS_CSV_LINES&quot;, lines)
             }
         }
     }
     int threadIdx = 0 + ctx.getThreadNum()
     if (threadIdx &gt;= lines.size()) {
-        String msg = "FATAL: Not enough users in ../data/users.csv! VU index " + threadIdx + " requires at least " + (threadIdx + 1) + " users, but found only " + lines.size() + "."
+        String msg = &quot;FATAL: Not enough users in ../data/users.csv! VU index &quot; + threadIdx + &quot; requires at least &quot; + (threadIdx + 1) + &quot; users, but found only &quot; + lines.size() + &quot;.&quot;
         log.error(msg)
         System.err.println(msg)
         ctx.getThread().stop()
         ctx.getEngine().askThreadsToStop()
         throw new IllegalStateException(msg)
     }
-    def row = lines[threadIdx].split(",", -1)
-    vars.put("email", row[0].trim())
-    vars.put("password", row[1].trim())
-    vars.put("name", row[2].trim())
-    vars.put("shipping_address", row[3].trim())
-    vars.put("phone", row[4].trim())
-    vars.put("user_initialized", "true")
+    def row = lines[threadIdx].split(&quot;,&quot;, -1)
+    vars.put(&quot;email&quot;, row[0].trim())
+    vars.put(&quot;password&quot;, row[1].trim())
+    vars.put(&quot;name&quot;, row[2].trim())
+    vars.put(&quot;shipping_address&quot;, row[3].trim())
+    vars.put(&quot;phone&quot;, row[4].trim())
+    vars.put(&quot;user_initialized&quot;, &quot;true&quot;)
 }
-vars.put("token", "TOKEN_NOT_FOUND")
-vars.put("userId", "0")
+vars.put(&quot;token&quot;, &quot;TOKEN_NOT_FOUND&quot;)
+vars.put(&quot;userId&quot;, &quot;0&quot;)
 </stringProp>
+            <stringProp name="parameters"></stringProp>
+            <stringProp name="filename"></stringProp>
+            <stringProp name="cacheKey">false</stringProp>
           </JSR223PreProcessor>
           <hashTree/>
           <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="Extract token" enabled="true">
@@ -152,32 +155,35 @@ vars.put("userId", "0")
             <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
             <boolProp name="Assertion.assume_success">false</boolProp>
             <intProp name="Assertion.test_type">8</intProp>
+            <stringProp name="Assertion.custom_message"></stringProp>
           </ResponseAssertion>
           <hashTree/>
           <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Login Body" enabled="true">
             <collectionProp name="Asserion.test_strings">
-              <stringProp name="1">Login successful</stringProp>
-              <stringProp name="2">"token"</stringProp>
-              <stringProp name="3">"user"</stringProp>
+              <stringProp name="1620822993">Login successful</stringProp>
+              <stringProp name="-757832725">&quot;token&quot;</stringProp>
+              <stringProp name="1084969685">&quot;user&quot;</stringProp>
             </collectionProp>
             <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
             <boolProp name="Assertion.assume_success">false</boolProp>
             <intProp name="Assertion.test_type">2</intProp>
+            <stringProp name="Assertion.custom_message"></stringProp>
           </ResponseAssertion>
           <hashTree/>
         </hashTree>
         <IfController guiclass="IfControllerPanel" testclass="IfController" testname="If Login Succeeded and Token/UserId Valid" enabled="true">
-          <stringProp name="IfController.condition">${__groovy(vars.get("JMeterThread.last_sample_ok") == "true" &amp;&amp; vars.get("token") != null &amp;&amp; vars.get("token") != "TOKEN_NOT_FOUND" &amp;&amp; vars.get("userId") != null &amp;&amp; vars.get("userId") != "0")}</stringProp>
+          <stringProp name="IfController.condition">${__groovy(vars.get(&quot;JMeterThread.last_sample_ok&quot;) == &quot;true&quot; &amp;&amp; vars.get(&quot;token&quot;) != null &amp;&amp; vars.get(&quot;token&quot;) != &quot;TOKEN_NOT_FOUND&quot; &amp;&amp; vars.get(&quot;userId&quot;) != null &amp;&amp; vars.get(&quot;userId&quot;) != &quot;0&quot;)}</stringProp>
           <boolProp name="IfController.evaluateAll">false</boolProp>
           <boolProp name="IfController.useExpression">true</boolProp>
         </IfController>
         <hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="02 GET /api/users/me" enabled="true">
             <stringProp name="HTTPSampler.path">/api/users/me</stringProp>
-            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
-            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
               <collectionProp name="Arguments.arguments"/>
             </elementProp>
           </HTTPSamplerProxy>
@@ -198,24 +204,27 @@ vars.put("userId", "0")
               <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">8</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
             <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Users Me Body" enabled="true">
               <collectionProp name="Asserion.test_strings">
-                <stringProp name="1">${email}</stringProp>
+                <stringProp name="-1194332168">${email}</stringProp>
               </collectionProp>
               <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">2</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="03 GET /api/categories" enabled="true">
             <stringProp name="HTTPSampler.path">/api/categories</stringProp>
-            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
-            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
               <collectionProp name="Arguments.arguments"/>
             </elementProp>
           </HTTPSamplerProxy>
@@ -227,25 +236,28 @@ vars.put("userId", "0")
               <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">8</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
             <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Categories Body" enabled="true">
               <collectionProp name="Asserion.test_strings">
-                <stringProp name="1">Điện thoại</stringProp>
-                <stringProp name="2">"name"</stringProp>
+                <stringProp name="2038794531">Điện thoại</stringProp>
+                <stringProp name="1077976085">&quot;name&quot;</stringProp>
               </collectionProp>
               <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">2</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="04 GET /api/coupons" enabled="true">
             <stringProp name="HTTPSampler.path">/api/coupons</stringProp>
-            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
-            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
               <collectionProp name="Arguments.arguments"/>
             </elementProp>
           </HTTPSamplerProxy>
@@ -266,25 +278,28 @@ vars.put("userId", "0")
               <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">8</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
             <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Coupons Body" enabled="true">
               <collectionProp name="Asserion.test_strings">
-                <stringProp name="1">SAVE10</stringProp>
-                <stringProp name="2">FIX_001</stringProp>
+                <stringProp name="-1856088996">SAVE10</stringProp>
+                <stringProp name="-125176089">FIX_001</stringProp>
               </collectionProp>
               <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">2</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="05 GET /api/orders/my-orders" enabled="true">
             <stringProp name="HTTPSampler.path">/api/orders/my-orders</stringProp>
-            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
-            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
               <collectionProp name="Arguments.arguments"/>
             </elementProp>
           </HTTPSamplerProxy>
@@ -305,30 +320,32 @@ vars.put("userId", "0")
               <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">8</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
             <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert My Orders Body" enabled="true">
               <collectionProp name="Asserion.test_strings">
-                <stringProp name="1">"total_amount"</stringProp>
-                <stringProp name="2">"status"</stringProp>
+                <stringProp name="1431142381">&quot;total_amount&quot;</stringProp>
+                <stringProp name="1523852302">&quot;status&quot;</stringProp>
               </collectionProp>
               <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">2</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="06 PUT /api/users/me" enabled="true">
             <stringProp name="HTTPSampler.path">/api/users/me</stringProp>
-            <stringProp name="HTTPSampler.method">PUT</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">PUT</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
             <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
             <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
               <collectionProp name="Arguments.arguments">
                 <elementProp name="" elementType="HTTPArgument">
                   <boolProp name="HTTPArgument.always_encode">false</boolProp>
-                  <stringProp name="Argument.value">{"name":"${name}","shipping_address":"${shipping_address}","phone":"${phone}"}</stringProp>
+                  <stringProp name="Argument.value">{&quot;name&quot;:&quot;${name}&quot;,&quot;shipping_address&quot;:&quot;${shipping_address}&quot;,&quot;phone&quot;:&quot;${phone}&quot;}</stringProp>
                   <stringProp name="Argument.metadata">=</stringProp>
                 </elementProp>
               </collectionProp>
@@ -351,29 +368,31 @@ vars.put("userId", "0")
               <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">8</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
             <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Update Profile Body" enabled="true">
               <collectionProp name="Asserion.test_strings">
-                <stringProp name="1">Profile updated</stringProp>
+                <stringProp name="-1293810396">Profile updated</stringProp>
               </collectionProp>
               <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">2</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="07 POST /api/apply-coupon" enabled="true">
             <stringProp name="HTTPSampler.path">/api/apply-coupon</stringProp>
-            <stringProp name="HTTPSampler.method">POST</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
             <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
             <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
               <collectionProp name="Arguments.arguments">
                 <elementProp name="" elementType="HTTPArgument">
                   <boolProp name="HTTPArgument.always_encode">false</boolProp>
-                  <stringProp name="Argument.value">{"code":"${code}","total_amount":${total_amount},"user_id":${userId}}</stringProp>
+                  <stringProp name="Argument.value">{&quot;code&quot;:&quot;${code}&quot;,&quot;total_amount&quot;:${total_amount},&quot;user_id&quot;:${userId}}</stringProp>
                   <stringProp name="Argument.metadata">=</stringProp>
                 </elementProp>
               </collectionProp>
@@ -384,50 +403,53 @@ vars.put("userId", "0")
               <stringProp name="scriptLanguage">groovy</stringProp>
               <stringProp name="script">import groovy.json.JsonSlurper
 
-def expStatus = vars.get("expected_status")
+def expStatus = vars.get(&quot;expected_status&quot;)
 def actStatus = prev.getResponseCode()
 def body = prev.getResponseDataAsString()
-def caseType = vars.get("case_type")
+def caseType = vars.get(&quot;case_type&quot;)
 
 if (actStatus != expStatus) {
     AssertionResult.setFailure(true)
-    AssertionResult.setFailureMessage("Case [" + caseType + "] expected HTTP " + expStatus + " but got " + actStatus + " | body: " + body)
+    AssertionResult.setFailureMessage(&quot;Case [&quot; + caseType + &quot;] expected HTTP &quot; + expStatus + &quot; but got &quot; + actStatus + &quot; | body: &quot; + body)
     return
 }
 
 def json = new JsonSlurper().parseText(body)
 
-if (expStatus == "200") {
-    def expDiscount = vars.get("expected_discount") as int
-    def expFinal = vars.get("expected_final") as int
+if (expStatus == &quot;200&quot;) {
+    def expDiscount = vars.get(&quot;expected_discount&quot;) as int
+    def expFinal = vars.get(&quot;expected_final&quot;) as int
     if (json.success != true || json.discount_amount != expDiscount || json.final_amount != expFinal) {
         AssertionResult.setFailure(true)
-        AssertionResult.setFailureMessage("Case [" + caseType + "] expected discount=" + expDiscount + ", final=" + expFinal + " but got discount=" + json.discount_amount + ", final=" + json.final_amount)
+        AssertionResult.setFailureMessage(&quot;Case [&quot; + caseType + &quot;] expected discount=&quot; + expDiscount + &quot;, final=&quot; + expFinal + &quot; but got discount=&quot; + json.discount_amount + &quot;, final=&quot; + json.final_amount)
     }
 } else {
     prev.setSuccessful(true)
-    def expErr = vars.get("expected_error_contains")
-    def actErr = (json.error ?: "").toString()
+    def expErr = vars.get(&quot;expected_error_contains&quot;)
+    def actErr = (json.error ?: &quot;&quot;).toString()
     if (expErr &amp;&amp; !actErr.contains(expErr)) {
         AssertionResult.setFailure(true)
-        AssertionResult.setFailureMessage("Case [" + caseType + "] expected error containing '" + expErr + "' but got '" + actErr + "'")
+        AssertionResult.setFailureMessage(&quot;Case [&quot; + caseType + &quot;] expected error containing &apos;&quot; + expErr + &quot;&apos; but got &apos;&quot; + actErr + &quot;&apos;&quot;)
     }
 }
 </stringProp>
+              <stringProp name="parameters"></stringProp>
+              <stringProp name="filename"></stringProp>
+              <stringProp name="cacheKey">false</stringProp>
             </JSR223Assertion>
             <hashTree/>
           </hashTree>
         </hashTree>
       </hashTree>
-      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Spike Burst (+280 VU -> 300 total, 60-120s, users 21-300)" enabled="true">
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Spike Burst (+280 VU -&gt; 300 total, 60-120s, users 21-300)" enabled="true">
         <stringProp name="ThreadGroup.num_threads">${__P(spike_threads,280)}</stringProp>
         <stringProp name="ThreadGroup.ramp_time">${__P(spike_ramp,5)}</stringProp>
-        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
-        <boolProp name="ThreadGroup.scheduler">true</boolProp>
         <stringProp name="ThreadGroup.duration">${__P(spike_duration,60)}</stringProp>
         <stringProp name="ThreadGroup.delay">${__P(spike_delay,60)}</stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <boolProp name="ThreadGroup.scheduler">true</boolProp>
         <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
-        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller">
           <stringProp name="LoopController.loops">${__P(loops,-1)}</stringProp>
           <boolProp name="LoopController.continue_forever">false</boolProp>
         </elementProp>
@@ -440,15 +462,15 @@ if (expStatus == "200") {
         <hashTree/>
         <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01 POST /api/login" enabled="true">
           <stringProp name="HTTPSampler.path">/api/login</stringProp>
-          <stringProp name="HTTPSampler.method">POST</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
           <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
           <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
             <collectionProp name="Arguments.arguments">
               <elementProp name="" elementType="HTTPArgument">
                 <boolProp name="HTTPArgument.always_encode">false</boolProp>
-                <stringProp name="Argument.value">{"email":"${email}","password":"${password}"}</stringProp>
+                <stringProp name="Argument.value">{&quot;email&quot;:&quot;${email}&quot;,&quot;password&quot;:&quot;${password}&quot;}</stringProp>
                 <stringProp name="Argument.metadata">=</stringProp>
               </elementProp>
             </collectionProp>
@@ -457,39 +479,42 @@ if (expStatus == "200") {
         <hashTree>
           <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="Bind Fixed User Per VU (offset=20)" enabled="true">
             <stringProp name="scriptLanguage">groovy</stringProp>
-            <stringProp name="script">if (vars.get("user_initialized") == null) {
-    def lines = props.get("USERS_CSV_LINES")
+            <stringProp name="script">if (vars.get(&quot;user_initialized&quot;) == null) {
+    def lines = props.get(&quot;USERS_CSV_LINES&quot;)
     if (lines == null) {
         synchronized (props) {
-            lines = props.get("USERS_CSV_LINES")
+            lines = props.get(&quot;USERS_CSV_LINES&quot;)
             if (lines == null) {
                 def baseDir = org.apache.jmeter.services.FileServer.getFileServer().getBaseDir()
-                def csvFile = new File(baseDir, "../data/users.csv")
-                lines = csvFile.readLines("UTF-8").drop(1).findAll { it?.trim() }
-                props.put("USERS_CSV_LINES", lines)
+                def csvFile = new File(baseDir, &quot;../data/users.csv&quot;)
+                lines = csvFile.readLines(&quot;UTF-8&quot;).drop(1).findAll { it?.trim() }
+                props.put(&quot;USERS_CSV_LINES&quot;, lines)
             }
         }
     }
     int threadIdx = 20 + ctx.getThreadNum()
     if (threadIdx &gt;= lines.size()) {
-        String msg = "FATAL: Not enough users in ../data/users.csv! VU index " + threadIdx + " requires at least " + (threadIdx + 1) + " users, but found only " + lines.size() + "."
+        String msg = &quot;FATAL: Not enough users in ../data/users.csv! VU index &quot; + threadIdx + &quot; requires at least &quot; + (threadIdx + 1) + &quot; users, but found only &quot; + lines.size() + &quot;.&quot;
         log.error(msg)
         System.err.println(msg)
         ctx.getThread().stop()
         ctx.getEngine().askThreadsToStop()
         throw new IllegalStateException(msg)
     }
-    def row = lines[threadIdx].split(",", -1)
-    vars.put("email", row[0].trim())
-    vars.put("password", row[1].trim())
-    vars.put("name", row[2].trim())
-    vars.put("shipping_address", row[3].trim())
-    vars.put("phone", row[4].trim())
-    vars.put("user_initialized", "true")
+    def row = lines[threadIdx].split(&quot;,&quot;, -1)
+    vars.put(&quot;email&quot;, row[0].trim())
+    vars.put(&quot;password&quot;, row[1].trim())
+    vars.put(&quot;name&quot;, row[2].trim())
+    vars.put(&quot;shipping_address&quot;, row[3].trim())
+    vars.put(&quot;phone&quot;, row[4].trim())
+    vars.put(&quot;user_initialized&quot;, &quot;true&quot;)
 }
-vars.put("token", "TOKEN_NOT_FOUND")
-vars.put("userId", "0")
+vars.put(&quot;token&quot;, &quot;TOKEN_NOT_FOUND&quot;)
+vars.put(&quot;userId&quot;, &quot;0&quot;)
 </stringProp>
+            <stringProp name="parameters"></stringProp>
+            <stringProp name="filename"></stringProp>
+            <stringProp name="cacheKey">false</stringProp>
           </JSR223PreProcessor>
           <hashTree/>
           <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="Extract token" enabled="true">
@@ -513,32 +538,35 @@ vars.put("userId", "0")
             <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
             <boolProp name="Assertion.assume_success">false</boolProp>
             <intProp name="Assertion.test_type">8</intProp>
+            <stringProp name="Assertion.custom_message"></stringProp>
           </ResponseAssertion>
           <hashTree/>
           <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Login Body" enabled="true">
             <collectionProp name="Asserion.test_strings">
-              <stringProp name="1">Login successful</stringProp>
-              <stringProp name="2">"token"</stringProp>
-              <stringProp name="3">"user"</stringProp>
+              <stringProp name="1620822993">Login successful</stringProp>
+              <stringProp name="-757832725">&quot;token&quot;</stringProp>
+              <stringProp name="1084969685">&quot;user&quot;</stringProp>
             </collectionProp>
             <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
             <boolProp name="Assertion.assume_success">false</boolProp>
             <intProp name="Assertion.test_type">2</intProp>
+            <stringProp name="Assertion.custom_message"></stringProp>
           </ResponseAssertion>
           <hashTree/>
         </hashTree>
         <IfController guiclass="IfControllerPanel" testclass="IfController" testname="If Login Succeeded and Token/UserId Valid" enabled="true">
-          <stringProp name="IfController.condition">${__groovy(vars.get("JMeterThread.last_sample_ok") == "true" &amp;&amp; vars.get("token") != null &amp;&amp; vars.get("token") != "TOKEN_NOT_FOUND" &amp;&amp; vars.get("userId") != null &amp;&amp; vars.get("userId") != "0")}</stringProp>
+          <stringProp name="IfController.condition">${__groovy(vars.get(&quot;JMeterThread.last_sample_ok&quot;) == &quot;true&quot; &amp;&amp; vars.get(&quot;token&quot;) != null &amp;&amp; vars.get(&quot;token&quot;) != &quot;TOKEN_NOT_FOUND&quot; &amp;&amp; vars.get(&quot;userId&quot;) != null &amp;&amp; vars.get(&quot;userId&quot;) != &quot;0&quot;)}</stringProp>
           <boolProp name="IfController.evaluateAll">false</boolProp>
           <boolProp name="IfController.useExpression">true</boolProp>
         </IfController>
         <hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="02 GET /api/users/me" enabled="true">
             <stringProp name="HTTPSampler.path">/api/users/me</stringProp>
-            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
-            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
               <collectionProp name="Arguments.arguments"/>
             </elementProp>
           </HTTPSamplerProxy>
@@ -559,24 +587,27 @@ vars.put("userId", "0")
               <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">8</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
             <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Users Me Body" enabled="true">
               <collectionProp name="Asserion.test_strings">
-                <stringProp name="1">${email}</stringProp>
+                <stringProp name="-1194332168">${email}</stringProp>
               </collectionProp>
               <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">2</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="03 GET /api/categories" enabled="true">
             <stringProp name="HTTPSampler.path">/api/categories</stringProp>
-            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
-            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
               <collectionProp name="Arguments.arguments"/>
             </elementProp>
           </HTTPSamplerProxy>
@@ -588,25 +619,28 @@ vars.put("userId", "0")
               <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">8</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
             <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Categories Body" enabled="true">
               <collectionProp name="Asserion.test_strings">
-                <stringProp name="1">Điện thoại</stringProp>
-                <stringProp name="2">"name"</stringProp>
+                <stringProp name="2038794531">Điện thoại</stringProp>
+                <stringProp name="1077976085">&quot;name&quot;</stringProp>
               </collectionProp>
               <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">2</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="04 GET /api/coupons" enabled="true">
             <stringProp name="HTTPSampler.path">/api/coupons</stringProp>
-            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
-            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
               <collectionProp name="Arguments.arguments"/>
             </elementProp>
           </HTTPSamplerProxy>
@@ -627,25 +661,28 @@ vars.put("userId", "0")
               <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">8</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
             <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Coupons Body" enabled="true">
               <collectionProp name="Asserion.test_strings">
-                <stringProp name="1">SAVE10</stringProp>
-                <stringProp name="2">FIX_001</stringProp>
+                <stringProp name="-1856088996">SAVE10</stringProp>
+                <stringProp name="-125176089">FIX_001</stringProp>
               </collectionProp>
               <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">2</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="05 GET /api/orders/my-orders" enabled="true">
             <stringProp name="HTTPSampler.path">/api/orders/my-orders</stringProp>
-            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
-            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
               <collectionProp name="Arguments.arguments"/>
             </elementProp>
           </HTTPSamplerProxy>
@@ -666,30 +703,32 @@ vars.put("userId", "0")
               <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">8</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
             <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert My Orders Body" enabled="true">
               <collectionProp name="Asserion.test_strings">
-                <stringProp name="1">"total_amount"</stringProp>
-                <stringProp name="2">"status"</stringProp>
+                <stringProp name="1431142381">&quot;total_amount&quot;</stringProp>
+                <stringProp name="1523852302">&quot;status&quot;</stringProp>
               </collectionProp>
               <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">2</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="06 PUT /api/users/me" enabled="true">
             <stringProp name="HTTPSampler.path">/api/users/me</stringProp>
-            <stringProp name="HTTPSampler.method">PUT</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">PUT</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
             <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
             <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
               <collectionProp name="Arguments.arguments">
                 <elementProp name="" elementType="HTTPArgument">
                   <boolProp name="HTTPArgument.always_encode">false</boolProp>
-                  <stringProp name="Argument.value">{"name":"${name}","shipping_address":"${shipping_address}","phone":"${phone}"}</stringProp>
+                  <stringProp name="Argument.value">{&quot;name&quot;:&quot;${name}&quot;,&quot;shipping_address&quot;:&quot;${shipping_address}&quot;,&quot;phone&quot;:&quot;${phone}&quot;}</stringProp>
                   <stringProp name="Argument.metadata">=</stringProp>
                 </elementProp>
               </collectionProp>
@@ -712,29 +751,31 @@ vars.put("userId", "0")
               <stringProp name="Assertion.test_field">Assertion.response_code</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">8</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
             <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Assert Update Profile Body" enabled="true">
               <collectionProp name="Asserion.test_strings">
-                <stringProp name="1">Profile updated</stringProp>
+                <stringProp name="-1293810396">Profile updated</stringProp>
               </collectionProp>
               <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
               <boolProp name="Assertion.assume_success">false</boolProp>
               <intProp name="Assertion.test_type">2</intProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
             </ResponseAssertion>
             <hashTree/>
           </hashTree>
           <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="07 POST /api/apply-coupon" enabled="true">
             <stringProp name="HTTPSampler.path">/api/apply-coupon</stringProp>
-            <stringProp name="HTTPSampler.method">POST</stringProp>
             <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
             <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
             <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
             <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
               <collectionProp name="Arguments.arguments">
                 <elementProp name="" elementType="HTTPArgument">
                   <boolProp name="HTTPArgument.always_encode">false</boolProp>
-                  <stringProp name="Argument.value">{"code":"${code}","total_amount":${total_amount},"user_id":${userId}}</stringProp>
+                  <stringProp name="Argument.value">{&quot;code&quot;:&quot;${code}&quot;,&quot;total_amount&quot;:${total_amount},&quot;user_id&quot;:${userId}}</stringProp>
                   <stringProp name="Argument.metadata">=</stringProp>
                 </elementProp>
               </collectionProp>
@@ -745,42 +786,45 @@ vars.put("userId", "0")
               <stringProp name="scriptLanguage">groovy</stringProp>
               <stringProp name="script">import groovy.json.JsonSlurper
 
-def expStatus = vars.get("expected_status")
+def expStatus = vars.get(&quot;expected_status&quot;)
 def actStatus = prev.getResponseCode()
 def body = prev.getResponseDataAsString()
-def caseType = vars.get("case_type")
+def caseType = vars.get(&quot;case_type&quot;)
 
 if (actStatus != expStatus) {
     AssertionResult.setFailure(true)
-    AssertionResult.setFailureMessage("Case [" + caseType + "] expected HTTP " + expStatus + " but got " + actStatus + " | body: " + body)
+    AssertionResult.setFailureMessage(&quot;Case [&quot; + caseType + &quot;] expected HTTP &quot; + expStatus + &quot; but got &quot; + actStatus + &quot; | body: &quot; + body)
     return
 }
 
 def json = new JsonSlurper().parseText(body)
 
-if (expStatus == "200") {
-    def expDiscount = vars.get("expected_discount") as int
-    def expFinal = vars.get("expected_final") as int
+if (expStatus == &quot;200&quot;) {
+    def expDiscount = vars.get(&quot;expected_discount&quot;) as int
+    def expFinal = vars.get(&quot;expected_final&quot;) as int
     if (json.success != true || json.discount_amount != expDiscount || json.final_amount != expFinal) {
         AssertionResult.setFailure(true)
-        AssertionResult.setFailureMessage("Case [" + caseType + "] expected discount=" + expDiscount + ", final=" + expFinal + " but got discount=" + json.discount_amount + ", final=" + json.final_amount)
+        AssertionResult.setFailureMessage(&quot;Case [&quot; + caseType + &quot;] expected discount=&quot; + expDiscount + &quot;, final=&quot; + expFinal + &quot; but got discount=&quot; + json.discount_amount + &quot;, final=&quot; + json.final_amount)
     }
 } else {
     prev.setSuccessful(true)
-    def expErr = vars.get("expected_error_contains")
-    def actErr = (json.error ?: "").toString()
+    def expErr = vars.get(&quot;expected_error_contains&quot;)
+    def actErr = (json.error ?: &quot;&quot;).toString()
     if (expErr &amp;&amp; !actErr.contains(expErr)) {
         AssertionResult.setFailure(true)
-        AssertionResult.setFailureMessage("Case [" + caseType + "] expected error containing '" + expErr + "' but got '" + actErr + "'")
+        AssertionResult.setFailureMessage(&quot;Case [&quot; + caseType + &quot;] expected error containing &apos;&quot; + expErr + &quot;&apos; but got &apos;&quot; + actErr + &quot;&apos;&quot;)
     }
 }
 </stringProp>
+              <stringProp name="parameters"></stringProp>
+              <stringProp name="filename"></stringProp>
+              <stringProp name="cacheKey">false</stringProp>
             </JSR223Assertion>
             <hashTree/>
           </hashTree>
         </hashTree>
       </hashTree>
-      <ResultCollector guiclass="RespTimeGraphVisualizer" testclass="ResultCollector" testname="Response Time Graph" enabled="true">
+      <ResultCollector guiclass="RespTimeGraphVisualizer" testclass="ResultCollector" testname="Response Time Graph">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
@@ -814,7 +858,7 @@ if (expStatus == "200") {
             <connectTime>true</connectTime>
           </value>
         </objProp>
-        <stringProp name="filename"></stringProp>
+        <stringProp name="filename">D:\HCM Ú\Năm 4\Testing\HW05\results\spike_20261201_145435.jtl</stringProp>
       </ResultCollector>
       <hashTree/>
     </hashTree>
