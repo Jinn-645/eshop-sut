@@ -1,0 +1,29 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796046855454,35,01 POST /api/login,401,Unauthorized,"Spike Burst (+280 VU -> 300 total, 60-120s, users 21-300) 2-1",text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",314,261,1,2,http://localhost:3000/api/login,35,0,28
+1796046855485,4,01 POST /api/login,401,Unauthorized,"Spike Baseline & Recovery (20 VU, 0-210s, users 1-20) 1-1",text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",314,261,1,2,http://localhost:3000/api/login,4,0,1
+1796047154338,31,01 POST /api/login,200,OK,"Spike Baseline & Recovery (20 VU, 0-210s, users 1-20) 1-1",text,true,,671,261,1,2,http://localhost:3000/api/login,30,0,24
+1796047154338,31,01 POST /api/login,200,OK,"Spike Burst (+280 VU -> 300 total, 60-120s, users 21-300) 2-1",text,true,,648,261,1,2,http://localhost:3000/api/login,30,0,24
+1796047154762,1,02 GET /api/users/me,200,OK,"Spike Baseline & Recovery (20 VU, 0-210s, users 1-20) 1-1",text,true,,488,346,1,2,http://localhost:3000/api/users/me,1,0,0
+1796047154811,2,02 GET /api/users/me,200,OK,"Spike Burst (+280 VU -> 300 total, 60-120s, users 21-300) 2-1",text,true,,463,348,1,2,http://localhost:3000/api/users/me,2,0,0
+1796047155245,2,03 GET /api/categories,200,OK,"Spike Burst (+280 VU -> 300 total, 60-120s, users 21-300) 2-1",text,true,,1812,191,1,2,http://localhost:3000/api/categories,2,0,0
+1796047155253,1,03 GET /api/categories,200,OK,"Spike Baseline & Recovery (20 VU, 0-210s, users 1-20) 1-1",text,true,,1812,191,1,2,http://localhost:3000/api/categories,1,0,0
+1796047155703,3,04 GET /api/coupons,200,OK,"Spike Baseline & Recovery (20 VU, 0-210s, users 1-20) 1-1",text,true,,15576,345,1,2,http://localhost:3000/api/coupons,3,0,0
+1796047155732,2,04 GET /api/coupons,200,OK,"Spike Burst (+280 VU -> 300 total, 60-120s, users 21-300) 2-1",text,true,,15576,347,1,2,http://localhost:3000/api/coupons,2,0,0
+1796047156063,3,05 GET /api/orders/my-orders,200,OK,"Spike Burst (+280 VU -> 300 total, 60-120s, users 21-300) 2-1",text,true,,980,356,1,2,http://localhost:3000/api/orders/my-orders,2,0,0
+1796047156083,2,05 GET /api/orders/my-orders,200,OK,"Spike Baseline & Recovery (20 VU, 0-210s, users 1-20) 1-1",text,true,,968,354,1,2,http://localhost:3000/api/orders/my-orders,2,0,0
+1796047156459,14,06 PUT /api/users/me,200,OK,"Spike Burst (+280 VU -> 300 total, 60-120s, users 21-300) 2-1",text,true,,296,456,1,2,http://localhost:3000/api/users/me,14,0,0
+1796047156536,2,06 PUT /api/users/me,200,OK,"Spike Baseline & Recovery (20 VU, 0-210s, users 1-20) 1-1",text,true,,296,454,1,2,http://localhost:3000/api/users/me,2,0,0
+1796047156808,4,07 POST /api/apply-coupon,200,OK,"Spike Burst (+280 VU -> 300 total, 60-120s, users 21-300) 2-1",text,true,,399,267,1,2,http://localhost:3000/api/apply-coupon,4,0,0
+1796047156856,2,07 POST /api/apply-coupon,200,OK,"Spike Baseline & Recovery (20 VU, 0-210s, users 1-20) 1-1",text,true,,399,266,1,2,http://localhost:3000/api/apply-coupon,2,0,0
