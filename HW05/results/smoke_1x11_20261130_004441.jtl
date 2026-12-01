@@ -1,0 +1,78 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795974286889,29,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,29,0,23
+1795974288774,1,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974290390,2,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,1,0,0
+1795974291629,2,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,2,0,0
+1795974293560,7,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,7,0,0
+1795974295472,1,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974297137,2,07 POST /api/apply-coupon,200,OK,Load - Flow 01 to 07 1-1,text,true,,399,266,1,1,http://localhost:3000/api/apply-coupon,2,0,0
+1795974298488,2,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,2,0,0
+1795974300397,1,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974301418,1,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,1,0,0
+1795974303106,3,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,2,0,0
+1795974304976,2,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,2,0,0
+1795974306518,2,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,2,0,0
+1795974308362,2,07 POST /api/apply-coupon,200,OK,Load - Flow 01 to 07 1-1,text,true,,399,266,1,1,http://localhost:3000/api/apply-coupon,2,0,0
+1795974309972,2,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,2,0,0
+1795974311659,1,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974312993,1,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,1,0,0
+1795974314423,3,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,3,0,0
+1795974315988,2,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,2,0,0
+1795974317276,1,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974319070,2,07 POST /api/apply-coupon,200,OK,Load - Flow 01 to 07 1-1,text,true,,399,266,1,1,http://localhost:3000/api/apply-coupon,2,0,0
+1795974320960,1,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,1,0,0
+1795974322946,1,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974324599,2,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,2,0,0
+1795974325841,2,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,1,0,0
+1795974326919,2,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,2,0,0
+1795974328584,1,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974329729,3,07 POST /api/apply-coupon,200,OK,Load - Flow 01 to 07 1-1,text,true,,399,265,1,1,http://localhost:3000/api/apply-coupon,3,0,0
+1795974331631,1,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,1,0,0
+1795974333094,1,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974334117,1,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,1,0,0
+1795974335366,2,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,2,0,0
+1795974337051,2,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,2,0,0
+1795974338155,2,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,2,0,0
+1795974339815,2,07 POST /api/apply-coupon,200,OK,Load - Flow 01 to 07 1-1,text,false,"Case [valid_percent] expected discount=40000, final=360000 but got discount=-3600000, final=4000000",396,265,1,1,http://localhost:3000/api/apply-coupon,2,0,0
+1795974341204,1,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,1,0,0
+1795974342930,1,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974344250,2,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,2,0,0
+1795974346015,2,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,2,0,0
+1795974347905,4,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,4,0,2
+1795974349133,2,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,2,0,0
+1795974350595,1,07 POST /api/apply-coupon,200,OK,Load - Flow 01 to 07 1-1,text,false,"Case [valid_percent] expected discount=50000, final=450000 but got discount=-4500000, final=5000000",397,266,1,1,http://localhost:3000/api/apply-coupon,1,0,0
+1795974352429,2,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,2,0,0
+1795974353985,1,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974355061,1,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,1,0,0
+1795974356303,1,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,1,0,0
+1795974357404,2,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,2,0,0
+1795974359132,2,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,2,0,0
+1795974360276,1,07 POST /api/apply-coupon,400,Bad Request,Load - Flow 01 to 07 1-1,text,false,"Case [min_amount_boundary] expected HTTP 200 but got 400 | body: {""error"":""Đơn hàng chưa đủ giá trị tối thiểu 300,000 ₫ để áp dụng mã này""}",374,265,1,1,http://localhost:3000/api/apply-coupon,1,0,0
+1795974362168,2,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,2,0,0
+1795974363410,2,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,2,0,0
+1795974364538,2,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,2,0,0
+1795974365886,2,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,2,0,0
+1795974367617,3,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,3,0,0
+1795974369621,2,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,2,0,0
+1795974370918,8,07 POST /api/apply-coupon,400,Bad Request,Load - Flow 01 to 07 1-1,text,true,,354,269,1,1,http://localhost:3000/api/apply-coupon,8,0,0
+1795974372803,2,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,2,0,0
+1795974374478,2,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,2,0,0
+1795974376219,2,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,2,0,0
+1795974377877,2,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,2,0,0
+1795974379662,5,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,5,0,0
+1795974380996,2,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,2,0,0
+1795974382684,1,07 POST /api/apply-coupon,400,Bad Request,Load - Flow 01 to 07 1-1,text,true,,320,266,1,1,http://localhost:3000/api/apply-coupon,1,0,0
+1795974384149,4,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,4,0,0
+1795974385378,2,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,2,0,0
+1795974387194,1,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,1,0,0
+1795974388471,3,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,3,0,0
+1795974389722,2,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,2,0,0
+1795974390829,2,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,2,0,0
+1795974392792,2,07 POST /api/apply-coupon,400,Bad Request,Load - Flow 01 to 07 1-1,text,true,,320,266,1,1,http://localhost:3000/api/apply-coupon,2,0,0
+1795974393954,2,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,671,261,1,1,http://localhost:3000/api/login,2,0,0
+1795974395328,3,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,488,346,1,1,http://localhost:3000/api/users/me,3,0,0
+1795974397188,2,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,2,0,0
+1795974398251,2,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,2,0,0
+1795974400085,2,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,2,0,0
+1795974401179,3,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,3,0,0
+1795974402647,2,07 POST /api/apply-coupon,400,Bad Request,Load - Flow 01 to 07 1-1,text,true,,374,266,1,1,http://localhost:3000/api/apply-coupon,1,0,0

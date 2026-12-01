@@ -1,0 +1,8 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795974091008,26,01 POST /api/login,200,OK,Load - Flow 01 to 07 1-1,text,true,,645,261,1,1,http://localhost:3000/api/login,26,0,19
+1795974092308,1,02 GET /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,462,346,1,1,http://localhost:3000/api/users/me,1,0,0
+1795974093417,1,03 GET /api/categories,200,OK,Load - Flow 01 to 07 1-1,text,true,,1812,191,1,1,http://localhost:3000/api/categories,1,0,0
+1795974094873,2,04 GET /api/coupons,200,OK,Load - Flow 01 to 07 1-1,text,true,,15576,345,1,1,http://localhost:3000/api/coupons,1,0,0
+1795974096421,2,05 GET /api/orders/my-orders,200,OK,Load - Flow 01 to 07 1-1,text,true,,968,354,1,1,http://localhost:3000/api/orders/my-orders,2,0,0
+1795974097784,6,06 PUT /api/users/me,200,OK,Load - Flow 01 to 07 1-1,text,true,,296,454,1,1,http://localhost:3000/api/users/me,5,0,0
+1795974098993,2,07 POST /api/apply-coupon,200,OK,Load - Flow 01 to 07 1-1,text,true,,399,266,1,1,http://localhost:3000/api/apply-coupon,2,0,0
