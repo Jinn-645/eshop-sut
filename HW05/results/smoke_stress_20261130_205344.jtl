@@ -1,0 +1,71 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796046837029,51,01 POST /api/login,401,Unauthorized,"Step 5 (+250 VU -> 1000 total, users 751-1000) 5-1",text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",314,261,1,5,http://localhost:3000/api/login,51,0,22
+1796046837129,3,01 POST /api/login,401,Unauthorized,"Step 4 (+250 VU -> 750 total, users 501-750) 4-1",text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",314,261,1,4,http://localhost:3000/api/login,3,0,1
+1796046837147,3,01 POST /api/login,401,Unauthorized,"Step 2 (+150 VU -> 250 total, users 101-250) 2-1",text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",314,261,1,3,http://localhost:3000/api/login,3,0,2
+1796046837155,3,01 POST /api/login,401,Unauthorized,"Step 3 (+250 VU -> 500 total, users 251-500) 3-1",text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",314,261,1,3,http://localhost:3000/api/login,3,0,1
+1796046837182,3,01 POST /api/login,401,Unauthorized,"Step 1 (+100 VU -> 100 total, users 1-100) 1-1",text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",314,261,1,1,http://localhost:3000/api/login,3,0,1
+1796047132335,2,01 POST /api/login,200,OK,"Step 3 (+250 VU -> 500 total, users 251-500) 3-1",text,true,,650,261,1,5,http://localhost:3000/api/login,2,0,1
+1796047132260,44,01 POST /api/login,200,OK,"Step 2 (+150 VU -> 250 total, users 101-250) 2-1",text,true,,650,261,1,5,http://localhost:3000/api/login,44,0,36
+1796047132258,44,01 POST /api/login,200,OK,"Step 1 (+100 VU -> 100 total, users 1-100) 1-1",text,true,,645,261,1,5,http://localhost:3000/api/login,44,0,36
+1796047132258,44,01 POST /api/login,200,OK,"Step 5 (+250 VU -> 1000 total, users 751-1000) 5-1",text,true,,650,261,1,5,http://localhost:3000/api/login,44,0,36
+1796047132426,3,01 POST /api/login,200,OK,"Step 4 (+250 VU -> 750 total, users 501-750) 4-1",text,true,,650,261,1,5,http://localhost:3000/api/login,3,0,1
+1796047132973,2,02 GET /api/users/me,200,OK,"Step 1 (+100 VU -> 100 total, users 1-100) 1-1",text,true,,462,346,1,5,http://localhost:3000/api/users/me,2,0,0
+1796047133020,1,02 GET /api/users/me,200,OK,"Step 5 (+250 VU -> 1000 total, users 751-1000) 5-1",text,true,,464,349,1,5,http://localhost:3000/api/users/me,1,0,0
+1796047133035,2,02 GET /api/users/me,200,OK,"Step 2 (+150 VU -> 250 total, users 101-250) 2-1",text,true,,464,349,1,5,http://localhost:3000/api/users/me,1,0,0
+1796047133059,1,02 GET /api/users/me,200,OK,"Step 3 (+250 VU -> 500 total, users 251-500) 3-1",text,true,,464,349,1,5,http://localhost:3000/api/users/me,1,0,0
+1796047133249,1,02 GET /api/users/me,200,OK,"Step 4 (+250 VU -> 750 total, users 501-750) 4-1",text,true,,464,349,1,5,http://localhost:3000/api/users/me,1,0,0
+1796047133614,1,03 GET /api/categories,200,OK,"Step 2 (+150 VU -> 250 total, users 101-250) 2-1",text,true,,1812,191,1,5,http://localhost:3000/api/categories,1,0,0
+1796047133766,1,03 GET /api/categories,200,OK,"Step 5 (+250 VU -> 1000 total, users 751-1000) 5-1",text,true,,1812,191,1,5,http://localhost:3000/api/categories,1,0,0
+1796047133798,1,03 GET /api/categories,200,OK,"Step 4 (+250 VU -> 750 total, users 501-750) 4-1",text,true,,1812,191,1,5,http://localhost:3000/api/categories,1,0,0
+1796047133823,2,03 GET /api/categories,200,OK,"Step 1 (+100 VU -> 100 total, users 1-100) 1-1",text,true,,1812,191,1,5,http://localhost:3000/api/categories,2,0,0
+1796047133969,1,03 GET /api/categories,200,OK,"Step 3 (+250 VU -> 500 total, users 251-500) 3-1",text,true,,1812,191,1,5,http://localhost:3000/api/categories,1,0,0
+1796047134330,1,04 GET /api/coupons,200,OK,"Step 2 (+150 VU -> 250 total, users 101-250) 2-1",text,true,,15576,348,1,5,http://localhost:3000/api/coupons,1,0,0
+1796047134430,2,04 GET /api/coupons,200,OK,"Step 5 (+250 VU -> 1000 total, users 751-1000) 5-1",text,true,,15576,348,1,5,http://localhost:3000/api/coupons,2,0,0
+1796047134457,1,04 GET /api/coupons,200,OK,"Step 1 (+100 VU -> 100 total, users 1-100) 1-1",text,true,,15576,345,1,5,http://localhost:3000/api/coupons,1,0,0
+1796047134759,2,04 GET /api/coupons,200,OK,"Step 4 (+250 VU -> 750 total, users 501-750) 4-1",text,true,,15576,348,1,5,http://localhost:3000/api/coupons,2,0,0
+1796047134849,2,04 GET /api/coupons,200,OK,"Step 3 (+250 VU -> 500 total, users 251-500) 3-1",text,true,,15576,348,1,5,http://localhost:3000/api/coupons,2,0,0
+1796047134853,2,05 GET /api/orders/my-orders,200,OK,"Step 2 (+150 VU -> 250 total, users 101-250) 2-1",text,true,,985,357,1,5,http://localhost:3000/api/orders/my-orders,2,0,0
+1796047135046,2,05 GET /api/orders/my-orders,200,OK,"Step 1 (+100 VU -> 100 total, users 1-100) 1-1",text,true,,968,354,1,5,http://localhost:3000/api/orders/my-orders,1,0,0
+1796047135328,1,05 GET /api/orders/my-orders,200,OK,"Step 5 (+250 VU -> 1000 total, users 751-1000) 5-1",text,true,,990,357,1,5,http://localhost:3000/api/orders/my-orders,1,0,0
+1796047135360,2,05 GET /api/orders/my-orders,200,OK,"Step 3 (+250 VU -> 500 total, users 251-500) 3-1",text,true,,990,357,1,5,http://localhost:3000/api/orders/my-orders,2,0,0
+1796047135385,2,05 GET /api/orders/my-orders,200,OK,"Step 4 (+250 VU -> 750 total, users 501-750) 4-1",text,true,,990,357,1,5,http://localhost:3000/api/orders/my-orders,2,0,0
+1796047135399,22,06 PUT /api/users/me,200,OK,"Step 2 (+150 VU -> 250 total, users 101-250) 2-1",text,true,,296,457,1,5,http://localhost:3000/api/users/me,22,0,0
+1796047135652,18,06 PUT /api/users/me,200,OK,"Step 1 (+100 VU -> 100 total, users 1-100) 1-1",text,true,,296,454,1,5,http://localhost:3000/api/users/me,18,0,0
+1796047136143,6,06 PUT /api/users/me,200,OK,"Step 3 (+250 VU -> 500 total, users 251-500) 3-1",text,true,,296,457,1,5,http://localhost:3000/api/users/me,5,0,0
+1796047136166,18,06 PUT /api/users/me,200,OK,"Step 5 (+250 VU -> 1000 total, users 751-1000) 5-1",text,true,,296,457,1,5,http://localhost:3000/api/users/me,18,0,0
+1796047136211,2,07 POST /api/apply-coupon,200,OK,"Step 2 (+150 VU -> 250 total, users 101-250) 2-1",text,true,,399,268,1,5,http://localhost:3000/api/apply-coupon,2,0,0
+1796047136375,15,06 PUT /api/users/me,200,OK,"Step 4 (+250 VU -> 750 total, users 501-750) 4-1",text,true,,296,457,1,4,http://localhost:3000/api/users/me,15,0,0
+1796047136385,5,07 POST /api/apply-coupon,200,OK,"Step 1 (+100 VU -> 100 total, users 1-100) 1-1",text,true,,399,265,1,4,http://localhost:3000/api/apply-coupon,5,0,0
+1796047136681,1,07 POST /api/apply-coupon,200,OK,"Step 3 (+250 VU -> 500 total, users 251-500) 3-1",text,true,,399,268,1,3,http://localhost:3000/api/apply-coupon,1,0,0
+1796047137151,1,07 POST /api/apply-coupon,200,OK,"Step 5 (+250 VU -> 1000 total, users 751-1000) 5-1",text,false,"Case [valid_percent] expected discount=40000, final=360000 but got discount=-3600000, final=4000000",396,267,1,2,http://localhost:3000/api/apply-coupon,1,0,0
+1796047137362,1,07 POST /api/apply-coupon,200,OK,"Step 4 (+250 VU -> 750 total, users 501-750) 4-1",text,true,,399,268,1,1,http://localhost:3000/api/apply-coupon,1,0,0
