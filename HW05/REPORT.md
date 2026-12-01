@@ -358,3 +358,83 @@ Dữ liệu lấy trực tiếp từ 4 file `.jtl` chính thức (`load_20261201
 
 
 ---
+
+## 14. Kết luận và đề xuất kiểm thử hiệu năng liên tục (Task 3)
+
+Qua các bài chạy, hệ thống đáp ứng được mức tải đã thử nghiệm trên localhost, trong khi hai lỗi coupon vẫn xuất hiện và được tách khỏi lỗi ngoài dự kiến. Từ bộ test này, em đề xuất quy trình kiểm thử hiệu năng liên tục để phát hiện thay đổi sau các commit của SUT. Phần này trình bày thiết kế quy trình; chưa triển khai pipeline CI thực tế.
+
+### 14.1. Sơ đồ quy trình (Flowchart)
+
+```mermaid
+flowchart TD
+    A["Commit mới trên repo SUT"] --> B{"Chạm backend/, dependency, cấu hình, test plan hoặc data test?"}
+    B -- "Không (chỉ docs, báo cáo, UI tĩnh, comment)" --> C["Bỏ qua Performance Test"]
+    B -- "Có" --> D{"Chạm database.js / dependency lớn?"}
+    D -- "Không" --> E["Chọn bộ Commit: Load + Spike"]
+    D -- "Có" --> F["Chọn bộ Đầy đủ: Load + Spike + Stress + Soak"]
+    N["Lịch Nightly (Cron độc lập)"] --> F
+    E --> G["Trước mỗi bài: Restart server.js -> seed.js -> verify (~39s/lần)"]
+    F --> G
+    G --> H["Chạy JMeter xuất .jtl thô -> Tính nearest-rank p95 (giữ đủ mẫu 01-07) & phân loại lỗi"]
+    H --> I{"Có lỗi ngoài dự kiến (> 0%) không khớp 2 dấu hiệu Known Issue?"}
+    I -- "Có (5xx, timeout, SQLITE_BUSY, 01-06 fail, lỗi 07 mới)" --> J["FAIL Pipeline: Lỗi ổn định / chức năng mới"]
+    I -- "Không" --> K{"Đã có Baseline cùng cấu hình & thời lượng?"}
+    K -- "Chưa có" --> L["Lưu kết quả làm Baseline khởi tạo (chờ duyệt) -> PASS nếu cổng lỗi đạt"]
+    K -- "Đã có" --> M{"p95 > p95_baseline*(1+25%) VÀ (p95 - p95_baseline) > 3ms?"}
+    M -- "Không" --> P["PASS (không tự ghi đè Baseline để tránh trôi baseline)"]
+    M -- "Có" --> Q["Chạy xác nhận lại 1 lần (Restart -> seed -> verify -> test lại)"]
+    Q --> I2{"Lần chạy lại có lỗi ngoài dự kiến (> 0%)?"}
+    I2 -- "Có" --> J
+    I2 -- "Không" --> R{"Vẫn vượt ngưỡng kép?"}
+    R -- "Có" --> S["Gắn cờ p95 Regression + chặn merge"]
+    R -- "Không" --> P
+```
+
+---
+
+### 14.2. Quy tắc chọn bài test theo nguồn kích hoạt
+
+| Nguồn kích hoạt | Bài test chạy | Lý do |
+|---|---|---|
+| **Commit chỉ sửa docs, báo cáo, UI tĩnh, comment** *(không chạm `backend/`, dependency, cấu hình chạy, test plan hay dữ liệu test)* | **Bỏ qua** | Không ảnh hưởng API, SQLite hay kịch bản đo tải. |
+| **Commit sửa `backend/server.js`, cấu hình chạy, `test-plans/*.jmx`, `scripts/`, hoặc `data/*.csv`** | **Load (`50 VU`, 6p) + Spike (`20→300→20 VU`, 3.5p)** *(nếu dùng bản Load rút gọn 2p cho PR nháp thì phải dùng baseline riêng cho bản 2p)* | Kiểm tra nhanh cả tải ổn định, sốc tải và tính đúng đắn của test plan / dữ liệu test. |
+| **Commit sửa `database.js` / dependency lớn** | **Bộ đầy đủ: Load + Spike + Stress + Soak** | Phát hiện thay đổi điểm gãy hoặc rò rỉ bộ nhớ dài hạn. |
+| **Lịch Nightly (Cron độc lập)** | **Bộ đầy đủ: Load + Spike + Stress + Soak** | Chạy định kỳ bất kể có commit backend mới hay không để theo dõi độ ổn định dài hạn. |
+
+---
+
+### 14.3. Quản lý Baseline & Phát hiện `p95` Regression
+
+1. **Nguyên tắc Baseline đồng nhất:**
+   - Mỗi cấu hình và thời lượng test có **một baseline riêng** (ví dụ `Load 360s` tách biệt hoàn toàn với `Load 120s`), chạy trên **cùng runner cố định** và sau bước **Restart `server.js` → `seed.js` → verify**.
+2. **Xử lý khi chưa có Baseline:**
+   - Ở lần chạy đầu tiên hoặc khi thêm kịch bản mới chưa có baseline, pipeline **không chấm FAIL theo regression**; chỉ kiểm tra cổng lỗi ngoài dự kiến (`0%`) và lưu kết quả làm baseline khởi tạo (cần người kiểm tra duyệt trước khi khóa).
+3. **Tránh trôi Baseline (Baseline Drift):**
+   - **Không tự động cập nhật baseline sau mỗi lần PASS** trên nhánh `main` (vì nếu mỗi commit chậm đi một chút dưới ngưỡng `+25%` mà vẫn ghi đè baseline, độ trễ sẽ trôi tăng dần theo thời gian mà không bị phát hiện). Chỉ cập nhật baseline có kiểm soát theo chu kỳ hoặc khi có commit tối ưu/thay đổi được phê duyệt.
+4. **Quy tắc gắn cờ Regression (Ngưỡng kép):**
+   - Gắn cờ khi thỏa mãn đồng thời trên cửa sổ giữ tải (Hold):
+     $$\text{p95}_{\text{mới}} > \text{p95}_{\text{baseline}} \times (1 + 25\%) \quad \text{VÀ} \quad (\text{p95}_{\text{mới}} - \text{p95}_{\text{baseline}}) > 3\text{ ms}$$
+   - Ngưỡng kép chỉ giúp **giảm báo động giả do dao động nhỏ** (`1–2 ms` và làm tròn số nguyên ở mức độ trễ thấp trên localhost), **không loại bỏ hoàn toàn nhiễu** (do đó vẫn cần bước chạy xác nhận lại 1 lần khi vượt ngưỡng).
+
+---
+
+### 14.4. Xử lý 2 lỗi coupon đã biết tại Bước `07`
+
+- **Chỉ tách khi phân loại lỗi, KHÔNG loại khỏi tập tính `p95`:** Toàn bộ các sample của Bước `07` (kể cả ca fail) vẫn được giữ nguyên khi tính `p95` để phản ánh đúng thời gian phản hồi thực tế của endpoint.
+- **Khớp chặt theo ca và dấu hiệu lỗi cụ thể** (không lọc lỏng bằng mỗi tiền tố `failureMessage` để tránh bỏ sót lỗi `5xx` hoặc lỗi mới ở `07`):
+  1. `valid_percent`: `label == "07 POST /api/apply-coupon"`, `responseCode == 200`, `failureMessage` chứa `Case [valid_percent]` và dấu hiệu `got discount=-` (sai công thức `%`).
+  2. `min_amount_boundary`: `label == "07 POST /api/apply-coupon"`, `responseCode == 400`, `failureMessage` chứa `Case [min_amount_boundary]` và `"Đơn hàng chưa đủ giá trị tối thiểu"`.
+- Mọi lỗi không khớp 2 dấu hiệu trên (kể cả lỗi mới ở `07` hay bất kỳ lỗi nào ở `01–06`) đều tính là **lỗi ngoài dự kiến** và làm **FAIL** pipeline.
+
+---
+
+### 14.5. Đánh đổi: Chi phí chạy & Hạn chế
+
+- **Chi phí thời gian (ước tính, tính `Restart → seed → verify ~39s` trước mỗi bài; chưa tính hết thời gian khởi động runner/JVM, khởi động `server.js` và sinh HTML report sau mỗi bài):**
+  - **Bộ Commit (`Load 6p + Spike 3.5p`):** `2 × 39s` (`~1.3p` seed/verify) + `9.5p` chạy tải ≈ **`10.8 phút`** *(nếu dùng Load 2p cho PR nháp: `~6.8 phút`)*. Nếu phải chạy xác nhận lại 1 lần cho bài bị nghi regression: cộng thêm `~39s + thời lượng bài đó` (`~6.7 phút` với Load 6p).
+  - **Bộ Đầy đủ / Nightly (`Load 6p + Spike 3.5p + Stress 7.5p + Soak 16p`):** `4 × 39s` (`~2.6p` seed/verify) + `33p` chạy tải ≈ **`35.6 phút`**.
+- **Chi phí hạ tầng:** Cần **self-hosted runner cố định** (tài nguyên cô lập) để số liệu `p95` mức vài mili-giây có giá trị so sánh, thay vì dùng shared runner có nhiễu phần cứng ("noisy neighbor").
+- **Hạn chế:**
+  1. `initDatabase()` xóa sạch DB mỗi lần `server.js` khởi động, buộc phải lặp lại chu trình `Restart → seed → verify` trước mỗi bài và mỗi lần chạy xác nhận.
+  2. Đo trên localhost của runner không phản ánh được băng thông, TLS hay RTT của mạng thật.
+  3. Độ phân giải mili-giây nguyên của JMeter khiến biến động dưới `1 ms` khó quan sát rõ cho tới khi tải hoặc kích thước dữ liệu tăng lớn hơn.
