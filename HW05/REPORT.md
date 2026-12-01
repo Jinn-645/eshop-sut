@@ -438,3 +438,11 @@ flowchart TD
   1. `initDatabase()` xóa sạch DB mỗi lần `server.js` khởi động, buộc phải lặp lại chu trình `Restart → seed → verify` trước mỗi bài và mỗi lần chạy xác nhận.
   2. Đo trên localhost của runner không phản ánh được băng thông, TLS hay RTT của mạng thật.
   3. Độ phân giải mili-giây nguyên của JMeter khiến biến động dưới `1 ms` khó quan sát rõ cho tới khi tải hoặc kích thước dữ liệu tăng lớn hơn.
+
+---
+
+## 15. Phê bình việc sử dụng AI (AI Critique)
+
+Trong bài kiểm thử hiệu năng này, những điểm sai và thiếu rõ nhất của AI tập trung ở khâu sinh cấu hình JMeter và đọc số liệu thống kê. Khi tạo test plan ban đầu, AI đặt biểu thức chuỗi vào thẻ boolProp của scheduler khiến JMeter hiểu thành false, dùng CSVDataSet mặc định làm tài khoản bị đổi sau mỗi vòng lặp rồi dùng phép chia lấy dư che mất lỗi thiếu dữ liệu, và đặt kỳ vọng ca biên SAVE10 300.000đ theo dấu lớn hơn đang viết sai trong code. Sang bước phân tích kết quả, AI lấy thẳng pct3ResTime = 4 ms từ bảng tóm tắt dashboard làm p99 toàn bài Stress thay vì tính ra 6 ms từ 290.810 dòng JTL thô, gộp cả 30 giây tăng tải vào thông lượng giữ 1.000 VU, đồng thời khuyên bật SQLite WAL theo lối mòn dù ứng dụng chỉ mở một kết nối và không hề gặp lỗi SQLITE_BUSY. AI không tự nhận ra các vấn đề này vì mô hình sinh câu trả lời dựa trên mẫu cấu hình quen thuộc ở dạng văn bản tĩnh, không tự kiểm tra hành vi thực thi của JMeter và ưu tiên đọc file tóm tắt có sẵn thay vì đối chiếu lại log gốc hay mã nguồn. Nguyên tắc em rút ra là chỉ dùng AI để dựng khung nhanh, còn mọi giả định nghiệp vụ, kịch bản chạy tải và con số đưa vào báo cáo đều phải tự kiểm chứng bằng smoke test, mã nguồn và dữ liệu JTL thực tế.
+
+*Số từ theo khoảng trắng: 265 từ.*
