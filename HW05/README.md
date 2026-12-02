@@ -40,17 +40,22 @@ Có **2 lỗi chức năng** được bổ sung bằng chứng HW05 vào các is
 
 Ảnh Summary và trích JTL trong hai comment thuộc lần Load `20261130_233712` (11.010 samples), được lưu riêng với lần Load dùng trong bảng trên. Chưa ghi nhận lỗi hiệu năng mới hoặc lỗi ngoài dự kiến trong các lần chạy chính thức. Các lỗi assertion do coupon vẫn được giữ trong dữ liệu thô.
 
-## Video và bằng chứng
+## Liên kết bàn giao
 
-- [Video Load](https://youtu.be/gQTHsrr4Ok8).
-- [Video Stress](https://youtu.be/pi9bmDgimvs).
-- [Video Spike](https://youtu.be/_pEEk3_jmkg).
+| Hạng mục | Liên kết |
+|---|---|
+| **Public GitHub Repository** | [Jinn-645/eshop-sut · HW05](https://github.com/Jinn-645/eshop-sut/tree/main/HW05) |
+| **Video Demo Task 1 — Load** | https://youtu.be/gQTHsrr4Ok8 |
+| **Video Demo Task 1 — Stress** | https://youtu.be/pi9bmDgimvs |
+| **Video Demo Task 1 — Spike** | https://youtu.be/_pEEk3_jmkg |
+| **GitHub Issues (Bằng chứng lỗi)** | [Issue #40 (Giảm giá %)](https://github.com/tthphat/eshop-sut/issues/40#issuecomment-7307031247) · [Issue #41 (Biên tối thiểu)](https://github.com/tthphat/eshop-sut/issues/41#issuecomment-7307069001) |
+| **Video Demo Mục 7 — Agent Skill** | *(Chưa gắn URL)* |
 
-Ba loại report view lần lượt là Summary Report, Aggregate Report và Response Time Graph. Test plan nằm trong `test-plans/`, dữ liệu trong `data/`, JTL và log trong `results/`, HTML report trong `reports/`, ảnh cấu hình máy và tài nguyên trong `screenshots/`.
+Ba loại report view lần lượt là **Summary Report** (Load), **Aggregate Report** (Stress) và **Response Time Graph** (Spike).
 
 ## Agent Skill
 
-Skill [api-performance-testing](skill/api-performance-testing/SKILL.md) gồm quy trình thiết kế, tạo plan, chạy thử và phân tích kết quả. Script `analyze_jtl.py` hỗ trợ đọc JTL dạng CSV, tính percentile, throughput và phân loại lỗi theo cấu hình. Các tài liệu tham chiếu tách hướng dẫn chung khỏi đặc điểm riêng của eShop.
+Skill [api-performance-testing](skill/api-performance-testing/SKILL.md) gồm quy trình thiết kế, tạo plan, chạy thử và phân tích kết quả. Script [analyze_jtl.py](skill/api-performance-testing/scripts/analyze_jtl.py) hỗ trợ đọc JTL dạng CSV, tính nearest-rank percentile, throughput và phân loại lỗi theo cấu hình. Các tài liệu tham chiếu tách hướng dẫn chung khỏi đặc điểm riêng của eShop.
 
 Skill đã có mã nguồn và tài liệu. Hồ sơ hiện chưa có link video minh họa việc dùng skill từ đầu đến cuối trên một nhóm endpoint; phần tự chấm dưới đây chưa tính đủ điểm minh chứng này.
 
@@ -66,11 +71,18 @@ Skill đã có mã nguồn và tài liệu. Hồ sơ hiện chưa có link video
 | 6 | Agent Skill | 10 | 5 | Có đầy đủ bộ skill tái sử dụng và script phân tích JTL `analyze_jtl.py`; hiện chờ bổ sung link video demo dùng skill từ đầu đến cuối. |
 | | **Tổng** | **100** | **95** | Điểm tự đánh giá theo các bằng chứng hiện có. |
 
-## Tài liệu
+## Cấu trúc thư mục & Danh mục tài liệu nộp bài
 
-- [Báo cáo chính](REPORT.md).
-- [AI Audit Report](23120393_AI_Audit_Report.docx).
-- [Khai báo sử dụng AI](%5BAI-03%5D%20-%20FIT%40HCMUS%20-%20AI%20Disclosure%20Form_Vn.docx).
-- [Lịch sử commit](GIT_COMMIT_LOG.txt).
+- **Báo cáo chính (Main Report):** [REPORT.md](REPORT.md) · [REPORT.pdf](REPORT.pdf)
+- **Phê bình AI (AI Critique — 265 từ):** [AI_CRITIQUE.md](AI_CRITIQUE.md) · [AI_CRITIQUE.pdf](AI_CRITIQUE.pdf)
+- **Nhật ký kiểm toán AI (AI Audit Report):** [23120393_AI_Audit_Report.md](23120393_AI_Audit_Report.md) · [DOCX](23120393_AI_Audit_Report.docx) · [PDF](23120393_AI_Audit_Report.pdf)
+- **Biểu mẫu khai báo AI (AI Disclosure):** [23120393_AI_Disclosure.md](23120393_AI_Disclosure.md) · [DOCX](23120393_AI_Disclosure.docx) · [PDF](23120393_AI_Disclosure.pdf)
+- **Báo cáo lỗi (Bug Report):** [BUG_REPORT.md](BUG_REPORT.md) · [BUG_REPORT.pdf](BUG_REPORT.pdf)
+- **Lịch sử Git commit:** [GIT_COMMIT_LOG.txt](GIT_COMMIT_LOG.txt)
+- **`test-plans/`:** 4 file JMeter (`23120393_Load_20261130.jmx`, `23120393_Stress_20261130.jmx`, `23120393_Spike_20261130.jmx`, `23120393_Soak_20261201.jmx`)
+- **`data/` & `scripts/`:** Dữ liệu CSV đầu vào (`users.csv`, `coupons.csv`, `lockout_users.csv`) và script tạo/xác minh dữ liệu (`scripts/seed.js`)
+- **`results/` & `reports/`:** Toàn bộ raw `.jtl` logs, `.log` runtime và các thư mục HTML Dashboard Report tương ứng
+- **`screenshots/`:** Ảnh cấu hình phần cứng (`hardware_dxdiag.png`), 3 loại Report View và ảnh tài nguyên (`*_resources.png`)
+- **`skill/api-performance-testing/`:** Bộ Agent Skill tái sử dụng và công cụ phân tích `scripts/analyze_jtl.py`
 
-Các commit ghi nhận các bước chuẩn bị dữ liệu, từng kịch bản, phân tích kết quả, đề xuất kiểm thử liên tục và hoàn thiện hồ sơ. Những phần được bổ sung sau các lần chạy được commit ở thời điểm hoàn thiện, không thay đổi ngày của lịch sử trước đó.
+Các commit ghi nhận các bước chuẩn bị dữ liệu, từng kịch bản, phân tích kết quả, đề xuất kiểm thử liên tục, đóng gói skill và hoàn thiện hồ sơ. Những phần được bổ sung sau các lần chạy được commit ở thời điểm hoàn thiện, không thay đổi ngày của lịch sử trước đó.
