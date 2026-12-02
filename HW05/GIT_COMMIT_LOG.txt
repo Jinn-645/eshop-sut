@@ -1,85 +1,116 @@
 ================================================================================
 HW05 - PERFORMANCE TESTING | GIT COMMIT LOG
+Repository: https://github.com/Jinn-645/eshop-sut (path: HW05/)
 Student: Luc Hoang Tuan - MSSV: 23120393
 ================================================================================
 
 1. TOM TAT LICH SU COMMIT (Mới nhất -> Cũ nhất)
 --------------------------------------------------------------------------------
-28ef0fb | 2026-12-01 19:15:50 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | docs(audit): add AI audit report, AI disclosure form, and README summary
-969245b | 2026-12-01 19:01:09 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | feat(skill): add reusable api-performance-testing skill and JTL analyzer
-cd00e97 | 2026-12-01 19:01:09 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | docs(task3): add continuous performance testing proposal and flowchart
-8a8a6a0 | 2026-12-01 19:01:08 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | docs(task2): add JTL metric analysis, proposed thresholds, and AI review
-c68dffc | 2026-12-01 19:01:08 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | docs(task1): document scenario design, JMX fixes, and execution results
-ec77227 | 2026-12-01 16:30:21 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | test(soak): add plan and test results
-3f1fe30 | 2026-12-01 16:30:18 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | test(spike): add plan and test results
-5afecd9 | 2026-12-01 16:30:17 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | test(stress): add plan and test results
-70959c3 | 2026-12-01 16:30:16 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | test(load): add plan and test results
-d7236b8 | 2026-11-29 23:28:53 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | data: add seed script, CSV test data and seed report
-0f36a69 | 2026-11-29 00:12:35 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | chore: init hw05 repo and add hardware dxdiag report
+e6c5e34 | 2026-12-02 09:39:17 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | docs(audit): finalize AI audit report, disclosure form (MD/DOCX/PDF), and README
+02532b4 | 2026-12-01 19:30:41 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | docs(critique): add mandatory AI critique and export main REPORT.pdf
+df0a979 | 2026-12-01 19:30:41 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | docs(bugs): add consolidated HW05 bug report and remove draft smoke log
+3b5a58e | 2026-12-01 19:01:09 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | feat(skill): add reusable api-performance-testing skill and JTL analyzer
+876ca1d | 2026-12-01 19:01:09 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | docs(task3): add continuous performance testing proposal and flowchart
+298b02f | 2026-12-01 19:01:08 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | docs(task2): add JTL metric analysis, proposed thresholds, and AI review
+2d1198c | 2026-12-01 19:01:08 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | docs(task1): document scenario design, JMX fixes, and execution results
+0be397e | 2026-12-01 16:30:21 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | test(soak): add plan and test results
+13890c0 | 2026-12-01 16:30:18 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | test(spike): add plan and test results
+f05f7bc | 2026-12-01 16:30:17 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | test(stress): add plan and test results
+5109f2d | 2026-12-01 16:30:16 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | test(load): add plan and test results
+acef375 | 2026-11-29 23:28:53 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | data: add seed script, CSV test data and seed report
+059d098 | 2026-11-29 00:12:35 +0700 | Jinn-645 <luchoangtuan2005@gmail.com> | chore: init hw05 repo and add hardware dxdiag report
 
-2. CHI TIET TUNG COMMIT (git log --date=iso --stat)
+2. CHI TIET TUNG COMMIT (git log --date=iso --stat -- HW05)
 --------------------------------------------------------------------------------
-commit 28ef0fbf4ea210d6df9f810f0ab9484f7712ceef
+commit e6c5e34760e8afe40cae9753069fa1de1d0bf3c8
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
-Date:   2026-12-01 19:15:50 +0700
+Date:   2026-12-02 09:39:17 +0700
 
-    docs(audit): add AI audit report, AI disclosure form, and README summary
+    docs(audit): finalize AI audit report, disclosure form (MD/DOCX/PDF), and README
 
- .gitignore                                       |   2 +-
- 23120393_AI_Audit_Report.docx                    | Bin 0 -> 84205 bytes
- 23120393_AI_Audit_Report.pdf                     | Bin 0 -> 663434 bytes
- 23120393_AI_Disclosure.pdf                       | Bin 0 -> 180320 bytes
- GIT_COMMIT_LOG.txt                               | 804 +++++++++++++++++++++++
- README.md                                        |  76 +++
- [AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.docx | Bin 0 -> 201857 bytes
- 7 files changed, 881 insertions(+), 1 deletion(-)
+ HW05/23120393_AI_Audit_Report.md                   | 1670 ++++++++++++++++++++
+ ...re Form_Vn.docx => 23120393_AI_Disclosure.docx} |  Bin
+ HW05/23120393_AI_Disclosure.md                     |   72 +
+ HW05/README.md                                     |   40 +-
+ 4 files changed, 1768 insertions(+), 14 deletions(-)
 
-commit 969245b413684bbe9d1ed95cbf01c36af6dad037
+commit 02532b48824fc291aa2b1a6664b79736abe7638f
+Author: Jinn-645 <luchoangtuan2005@gmail.com>
+Date:   2026-12-01 19:30:41 +0700
+
+    docs(critique): add mandatory AI critique and export main REPORT.pdf
+
+ HW05/AI_CRITIQUE.md  |   5 +++++
+ HW05/AI_CRITIQUE.pdf | Bin 0 -> 45870 bytes
+ HW05/REPORT.md       |   8 ++++++++
+ HW05/REPORT.pdf      | Bin 0 -> 1208006 bytes
+ 4 files changed, 13 insertions(+)
+
+commit df0a9798595aaae86fd4a6bdbc26001d6e705d31
+Author: Jinn-645 <luchoangtuan2005@gmail.com>
+Date:   2026-12-01 19:30:41 +0700
+
+    docs(bugs): add consolidated HW05 bug report and remove draft smoke log
+
+ HW05/.gitignore                                    |   4 +-
+ HW05/23120393_AI_Audit_Report.docx                 | Bin 0 -> 84205 bytes
+ HW05/23120393_AI_Audit_Report.pdf                  | Bin 0 -> 663434 bytes
+ HW05/23120393_AI_Disclosure.pdf                    | Bin 0 -> 180320 bytes
+ HW05/BUG_REPORT.md                                 |  81 +++
+ HW05/BUG_REPORT.pdf                                | Bin 0 -> 237085 bytes
+ HW05/GIT_COMMIT_LOG.txt                            | 804 +++++++++++++++++++++
+ HW05/README.md                                     |  76 ++
+ ...AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.docx | Bin 0 -> 201857 bytes
+ HW05/results/smoke_1x1_20261130_003654.jtl         |   8 -
+ HW05/results/smoke_1x1_20261130_003654.log         |  62 --
+ 11 files changed, 963 insertions(+), 72 deletions(-)
+
+commit 3b5a58e169e2b59669b0fe83574da149e2c61e38
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
 Date:   2026-12-01 19:01:09 +0700
 
     feat(skill): add reusable api-performance-testing skill and JTL analyzer
 
- skill/api-performance-testing/SKILL.md             |  82 +++++++++++
- skill/api-performance-testing/agents/openai.yaml   |   4 +
+ HW05/skill/api-performance-testing/SKILL.md        |  82 +++++++++++
+ .../api-performance-testing/agents/openai.yaml     |   4 +
  .../references/eshop-analysis.json                 |  24 ++++
- skill/api-performance-testing/references/eshop.md  |  24 ++++
+ .../api-performance-testing/references/eshop.md    |  24 ++++
  .../api-performance-testing/references/examples.md |  31 +++++
- skill/api-performance-testing/references/jmeter.md |  18 +++
+ .../api-performance-testing/references/jmeter.md   |  18 +++
  .../api-performance-testing/references/workload.md |  36 +++++
  .../api-performance-testing/scripts/analyze_jtl.py | 151 +++++++++++++++++++++
  8 files changed, 370 insertions(+)
 
-commit cd00e9755970efb33d12a7bdbed53c9a7c34b655
+commit 876ca1d4432f1aebf7394aaacad837013b90b66a
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
 Date:   2026-12-01 19:01:09 +0700
 
     docs(task3): add continuous performance testing proposal and flowchart
 
- REPORT.md | 80 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ HW05/REPORT.md | 80 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
  1 file changed, 80 insertions(+)
 
-commit 8a8a6a0f9acb2e375d29fd3efbf77f741c1b7ab8
+commit 298b02f5e471669d0723bc6893cc18241fd8d36c
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
 Date:   2026-12-01 19:01:08 +0700
 
     docs(task2): add JTL metric analysis, proposed thresholds, and AI review
 
- REPORT.md | 97 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ HW05/REPORT.md | 97 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
  1 file changed, 97 insertions(+)
 
-commit c68dffc0ec2f1bd4daebe6c6fba645bb7d6d4d1c
+commit 2d1198cfdd1013652df84438306e7fb6f5e846fa
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
 Date:   2026-12-01 19:01:08 +0700
 
     docs(task1): document scenario design, JMX fixes, and execution results
 
- .gitignore                             |   4 +-
- REPORT.md                              | 173 +++++++++++++++++++--
- test-plans/23120393_Spike_20261130.jmx | 276 +++++++++++++++++++--------------
+ HW05/.gitignore                             |   4 +-
+ HW05/REPORT.md                              | 173 ++++++++++++++++-
+ HW05/test-plans/23120393_Spike_20261130.jmx | 276 ++++++++++++++++------------
  3 files changed, 327 insertions(+), 126 deletions(-)
 
-commit ec77227841a10308b0f28e28d30bdbc15a36af1c
+commit 0be397e66ea0829a9e1c08fd940fc768f0b44b68
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
 Date:   2026-12-01 16:30:21 +0700
 
@@ -95,7 +126,7 @@ Date:   2026-12-01 16:30:21 +0700
  .../soak_20261201_154330/content/js/customGraph.js |     50 +
  .../content/js/dashboard-commons.js                |    462 +
  .../soak_20261201_154330/content/js/dashboard.js   |    235 +
- reports/soak_20261201_154330/content/js/graph.js   |   1416 +
+ .../soak_20261201_154330/content/js/graph.js       |   1416 +
  .../soak_20261201_154330/content/js/hashtable.js   |    402 +
  .../content/js/jquery-ui.min.js                    |     13 +
  .../content/js/jquery.cookie.js                    |    117 +
@@ -107,7 +138,7 @@ Date:   2026-12-01 16:30:21 +0700
  .../content/pages/ResponseTimes.html               |    373 +
  .../content/pages/Throughput.html                  |    463 +
  .../content/pages/icon-apache.png                  |    Bin 0 -> 4944 bytes
- reports/soak_20261201_154330/index.html            |    203 +
+ HW05/reports/soak_20261201_154330/index.html       |    203 +
  .../soak_20261201_154330/sbadmin2-1.0.7/README.md  |     27 +
  .../soak_20261201_154330/sbadmin2-1.0.7/bower.json |     39 +
  .../bower_components/bootstrap/.bower.json         |     48 +
@@ -211,14 +242,14 @@ Date:   2026-12-01 16:30:21 +0700
  .../sbadmin2-1.0.7/less/mixins.less                |      1 +
  .../sbadmin2-1.0.7/less/sb-admin-2.less            |    366 +
  .../sbadmin2-1.0.7/less/variables.less             |     14 +
- reports/soak_20261201_154330/statistics.json       |    130 +
- results/soak_20261201_154330.jtl                   | 618596 ++++++++++++++++++
- results/soak_20261201_154330.log                   |   1197 +
- screenshots/soak_resources.png                     |    Bin 0 -> 302690 bytes
- test-plans/23120393_Soak_20261201.jmx              |    462 +
+ HW05/reports/soak_20261201_154330/statistics.json  |    130 +
+ HW05/results/soak_20261201_154330.jtl              | 618596 ++++++++++++++++++
+ HW05/results/soak_20261201_154330.log              |   1197 +
+ HW05/screenshots/soak_resources.png                |    Bin 0 -> 302690 bytes
+ HW05/test-plans/23120393_Soak_20261201.jmx         |    462 +
  131 files changed, 659213 insertions(+)
 
-commit 3f1fe300d26c3e93928f1783020f2c2b5d9f339a
+commit 13890c058597ba8ddef6c9610a9389ccd1d8c32e
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
 Date:   2026-12-01 16:30:18 +0700
 
@@ -234,7 +265,7 @@ Date:   2026-12-01 16:30:18 +0700
  .../content/js/customGraph.js                      |    50 +
  .../content/js/dashboard-commons.js                |   462 +
  .../spike_20261201_145435/content/js/dashboard.js  |   235 +
- reports/spike_20261201_145435/content/js/graph.js  |  1416 +
+ .../spike_20261201_145435/content/js/graph.js      |  1416 +
  .../spike_20261201_145435/content/js/hashtable.js  |   402 +
  .../content/js/jquery-ui.min.js                    |    13 +
  .../content/js/jquery.cookie.js                    |   117 +
@@ -246,7 +277,7 @@ Date:   2026-12-01 16:30:18 +0700
  .../content/pages/ResponseTimes.html               |   373 +
  .../content/pages/Throughput.html                  |   463 +
  .../content/pages/icon-apache.png                  |   Bin 0 -> 4944 bytes
- reports/spike_20261201_145435/index.html           |   203 +
+ HW05/reports/spike_20261201_145435/index.html      |   203 +
  .../spike_20261201_145435/sbadmin2-1.0.7/README.md |    27 +
  .../sbadmin2-1.0.7/bower.json                      |    39 +
  .../bower_components/bootstrap/.bower.json         |    48 +
@@ -350,18 +381,18 @@ Date:   2026-12-01 16:30:18 +0700
  .../sbadmin2-1.0.7/less/mixins.less                |     1 +
  .../sbadmin2-1.0.7/less/sb-admin-2.less            |   366 +
  .../sbadmin2-1.0.7/less/variables.less             |    14 +
- reports/spike_20261201_145435/statistics.json      |   130 +
- results/smoke_spike_20261130_205344.jtl            |    29 +
- results/smoke_spike_20261130_205344.log            |    73 +
- results/spike_20261201_145435.jtl                  | 50237 +++++++++++++++++++
- results/spike_20261201_145435.log                  |   746 +
- screenshots/spike_dashboard.png                    |   Bin 0 -> 77626 bytes
- screenshots/spike_resources.png                    |   Bin 0 -> 787174 bytes
- screenshots/spike_response_time.png                |   Bin 0 -> 140983 bytes
- test-plans/23120393_Spike_20261130.jmx             |   822 +
+ HW05/reports/spike_20261201_145435/statistics.json |   130 +
+ HW05/results/smoke_spike_20261130_205344.jtl       |    29 +
+ HW05/results/smoke_spike_20261130_205344.log       |    73 +
+ HW05/results/spike_20261201_145435.jtl             | 50237 +++++++++++++++++++
+ HW05/results/spike_20261201_145435.log             |   746 +
+ HW05/screenshots/spike_dashboard.png               |   Bin 0 -> 77626 bytes
+ HW05/screenshots/spike_resources.png               |   Bin 0 -> 787174 bytes
+ HW05/screenshots/spike_response_time.png           |   Bin 0 -> 140983 bytes
+ HW05/test-plans/23120393_Spike_20261130.jmx        |   822 +
  135 files changed, 90865 insertions(+)
 
-commit 5afecd930813e70e8e4bbaea0dde4a66cc396afc
+commit f05f7bc781f421b3d66939e43b6482c2238c1453
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
 Date:   2026-12-01 16:30:17 +0700
 
@@ -377,7 +408,7 @@ Date:   2026-12-01 16:30:17 +0700
  .../content/js/customGraph.js                      |     50 +
  .../content/js/dashboard-commons.js                |    462 +
  .../stress_20261130_235723/content/js/dashboard.js |    235 +
- reports/stress_20261130_235723/content/js/graph.js |   1416 +
+ .../stress_20261130_235723/content/js/graph.js     |   1416 +
  .../stress_20261130_235723/content/js/hashtable.js |    402 +
  .../content/js/jquery-ui.min.js                    |     13 +
  .../content/js/jquery.cookie.js                    |    117 +
@@ -389,7 +420,7 @@ Date:   2026-12-01 16:30:17 +0700
  .../content/pages/ResponseTimes.html               |    373 +
  .../content/pages/Throughput.html                  |    463 +
  .../content/pages/icon-apache.png                  |    Bin 0 -> 4944 bytes
- reports/stress_20261130_235723/index.html          |    203 +
+ HW05/reports/stress_20261130_235723/index.html     |    203 +
  .../sbadmin2-1.0.7/README.md                       |     27 +
  .../sbadmin2-1.0.7/bower.json                      |     39 +
  .../bower_components/bootstrap/.bower.json         |     48 +
@@ -493,18 +524,18 @@ Date:   2026-12-01 16:30:17 +0700
  .../sbadmin2-1.0.7/less/mixins.less                |      1 +
  .../sbadmin2-1.0.7/less/sb-admin-2.less            |    366 +
  .../sbadmin2-1.0.7/less/variables.less             |     14 +
- reports/stress_20261130_235723/statistics.json     |    130 +
- results/smoke_stress_20261130_205344.jtl           |     71 +
- results/smoke_stress_20261130_205344.log           |    106 +
- results/stress_20261130_235723.jtl                 | 290811 ++++++++++++++++++
- results/stress_20261130_235723.log                 |   2184 +
- screenshots/stress_aggregate.png                   |    Bin 0 -> 101530 bytes
- screenshots/stress_dashboard.png                   |    Bin 0 -> 77513 bytes
- screenshots/stress_resources.png                   |    Bin 0 -> 814873 bytes
- test-plans/23120393_Stress_20261130.jmx            |   2015 +
+ .../reports/stress_20261130_235723/statistics.json |    130 +
+ HW05/results/smoke_stress_20261130_205344.jtl      |     71 +
+ HW05/results/smoke_stress_20261130_205344.log      |    106 +
+ HW05/results/stress_20261130_235723.jtl            | 290811 ++++++++++++++++++
+ HW05/results/stress_20261130_235723.log            |   2184 +
+ HW05/screenshots/stress_aggregate.png              |    Bin 0 -> 101530 bytes
+ HW05/screenshots/stress_dashboard.png              |    Bin 0 -> 77513 bytes
+ HW05/screenshots/stress_resources.png              |    Bin 0 -> 814873 bytes
+ HW05/test-plans/23120393_Stress_20261130.jmx       |   2015 +
  135 files changed, 334145 insertions(+)
 
-commit 70959c37a77ad5fbf82be5ca9a1b6debb67b8225
+commit 5109f2d96799c991c8d75287d5e0630032f5b5f9
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
 Date:   2026-12-01 16:30:16 +0700
 
@@ -520,7 +551,7 @@ Date:   2026-12-01 16:30:16 +0700
  .../load_20261130_233712/content/js/customGraph.js |    50 +
  .../content/js/dashboard-commons.js                |   462 +
  .../load_20261130_233712/content/js/dashboard.js   |   235 +
- reports/load_20261130_233712/content/js/graph.js   |  1416 +++
+ .../load_20261130_233712/content/js/graph.js       |  1416 +++
  .../load_20261130_233712/content/js/hashtable.js   |   402 +
  .../content/js/jquery-ui.min.js                    |    13 +
  .../content/js/jquery.cookie.js                    |   117 +
@@ -532,7 +563,7 @@ Date:   2026-12-01 16:30:16 +0700
  .../content/pages/ResponseTimes.html               |   373 +
  .../content/pages/Throughput.html                  |   463 +
  .../content/pages/icon-apache.png                  |   Bin 0 -> 4944 bytes
- reports/load_20261130_233712/index.html            |   203 +
+ HW05/reports/load_20261130_233712/index.html       |   203 +
  .../load_20261130_233712/sbadmin2-1.0.7/README.md  |    27 +
  .../load_20261130_233712/sbadmin2-1.0.7/bower.json |    39 +
  .../bower_components/bootstrap/.bower.json         |    48 +
@@ -636,7 +667,7 @@ Date:   2026-12-01 16:30:16 +0700
  .../sbadmin2-1.0.7/less/mixins.less                |     1 +
  .../sbadmin2-1.0.7/less/sb-admin-2.less            |   366 +
  .../sbadmin2-1.0.7/less/variables.less             |    14 +
- reports/load_20261130_233712/statistics.json       |   130 +
+ HW05/reports/load_20261130_233712/statistics.json  |   130 +
  .../load_20261201_152516/content/css/dashboard.css |    48 +
  .../content/css/jquery-ui.min.css                  |     7 +
  .../content/css/jquery-ui.structure.min.css        |     5 +
@@ -647,7 +678,7 @@ Date:   2026-12-01 16:30:16 +0700
  .../load_20261201_152516/content/js/customGraph.js |    50 +
  .../content/js/dashboard-commons.js                |   462 +
  .../load_20261201_152516/content/js/dashboard.js   |   235 +
- reports/load_20261201_152516/content/js/graph.js   |  1416 +++
+ .../load_20261201_152516/content/js/graph.js       |  1416 +++
  .../load_20261201_152516/content/js/hashtable.js   |   402 +
  .../content/js/jquery-ui.min.js                    |    13 +
  .../content/js/jquery.cookie.js                    |   117 +
@@ -659,7 +690,7 @@ Date:   2026-12-01 16:30:16 +0700
  .../content/pages/ResponseTimes.html               |   373 +
  .../content/pages/Throughput.html                  |   463 +
  .../content/pages/icon-apache.png                  |   Bin 0 -> 4944 bytes
- reports/load_20261201_152516/index.html            |   203 +
+ HW05/reports/load_20261201_152516/index.html       |   203 +
  .../load_20261201_152516/sbadmin2-1.0.7/README.md  |    27 +
  .../load_20261201_152516/sbadmin2-1.0.7/bower.json |    39 +
  .../bower_components/bootstrap/.bower.json         |    48 +
@@ -763,42 +794,42 @@ Date:   2026-12-01 16:30:16 +0700
  .../sbadmin2-1.0.7/less/mixins.less                |     1 +
  .../sbadmin2-1.0.7/less/sb-admin-2.less            |   366 +
  .../sbadmin2-1.0.7/less/variables.less             |    14 +
- reports/load_20261201_152516/statistics.json       |   130 +
- results/load_20261130_233712.jtl                   | 11011 +++++++++++++++++++
- results/load_20261130_233712.log                   |   251 +
- results/load_20261201_152516.jtl                   | 10993 ++++++++++++++++++
- results/load_20261201_152516.log                   |   251 +
- results/smoke_1x11_20261130_004441.jtl             |    78 +
- results/smoke_1x11_20261130_004441.log             |    69 +
- results/smoke_1x1_20261130_003654.jtl              |     8 +
- results/smoke_1x1_20261130_003654.log              |    62 +
- results/smoke_1x1_20261130_004126.jtl              |     8 +
- results/smoke_1x1_20261130_004126.log              |    63 +
- screenshots/load_dashboard.png                     |   Bin 0 -> 76642 bytes
- screenshots/load_resources.png                     |   Bin 0 -> 179991 bytes
- screenshots/load_summary.png                       |   Bin 0 -> 86241 bytes
- test-plans/23120393_Load_20261130.jmx              |   462 +
+ HW05/reports/load_20261201_152516/statistics.json  |   130 +
+ HW05/results/load_20261130_233712.jtl              | 11011 +++++++++++++++++++
+ HW05/results/load_20261130_233712.log              |   251 +
+ HW05/results/load_20261201_152516.jtl              | 10993 ++++++++++++++++++
+ HW05/results/load_20261201_152516.log              |   251 +
+ HW05/results/smoke_1x11_20261130_004441.jtl        |    78 +
+ HW05/results/smoke_1x11_20261130_004441.log        |    69 +
+ HW05/results/smoke_1x1_20261130_003654.jtl         |     8 +
+ HW05/results/smoke_1x1_20261130_003654.log         |    62 +
+ HW05/results/smoke_1x1_20261130_004126.jtl         |     8 +
+ HW05/results/smoke_1x1_20261130_004126.log         |    63 +
+ HW05/screenshots/load_dashboard.png                |   Bin 0 -> 76642 bytes
+ HW05/screenshots/load_resources.png                |   Bin 0 -> 179991 bytes
+ HW05/screenshots/load_summary.png                  |   Bin 0 -> 86241 bytes
+ HW05/test-plans/23120393_Load_20261130.jmx         |   462 +
  268 files changed, 101172 insertions(+)
 
-commit d7236b8a390a9abb20f690079c48186636960a57
+commit acef37517f92d796358821770aa2e98bcefbaade
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
 Date:   2026-11-29 23:28:53 +0700
 
     data: add seed script, CSV test data and seed report
 
- REPORT.md              |  108 +++
- data/coupons.csv       |   12 +
- data/lockout_users.csv |   11 +
- data/users.csv         | 2001 ++++++++++++++++++++++++++++++++++++++++++++++++
- scripts/seed.js        |  461 +++++++++++
+ HW05/REPORT.md              |  108 +++
+ HW05/data/coupons.csv       |   12 +
+ HW05/data/lockout_users.csv |   11 +
+ HW05/data/users.csv         | 2001 +++++++++++++++++++++++++++++++++++++++++++
+ HW05/scripts/seed.js        |  461 ++++++++++
  5 files changed, 2593 insertions(+)
 
-commit 0f36a690598e76878a5dab5a99b7755a615a5210
+commit 059d098d933c615177063f77c09171a25800602f
 Author: Jinn-645 <luchoangtuan2005@gmail.com>
 Date:   2026-11-29 00:12:35 +0700
 
     chore: init hw05 repo and add hardware dxdiag report
 
- .gitignore                      |   2 ++
- screenshots/hardware_dxdiag.png | Bin 0 -> 36300 bytes
+ HW05/.gitignore                      |   2 ++
+ HW05/screenshots/hardware_dxdiag.png | Bin 0 -> 36300 bytes
  2 files changed, 2 insertions(+)
