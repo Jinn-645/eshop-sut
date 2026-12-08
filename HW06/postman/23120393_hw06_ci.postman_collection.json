@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "23120393-hw06-ci-pipeline-collection",
     "name": "HW06 CI/CD API Regression Suite (FR-04, FR-09, FR-15) - 23120393",
-    "description": "CI/CD regression suite for GitHub Actions running Newman against local EShop Express/SQLite SUT. Sample Commit 1: all verified passing regression cases across FR-04, FR-09, FR-15 (0 failed).",
+    "description": "CI/CD regression suite for GitHub Actions running Newman against local EShop Express/SQLite SUT. Sample Commit 2: includes 1 intentional real bug detection case (FR09-DP-04 / HW06-FR09-BUG-02).",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "event": [
@@ -1217,6 +1217,62 @@
                   "  pm.expect(j.discount_amount).to.be.a('number').and.eql(50000);",
                   "  pm.expect(j.final_amount).to.be.a('number').and.eql(550000);",
                   "  pm.expect(j.discount_amount + j.final_amount).to.eql(600000);",
+                  "});"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "FR09-DP-04 [DEMO FAIL - HW06-FR09-BUG-02] POST /api/apply-coupon (BIGBUY exact boundary 500000)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "X-Student-Id",
+                "value": "{{studentId}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{userToken}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/apply-coupon",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "apply-coupon"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\"code\":\"BIGBUY\",\"total_amount\":500000,\"user_id\":{{userId}}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('[FR09-DP-04][BUG-02] BIGBUY tai dung bien min_order_amount = 500000 phai duoc chap nhan 200 theo C3 (>=)', function () {",
+                  "  pm.response.to.have.status(200);",
+                  "  const j = pm.response.json();",
+                  "  pm.expect(j.discount_amount).to.eql(50000);",
+                  "  pm.expect(j.final_amount).to.eql(450000);",
                   "});"
                 ]
               }
