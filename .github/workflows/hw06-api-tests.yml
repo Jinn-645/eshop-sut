@@ -1,0 +1,54 @@
+name: HW06 API Testing CI Pipeline (Newman)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  newman-api-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Backend Dependencies & Start EShop SUT (port 3000)
+        run: |
+          cd backend
+          npm ci
+          nohup node server.js > sut.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:3000/api/categories > /dev/null; then
+              echo "EShop SUT is UP on http://localhost:3000!"
+              break
+            fi
+            sleep 2
+          done
+          curl -sf http://localhost:3000/api/categories > /dev/null
+
+      - name: Install Newman & Run HW06 Collection
+        run: |
+          npm install -g newman newman-reporter-htmlextra
+          newman run HW06/postman/23120393_hw06_ci.postman_collection.json \
+            -e HW06/postman/eshop_ci.postman_environment.json \
+            -r cli,json,htmlextra \
+            --reporter-htmlextra-export newman-ci-report.html \
+            --reporter-htmlextra-title "HW06 CI/CD API Testing Report - 23120393" \
+            --reporter-json-export newman-ci-report.json
+
+      - name: Upload Newman HTML Report Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hw06-newman-ci-report
+          path: |
+            newman-ci-report.html
+            newman-ci-report.json
+            backend/sut.log
